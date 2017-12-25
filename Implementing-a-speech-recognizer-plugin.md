@@ -11,14 +11,21 @@ The recognizer interface and client are packaged together in a single Gradle mod
 
 ## Plugin
 
+A key class in your plugin is the plugin node class. This is a subclass of `com.clt.diamant.graph.Node` which defines the behavior of the nodes in the DialogOS graph which call your plugin. We write `MyNode` for your node class below; replace it as appropriate.
+
 Ensure that there is a file `src/main/resources/META-INF/services/com.clt.dialogos.plugin.Plugin`, and that it contains the fully qualified name of the recognizer plugin class in a single line.
 
-Ensure that the plugin is registered as a recognizer plugin, by having the following line in the `initialize` method of your plugin class (where `MyNode` is your plugin node class, i.e. a subclass of `com.clt.diamant.graph.Node`):
+Ensure that the plugin is registered as a recognizer plugin, by having the following line in the `initialize` method of your plugin class:
 
 ```
 com.clt.diamant.graph.Node.registerNodeTypes("Speech Recognition", Arrays.asList(new Class<?>[]{MyNode.class}));
 ```
 
-If you want an icon displayed next to "Speech Recognition" in the node palette on the right-hand side, ensure that:
+### Node Toolbox
+
+The node toolbox is the rightmost part of the DialogOS window, which displays the palette of node types. You define the name under which your plugin will be displayed in the toolbox by returning it from the `getNodeTypeName` method of your node class.
+
+If you want an icon displayed next to the name, ensure that:
 * The package mentioned in `Resources#resources` matches the package of your plugin.
-* There is a file `src/main/resources/<your package>/<MyNode>.png`, where `<MyNode>` stands for your plugin node class.
+* There is a file `src/main/resources/<your package>/<MyNode>.png`, where `<MyNode>` stands for your node class.
+
