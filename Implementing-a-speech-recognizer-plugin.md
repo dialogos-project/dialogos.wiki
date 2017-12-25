@@ -21,6 +21,8 @@ Ensure that the plugin is registered as a recognizer plugin, by having the follo
 com.clt.diamant.graph.Node.registerNodeTypes("Speech Recognition", Arrays.asList(new Class<?>[]{MyNode.class}));
 ```
 
+Set the name under which the configuration panel your plugin is displayed in the "Graph" menu by returning it from the `getName` method of your plugin class.
+
 ### Node Toolbox
 
 The node toolbox is the rightmost part of the DialogOS window, which displays the palette of node types. You define the name under which your plugin will be displayed in the toolbox by returning it from the `getNodeTypeName` method of your node class.
