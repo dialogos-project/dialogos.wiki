@@ -9,6 +9,10 @@ The recognizer interface and client are packaged together in a single Gradle mod
 
 ## Interface and client
 
+The most important method in the recognizer interface is `startImpl`, which does whatever your speech recognizer needs to do to recognize speech, and then returns an object of type `com.clt.speech.recognition.RecognitionResult`. `RecognitionResult` is an interface; thus, you will need to implement your own class for it.
+
+The recognizer client implements the method `createRecognizer`, which returns an instance of your recognizer interface. It also defines a bunch of other methods which provide metadata.
+
 ## Plugin
 
 A key class in your plugin is the plugin node class. This is a subclass of `com.clt.diamant.graph.Node` which defines the behavior of the nodes in the DialogOS graph which call your plugin. We write `MyNode` for your node class below; replace it as appropriate.
