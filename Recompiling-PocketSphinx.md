@@ -16,10 +16,10 @@ Things are a little more complicated under Windows, because one can't just use t
 
 * Install a recent version of MS Visual Studio; the Community Edition is free. Use it to build PocketSphinx and SphinxBase as described in their documentation (both for 64-bit and 32-bit architectures).
 * Install Cygwin, with swig, and run swig to generate `pocketsphinx_wrap.c` and `sphinxbase_wrap.c`, as the Makefile in swig/java does. (Perhaps this can be done directly from a Windows shell, if you can get swig installed.)
-* Open an ordinary Windows shell and set the necessary paths for the MSVC compiler:
-  * `set PATH=d:\Progra~1\Micros~1\2017\Community\VC\Auxiliary\Build;%PATH%` (as of MSVC 2017; earlier versions had a different path to vcvarsall). Notice that you must have a path name without spaces; [create a link](http://www.giga.de/downloads/windows-10/tipps/symlinks-in-windows-erstellen-mit-mklink-so-gehts/) to `Program Files (x86)` from `Progra~1` if necessary.
-  * `vsvarsall x64` (to generate 64-bit DLLs) or `vsvarsall amd64_x86` (to generate 32-bit DLLs on a 64-bit host)
-* For each architecture (32-bit and 64-bit), copy `sphinxbase.lib` and `pocketsphinx.lib` from their respective build directories into swig/java.
-* Run the compiler to generate the DLL, once for each architecture:<br/>
+* Open an ordinary Windows shell and set the necessary paths for the MSVC compiler: `set PATH=d:\Progra~1\Micros~1\2017\Community\VC\Auxiliary\Build;%PATH%` (as of MSVC 2017; earlier versions had a different path to vcvarsall). Notice that you must have a path name without spaces; [create a link](http://www.giga.de/downloads/windows-10/tipps/symlinks-in-windows-erstellen-mit-mklink-so-gehts/) to `Program Files (x86)` from `Progra~1` if necessary.
+* For each target architecture (64-bit and 32-bit DLLs), do the following steps:
+  * `vsvarsall x64` (64-bit) or `vsvarsall amd64_x86` (generate 32-bit DLLs on a 64-bit host)
+  * Copy the `sphinxbase.lib` and `pocketsphinx.lib` that was generated for the target architecture from their respective build directories into swig/java.
+  * Run the compiler to generate the DLL, once for each architecture:<br/>
 ```cl pocketsphinx_wrap.c sphinxbase_wrap.c -I..\..\include -I..\..\..\sphinxbase\include -I..\..\..\sphinxbase\include\win32 -I%JAVA_HOME%\include -I%JAVA_HOME%\include\win32  /link sphinxbase.lib pocketsphinx.lib /dll /out:pocketsphinx_jni.dll```
-* Copy the resulting DLLs (together with the underlying PocketSphinx and SphinxBase DLLs) into the DialogOS source tree.
+  * Copy the resulting DLL (together with the underlying PocketSphinx and SphinxBase DLLs) into the DialogOS source tree.
