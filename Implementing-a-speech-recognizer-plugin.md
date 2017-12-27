@@ -5,11 +5,13 @@ A speech recognizer plugin in DialogOS consists of three components:
 * The _recognizer client_, which extends `com.clt.dialog.client.RecognizerClient`.
 * The _recognizer plugin_, which implements `com.clt.dialogos.plugin.Plugin`.
 
-The recognizer interface and client are packaged together in a single Gradle module. The recognizer plugin is packaged into a separate Gradle module, below the `plugins` directory. Both modules should be included in `settings.gradle`.
+It is convenient to package all three components into a single Gradle subproject. The Sphinx and MaryTTS plugin put the client classes into a "client" subpackage and the plugin classes into a "plugin" subpackage. Other plugins should follow this convention.
+
+The Gradle subproject needs to be included in the top-level `settings.gradle`. The `build.gradle` for the subproject needs to declare dependencies on `:Diamant`, `:com.clt.speech`, and `:RecognizerClient`, plus any other dependencies that are required to run your speech recognizer.
 
 ## Interface and client
 
-The most important method in the recognizer interface is `startImpl`, which does whatever your speech recognizer needs to do to recognize speech, and then returns an object of type `com.clt.speech.recognition.RecognitionResult`. `RecognitionResult` is an interface; thus, you will need to implement your own class for it.
+The most important method in the recognizer interface is `startImpl`, which does whatever your speech recognizer needs to do to recognize speech, and then returns an object of type `com.clt.speech.recognition.RecognitionResult`. `RecognitionResult` is an interface; thus, you will need to implement your own class for it. Alternatively, if your recognizer returns the recognition result as a single string, and you do not care about confidences, you can use the class `com.clt.speech.recognition.simpleresult.SimpleRecognizerResult` in the `com.clt.speech` subproject.
 
 The recognizer client implements the method `createRecognizer`, which returns an instance of your recognizer interface. It also defines a bunch of other methods which provide metadata.
 
@@ -22,7 +24,7 @@ Ensure that there is a file `src/main/resources/META-INF/services/com.clt.dialog
 Ensure that the plugin is registered as a recognizer plugin, by having the following line in the `initialize` method of your plugin class:
 
 ```
-com.clt.diamant.graph.Node.registerNodeTypes("Speech Recognition", Arrays.asList(new Class<?>[]{MyNode.class}));
+com.clt.diamant.graph.Node.registerNodeTypes("Speech Recognition", Arrays.asList(new Class<?>[] { MyNode.class } ));
 ```
 
 Set the name under which the configuration panel your plugin is displayed in the "Graph" menu by returning it from the `getName` method of your plugin class.
