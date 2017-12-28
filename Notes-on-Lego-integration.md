@@ -11,7 +11,7 @@ http://ev3directcommands.blogspot.de/
 
 ## Files in the old com.clt.lego/native
 
-Here is a list of all files that were in the old `native` subdirectory. They were removed before transferring the source code to the `dialogos` repository, but are still available in `dirty-dialogos`.
+Here is a list of all files that were in the old `native` subdirectory. They were removed before transferring the source code to the `dialogos` repository, but are still available in `dirty-dialogos` (version https://github.com/coli-saar/dirty-dialogos/tree/35abec90c4df7feb97e516853bfc94a5c7740137).
 
 ```
 ./native
