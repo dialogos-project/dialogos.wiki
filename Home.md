@@ -1,1 +1,1 @@
-Welcome to the dirty-dialogos wiki!
+Welcome to the dialogos wiki!
