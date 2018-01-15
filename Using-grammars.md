@@ -12,7 +12,28 @@ If you select "DirectGrammar" entry under "Grammar" in the recognizer node, Dial
 
 If this is too constraining for you, you can alternatively specify a grammar for the recognizer. You can manage the grammars your dialogue knows about under the Graph -> Grammars menu.
 
-Grammars in DialogOS are written in the Speech Recognition Grammar Format (SRGF), which is documented [here](https://www.w3.org/TR/speech-grammar/). That page also has a number of examples which you can try out. Note that the SRGF grammars you use in DialogOS _must_ declare a start symbol, using the "root" command.
+Grammars in DialogOS are written in the Speech Recognition Grammar Format (SRGF). The DialogOS-specific dialect is described [here](https://dialogossose17.github.io/tutorials/grammatiken.html). Note that the standard PocketSphinx model for German does not support digits literally; you have to write the grammar as follows:
+
+```
+language "Deutsch";
+root $zahl;
+public $zahl = $ziffer { $ = parseInt($ziffer); };
+$ziffer = "null" { $ = "0" } 
+        | "eins" { $ = "1" } 
+        | "zwei" { $ = "2" }
+        | "drei" { $ = "3" }
+        | "vier" { $ = "4" }
+        | "fünf" { $ = "5" }
+        | "sechs" { $ = "6" }
+        | "sieben" { $ = "7" }
+        | "acht" { $ = "8" }
+        | "neun" { $ = "9" } ;
+```
+
+Observe that grammars for use with PocketSphinx need to satisfy the following criteria:
+* The grammar must declare a start symbol, using the `root` keyword.
+* There must be at least one rule for the start symbol that is `public`.
+
 
 ## Pattern matching
 
