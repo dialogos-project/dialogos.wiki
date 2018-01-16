@@ -30,10 +30,13 @@ $ziffer = "null" { $ = "0" }
         | "neun" { $ = "9" } ;
 ```
 
+### Known issues with the PocketSphinx plugin
+
 Observe that grammars for use with PocketSphinx need to satisfy the following criteria:
 * The grammar must declare a start symbol, using the `root` keyword.
 * There must be at least one rule for the start symbol that is `public`.
 
+Furthermore, there is the limitation (see issue [#22](../issues/22)) that PocketSphinx attempts to read the grammar using the platform's default character encoding. At the same time, the Java part of DialogOS seems to generally encode the grammar in UTF-8. This can lead to a mismatch, especially under Windows, where the default encoding is ISO-8859-1 for Western languages. See the issue for workarounds.
 
 ## Pattern matching
 
