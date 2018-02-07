@@ -12,7 +12,7 @@ The `pocketsphinx.jar` is platform-independent and only needs to be generated on
 
 ## MacOS
 
-On MacOS, proceed as on Linux. Then you will need to fix the location in which the dynamic libraries look for the other dynamic libraries they depend on, so they don't insist on lookin in `/usr/local/lib` (which the Pocketsphinx Makefiles hard-code into the library files). Copy `libsphinxbase.3.dylib`, `libsphinxad.3.dylib`, `libpocketsphinx.3.dylib`, and `libpocketsphinx_jni.dylib` into your current directory and do the following:
+On MacOS, proceed as on Linux. Then you will need to fix the location in which the dynamic libraries look for the other dynamic libraries they depend on, so they don't insist on looking in `/usr/local/lib` (which the Pocketsphinx Makefiles hard-code into the library files). Copy `libsphinxbase.3.dylib`, `libsphinxad.3.dylib`, `libpocketsphinx.3.dylib`, and `libpocketsphinx_jni.dylib` into your current directory and do the following:
 
 ```
 install_name_tool -id libsphinxbase.3.dylib libsphinxbase.3.dylib 
