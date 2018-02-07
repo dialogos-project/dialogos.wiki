@@ -2,13 +2,33 @@
 
 The DialogOS PocketSphinx plugin relies on [PocketSphinx](https://github.com/cmusphinx/pocketsphinx), which is written in C and called from DialogOS via [Swig](http://www.swig.org/). The DialogOS source code contains compiled dynamic libraries for PocketSphinx for Linux, MacOS, and Windows. If PocketSphinx needs to be ever recompiled, here's how.
 
-## Linux and MacOS
+## Linux
 
 Compile PocketSphinx and [Sphinxbase](https://github.com/cmusphinx/sphinxbase) from source as described on their pages. Then go to `swig/java` in the PocketSphinx source distribution and run `make`. This should create `pocketsphinx.jar`, along with either `libpocketsphinx_jni.so` (on Linux) or `libpocketsphinx_jni.dylib` (on MacOS). These need to be copied over the respective files in the DialogOS source code.
 
 The `pocketsphinx.jar` is platform-independent and only needs to be generated once.
 
 (If the maintainers of PocketSphinx do not accept our pull request for the Makefile, find it [here](https://github.com/cmusphinx/pocketsphinx/pull/106/files).) 
+
+## MacOS
+
+On MacOS, proceed as on Linux. Then you will need to fix the location in which the dynamic libraries look for the other dynamic libraries they depend on, so they don't insist on lookin in `/usr/local/lib` (which the Pocketsphinx Makefiles hard-code into the library files). Copy `libsphinxbase.3.dylib`, `libsphinxad.3.dylib`, `libpocketsphinx.3.dylib`, and `libpocketsphinx_jni.dylib` into your current directory and do the following:
+
+```
+install_name_tool -id libsphinxbase.3.dylib libsphinxbase.3.dylib 
+
+install_name_tool -id libsphinxad.3.dylib libsphinxad.3.dylib 
+install_name_tool -change  /usr/local/lib/libsphinxbase.3.dylib "@loader_path/libsphinxbase.3.dylib" libsphinxad.3.dylib
+
+install_name_tool -id libpocketsphinx.3.dylib libpocketsphinx.3.dylib 
+install_name_tool -change  /usr/local/lib/libsphinxbase.3.dylib "@loader_path/libsphinxbase.3.dylib" libpocketsphinx.3.dylib
+
+install_name_tool -change  /usr/local/lib/libsphinxbase.3.dylib "@loader_path/libsphinxbase.3.dylib" libpocketsphinx_jni.dylib
+install_name_tool -change  /usr/local/lib/libpocketsphinx.3.dylib "@loader_path/libpocketsphinx.3.dylib" libpocketsphinx_jni.dylib 
+install_name_tool -change  /usr/local/lib/libsphinxad.3.dylib "@loader_path/libsphinxad.3.dylib" libpocketsphinx_jni.dylib
+```
+
+You can use `otool -L <libraryname.dylib>` to check whether the dependencies are right.
 
 ## Windows
 
