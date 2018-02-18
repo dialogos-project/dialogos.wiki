@@ -7,7 +7,9 @@ The following combinations of operating system, Lego controller brick, and conne
 | MacOS Sierra | USB        | works                      |
 | MacOS Sierra | Bluetooth  | works [1]                  |
 | Windows 10   | USB        | works                      |
+| Windows 10   | Bluetooth  | doesn't work; see [#41](https://github.com/coli-saar/dialogos/issues/41) |
 | Ubuntu 16.04 | USB        | works [2]                  |
+| Ubuntu 16.04 | Bluetooth  | doesn't work; see [#42](https://github.com/coli-saar/dialogos/issues/42) |
 
 [1] You need a recent version of the NXT firmware to pair it with MacOS over Bluetooth.
 
