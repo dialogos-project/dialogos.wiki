@@ -77,7 +77,7 @@ Each variable has a name, which must be distinct within a graph or subgraph, typ
 
 ![Variable List](images/en/Variables.jpg)
 
-DialogOS comes with a set of [built-in functions](#chBuiltInFuncs) for building more complex expressions in your dialog model. In addition, you can [define your own functions](Advanced-Features#custom-functions) by selecting Graph -> Functions from the menu.
+DialogOS comes with a set of [built-in functions](Functions-and-Scripts#built-in-functions-in-dialogos) for building more complex expressions in your dialog model. In addition, you can [define your own functions](Advanced-Features#custom-functions) by selecting Graph -> Functions from the menu.
 
 For a description of all data types, expressions, and functions, please see the page on [Functions and Scripts](Functions-and-Scripts).
 
@@ -114,7 +114,7 @@ For Speech Recognition and Speech Synthesis, there are options for choosing the 
 ### Nodes
 
 <img align="right" src="images/en/NodeMenu.jpg" />
-The Nodes menu offers different functions for controlling the appearance of one or more nodes. For example, you can change the color of nodes by selecting Nodes -> Color and choosing from a preset list or from a color scale. You can also align nodes by click-dragging and selecting a set of nodes, choosing Nodes -> Align from the menu, and picking an alignment scheme, such as along a vertical or horizontal line.
+<p>The Nodes menu offers different functions for controlling the appearance of one or more nodes. For example, you can change the color of nodes by selecting Nodes -> Color and choosing from a preset list or from a color scale. You can also align nodes by click-dragging and selecting a set of nodes, choosing Nodes -> Align from the menu, and picking an alignment scheme, such as along a vertical or horizontal line.</p>
 
 Additionally, you can group several nodes together by selecting Nodes -> Group.This has the effect of applying a change to one node over all nodes in the group, simplifying the editing process. To ungroup nodes, simply select Nodes -> Ungroup. You can also convert several nodes into a subgraph by selecting Nodes -> Collate.
 
