@@ -2,13 +2,13 @@
 
 | file | languages | status |
 |------|------|--------|
-./com.clt.audio/src/main/java/com/clt/audio/Resources.properties | DE, EN, FR |
-./com.clt.base/src/main/resources/com/clt/gui/Resources.properties | DE, EN, FR |
-./com.clt.base/src/main/resources/com/clt/util/Resources.properties | DE, EN, FR |
+./com.clt.audio/src/main/java/com/clt/audio/Resources.properties | DE, EN | ok (FR removed)
+./com.clt.base/src/main/resources/com/clt/gui/Resources.properties | DE, EN | ok (FR removed)
+./com.clt.base/src/main/resources/com/clt/util/Resources.properties | DE, EN | point to resources in gui package
 ./com.clt.script/src/main/resources/com/clt/script/Resources.properties | DE, EN, FR |
 ./com.clt.speech/src/main/resources/com/clt/speech/Resources.properties | DE, EN, FR |
 ./com.clt.xml/src/main/resources/com/clt/xml/Resources.properties | DE, EN, FR |
-./Diamant/src/main/resources/com/clt/diamant/DiaMant.properties | DE, EN, FR |
+./Diamant/src/main/resources/com/clt/diamant/DiaMant.properties | DE, EN | ok (FR removed)
 ./Diamant/src/main/resources/DiaMant_en.properties | EN |
 ./plugins/DialogOS_MaryTTSPlugin/src/main/resources/de/saar/coli/dialogos/marytts/plugin/Resources.properties | DE, EN, FR |
 ./plugins/DialogOS_NxtPlugin/src/main/resources/com/clt/dialogos/lego/nxt/Resource.properties | DE, EN |
