@@ -255,4 +255,4 @@ The Call node is designed to function in relation to [procedures](#chProcNode). 
 The number of edges is from the Call node is determined by the number of end nodes in the procedure. The execution of this node calls the Start node of the procedure, sending the given arguments as its parameters. The dialog will continue along the edge corresponding to the End node from which the procedure is exited.
 
 
-Next page: [[Running a Dialogue|RunningDialogue]]
+**Next page:** [[Running a Dialogue|Running-a-Dialogue]]
