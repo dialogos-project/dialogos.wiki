@@ -251,4 +251,4 @@ Aufrufknoten dienen zum Aufruf von [Prozeduren](#chProcNode). Mit ihrer Hilfe ka
 Die Anzahl der Ausgänge eines Aufrufknotens entspricht der Anzahl der Endknoten der aufzurufenden Prozedur. Die Ausführung eines Aufrufknotens führt zu einem Sprung zum Startknoten der Prozedur, wobei die Parameter der Prozedur mit den konkreten Argumenten gefüllt werden. Je nachdem, in welchem Endknoten die Ausführung der Prozedur endet, wird die Ausführung des übergeordneten Dialogs über die entsprechende Ausgangskante des Aufrufknotens fortgesetzt.
 
 
-**Nächste Seite:** [[Einen Dialog ausführen|DialogAusführen]]
+**Nächste Seite:** [[Einen Dialog ausführen|Einen-Dialog-ausführen]]
