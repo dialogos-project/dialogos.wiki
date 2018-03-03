@@ -1,6 +1,3 @@
-Einführung
-==========
-
 Überblick
 ---------
 
