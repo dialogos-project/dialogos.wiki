@@ -4,7 +4,7 @@ This chapter describes the DialogOS scripting language used in [script nodes](No
 
 A script can be viewed as a sequence of statements evaluated in order. A function consists of a function header containing the return type, function name and parameters in the order given, and a function body enclosed in curly brackets. An arbitrary number of parameters can be given as an expression of the form `type1 name1, type2 name2, ...` in parentheses. If the return type is not void, the function must return a value.
 
-The syntax for a function is thus: `return\_type function\_name(parameters) { function\_body }`. For example: `int sum(int a, int b) { return a + b; }`, where the parameters `a` and `b` and the return value `a + b` are all expressions of type `int`.
+The syntax for a function is thus: `return_type function_name(parameters) { function_body }`. For example: `int sum(int a, int b) { return a + b; }`, where the parameters `a` and `b` and the return value `a + b` are all expressions of type `int`.
 
 Statements
 ----------
