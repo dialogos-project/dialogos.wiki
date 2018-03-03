@@ -12,7 +12,7 @@ For every pattern in your speech recognition node there will be a new output edg
 
 > **Note**
 >
-> NXT programs always have the file ending .rxe (e.g., TriBotProgram.rxe)
+> NXT programs always have the file ending `.rxe` (e.g., `TriBotProgram.rxe`).
 
 You can also add a speech synthesis node to produce a notice once the program is getting started. The option "Text" in this node allows for plain text output, whereas the option "Expression" makes it possible to use complex [expressions](Expressions).
 
@@ -26,7 +26,7 @@ At the end of your dialog, you can add an [end node](Nodes#end) to stop it. Alte
 
 ![](images/QuickStart3.png)
 
-If the dialog model is done, you can start testing the functionalily without NXT. For this scenario, Dialog OS contains a feature called [Wizard-of-Oz](Running-a-Dialogue#testing-a-dialog) which can be started via the [task bar](Introduction#toolbar). To start the dialog without Wizard-of-Oz mode, just click on the button Run in the task bar.
+If the dialog model is done, you can start testing the functionalily without NXT. For this scenario, Dialog OS contains a feature called [Wizard-of-Oz](Running-a-Dialogue#testing-a-dialog) which can be started via the [toolbar](Introduction#toolbar). To start the dialog without Wizard-of-Oz mode, just click on the button Run in the task bar.
 
 In case you encounter errors in your model, you can also use the built-in [debugger](Running-a-Dialogue#debugging-a-dialog) to go through your dialoge stepwise or to pause at selected breakpoints. If you are now curious about the possibilities of Dialog OS, it is advisable to start with going through an overview of the available node types in the chapter on [nodes](Nodes). One interesting example is the use of [variable nodes](Nodes#variables) which can be used for example to count the number of executions of a NXT program. By using complex [expressions](Expressions), you can also use your [variables](Introduction#variables) in speech synthesis in such.
 
