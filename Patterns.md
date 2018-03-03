@@ -14,12 +14,9 @@ The following list gives an overview of pattern variants and their corresponding
 
 -   **Lists:**    Lists are analogous to values as patterns. Additionally, it is possible to represent list patterns with the :: operator to ensure a certain amount of elements. For example, the pattern `_::_::[]` matches all lists with exactly two elements, whereas `_::_::_` matches all lists with at least two elements.
 
--   **Structs:**    Structures are also analogous to values when used as patterns. Note that a struct matches all input structs that have at least the same amount of information. For this reason, it is useful to add structure patterns with more information before those with less, as the dialog will exit at the first matched pattern. For example, the pattern `{ help = _ }` would match `{ help =
-            "control" }`, as well as `{ help = "control" , route
-            = "Highway" }`, and will exit based on the first one it hits.
+-   **Structs:**    Structures are also analogous to values when used as patterns. Note that a struct matches all input structs that have at least the same amount of information. For this reason, it is useful to add structure patterns with more information before those with less, as the dialog will exit at the first matched pattern. For example, the pattern `{ help = _ }` would match `{ help = "control" }`, as well as `{ help = "control" , route = "Highway" }`, and will exit based on the first one it hits.
 
--   **Variable as Pattern:**    It is possible to use a variable plus a value as a pattern. If you use this method, the input will be compared to the value first and if it matches, it will be assigned to the specified variable. An example of this would be the pattern `chosen as { help = _
-            }`, wherein input containing the label *help* will match, and the value of the input will be assigned to the variable *chosen*. The dialog will then continue along the respective output edge.
+-   **Variable as Pattern:**    It is possible to use a variable plus a value as a pattern. If you use this method, the input will be compared to the value first and if it matches, it will be assigned to the specified variable. An example of this would be the pattern `chosen as { help = _ }`, wherein input containing the label *help* will match, and the value of the input will be assigned to the variable *chosen*. The dialog will then continue along the respective output edge.
 
 -   **Regular expressions (/regexp/ = (Variables)):**    Regular expressions can be used as patterns if and only if the value of the input is a string. Regular expressions make it possible to assign substrings to variables. For example, you can extract the name of an artist from the string "I want to hear a song from Robbie Williams", using the regular expression:
 
@@ -27,7 +24,7 @@ The following list gives an overview of pattern variants and their corresponding
 
     The content of ".\*" will thus be assigned to the variable *artist*. This also works with multiple variables, such as:
 
-    `/I want to listen to (.*) from (.*)/=(song,artist)`
+    `/I want to hear (.*) from (.*)/=(song,artist)`
 
 	The content of the n-th set of parantheses will be assigned to the n-th variable of the right-hand list.
 
