@@ -33,8 +33,9 @@ Die einzelnen Komponenten werden in den nächsten Abschnitten genauer beschriebe
 Der wichtigste Teil des Dialogmodells ist die Beschreibung des Dialogablaufs in Form eines geschachtelten endlichen Automaten, der als <em>Ablaufgraph</em> dargestellt wird. Solch ein Graph besteht aus mehrere <em>Knoten</em>, die durch <em>Kanten</em> verbunden werden. Zur Beschreibung des Dialogablaufs stehen verschiedene Knotentypen zur Verfügung, die jeweils spezielle Funktionen erfüllen.
 
 <img align="right" src="images/ContextMenu.png" />
-Jeder Knoten des Graphen wird als farbiges Rechteck dargestellt, das je nach Funktion einen oder mehrere <em>Ausgänge</em> hat, die durch kleine Dreiecke an der Unterseite des Knotens symbolisiert werden. Wenn Sie den Mauszeiger über einem Ausgang halten, so erscheint dessen Beschreibung. Durch Klicken mit der rechten Maustaste oder Klicken bei gedrückter Ctrl-Taste in den leeren Bereich des Graphen erhalten Sie ein Kontextmenü zum Hinzufügen eines neuen Knotens. Ebenso besteht die Möglichkeit, neue Knoten über das [foo](bar)
+Jeder Knoten des Graphen wird als farbiges Rechteck dargestellt, das je nach Funktion einen oder mehrere <em>Ausgänge</em> hat, die durch kleine Dreiecke an der Unterseite des Knotens symbolisiert werden. Wenn Sie den Mauszeiger über einem Ausgang halten, so erscheint dessen Beschreibung. Durch Klicken mit der rechten Maustaste oder Klicken bei gedrückter Ctrl-Taste in den leeren Bereich des Graphen erhalten Sie ein Kontextmenü zum Hinzufügen eines neuen Knotens. Ebenso besteht die Möglichkeit, neue Knoten über das [foo](https://github.com/coli-saar/dialogos/wiki/Einf%C3%BChrung)
 
+ [bla](Einführung#dragdrop-leiste) einzufügen.
 
 
 Eine Beschreibung der verschiedenen Knotentypen finden Sie im Kapitel [[Knoten]].
