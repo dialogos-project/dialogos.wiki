@@ -18,7 +18,7 @@ Startknoten haben keine speziellen Parameter.
 Endknoten
 ---------
 
-Endknoten markieren das Ende eines (Teil-)Dialogs. Erreicht der Dialog bei der Ausführung einen Endknoten des Hauptgraphen, so wird die Ausführung beendet. Dementsprechend haben Endknoten keinen Ausgang. Ein Graph kann mehrere Endknoten enthalten, die möglicherweise verschiedene Endkonditionen symbolisieren (s. ?).
+Endknoten markieren das Ende eines (Teil-)Dialogs. Erreicht der Dialog bei der Ausführung einen Endknoten des Hauptgraphen, so wird die Ausführung beendet. Dementsprechend haben Endknoten keinen Ausgang. Ein Graph kann mehrere Endknoten enthalten, die möglicherweise verschiedene Endkonditionen symbolisieren.
 
 Je nach Art des Graphen gibt es verschiedene Arten von Endknoten.
 
@@ -34,19 +34,19 @@ Der Endeknoten ist nur im Hauptgraphen verfügbar und kann in diesem mehrfach au
 
 ![](images/ContinueNode.jpg)
 
-Ein Fortfahrenknoten kann nur innerhalb von Teildialogen der [globalen Eingabebehandlung](#chDescGlobalHandler) auftreten. Er macht sich in Form eines Ausgangs an allen [Eingabe-Knoten](#chInputNode) bemerkbar, an denen die jeweilige Eingabebehandlung aktiv ist. Endet dieser Teildialog, so wird der Eingabe-Knoten über den entsprechenden Ausgang verlassen. Auch Fortfahrenknoten können mehrfach auftreten, wobei jeder Knoten einen neuen Ausgang darstellt. Äußerlich unterscheiden diese sich nur am Namen.
+Ein Fortfahren-Knoten kann nur innerhalb von Teildialogen der [globalen Eingabebehandlung](Fortgeschrittene-Features#globale-eingabehandlung) auftreten. Er macht sich in Form eines Ausgangs an allen [Eingabe-Knoten](Knoten#eingabeknoten) bemerkbar, an denen die jeweilige Eingabebehandlung aktiv ist. Endet dieser Teildialog, so wird der Eingabe-Knoten über den entsprechenden Ausgang verlassen. Auch Fortfahrenknoten können mehrfach auftreten, wobei jeder Knoten einen neuen Ausgang darstellt. Äußerlich unterscheiden diese sich nur am Namen.
 
 ### Loop
 
 ![](images/LoopNode.jpg)
 
-Der Loopknoten ist, wie auch der [Fortfahrenknoten](#chEndContinueNode), nur innerhalb von Teildialogen der [globalen Eingabebehandlung](#chDescGlobalHandler) auswählbar. Der wesentliche Unterschied zu diesem ist jedoch, dass der übergeordnete Graph nach Beenden des Teildialogs sich im Zustand des entsprechenden Eingabeknoten befindet und kein neuer Ausgang erzeugt wird.
+Der Loopknoten ist, wie auch der [Fortfahren-Knoten](Knoten#fortfahren), nur innerhalb von Teildialogen der [globalen Eingabebehandlung](Fortgeschrittene-Features#globale-eingabehandlung) auswählbar. Der wesentliche Unterschied zu diesem ist jedoch, dass der übergeordnete Graph nach Beenden des Teildialogs sich im Zustand des entsprechenden Eingabeknoten befindet und kein neuer Ausgang erzeugt wird.
 
 ### Return
 
 ![](images/ReturnNode.png)
 
-Returnknoten treten in [Untergraphen](#chGraphNode) und [Prozeduren](#chProcNode) auf. Sie verhalten sich ähnlich wie der Fortfahrenknoten: Jeder Returnknoten erzeugt einen Ausgang, entweder am Untergraphenknoten oder an einem Aufrufknoten, der die Prozedur aufruft, indem jener Knoten vorkommt. Der Ablauf des Dialogs folgt nach Beendigung des Teildialogs also dem zum Returnknoten zugehörigen Ausgang.
+Returnknoten treten in [Untergraphen](Knoten#untergraph) und [Prozeduren](Knoten#prozedurknoten) auf. Sie verhalten sich ähnlich wie der Fortfahrenknoten: Jeder Returnknoten erzeugt einen Ausgang, entweder am Untergraphenknoten oder an einem Aufrufknoten, der die Prozedur aufruft, indem jener Knoten vorkommt. Der Ablauf des Dialogs folgt nach Beendigung des Teildialogs also dem zum Returnknoten zugehörigen Ausgang.
 
 Bedingung
 ---------
@@ -77,7 +77,7 @@ Ausgabeknoten
 
 ![](images/OutputNode.jpg)
 
-Der Knotentyp Ausgabe erlaubt die Kommunikation mit [externen Geräte](#chDevices). An einem Ausgabeknoten können gleichzeitig mehrere Ausgaben an alle definierten Geräte geschickt werden. Pro Gerät kann eine Liste von Ausdrücken angegeben werden. Jede Liste wird sequentiell abgearbeitet, indem der jeweilige Ausdruck ausgewertet und das Ergebnis an das angegebene Gerät geschickt wird. Die Abarbeitung der Listen erfolgt für alle Geräte parallel.
+Der Knotentyp Ausgabe erlaubt die Kommunikation mit [externen Geräte](Fortgeschrittene-Features#ger%C3%A4te). An einem Ausgabeknoten können gleichzeitig mehrere Ausgaben an alle definierten Geräte geschickt werden. Pro Gerät kann eine Liste von Ausdrücken angegeben werden. Jede Liste wird sequentiell abgearbeitet, indem der jeweilige Ausdruck ausgewertet und das Ergebnis an das angegebene Gerät geschickt wird. Die Abarbeitung der Listen erfolgt für alle Geräte parallel.
 
 ![Parameter von Ausgabeknoten](images/OutputNodeOptions.png)
 
@@ -95,7 +95,7 @@ Normalerweise wird die Ausführung des Dialogs fortgesetzt, sobald alle Ausgabee
 
 ### Sprachausgabeknoten
 
-Der Sprachausgabeknoten dient der Erzeugung von Sprache mit dem in DialogOS eingebauten Synthese-Modul. Es ist dabei möglich, Klartext zu verwenden oder einen komplexen Ausdruck (?) wie im allgemeineren [Ausgabeknoten](#chOutputNode). Für den ersten Fall wählen Sie als Ausgabe-Typ Text und schreiben Ihren Text in das Ausgabe-Feld. Für einen komplexen Ausdruck wählen Sie die Option Ausdruck und geben diesen anschließend im Ausgabe-Feld ein. In dem Auswahlmenü Stimme erhalten Sie eine Liste der mit DialogOS installierten Stimmen. Nach Auswahl der Optionen ist es möglich, sich durch einen Mausklick auf Anhören vorab anzuhören, wie der eingegebene Text mit der ausgewählten Stimme klingt.
+Der Sprachausgabeknoten dient der Erzeugung von Sprache mit dem in DialogOS eingebauten Synthese-Modul. Es ist dabei möglich, Klartext zu verwenden oder einen komplexen [Ausdruck](Ausdr%C3%BCcke) wie im allgemeineren [Ausgabeknoten](Knoten#ausgabeknoten). Für den ersten Fall wählen Sie als Ausgabe-Typ Text und schreiben Ihren Text in das Ausgabe-Feld. Für einen komplexen Ausdruck wählen Sie die Option Ausdruck und geben diesen anschließend im Ausgabe-Feld ein. In dem Auswahlmenü Stimme erhalten Sie eine Liste der mit DialogOS installierten Stimmen. Nach Auswahl der Optionen ist es möglich, sich durch einen Mausklick auf Anhören vorab anzuhören, wie der eingegebene Text mit der ausgewählten Stimme klingt.
 
 Je nachdem, ob die Option "Warten bis die Ausgabe abgeschlossen ist" ausgewählt ist, wird der Sprachausgabeknoten während oder nach der Ausgabe über einen einzelnen Ausgang verlassen.
 
@@ -106,13 +106,13 @@ Eingabeknoten
 
 ![](images/InputNode.jpg)
 
-Der Knotentyp Eingabe dient zur Verarbeitung von Eingaben [externer Geräte](#chDevices). Dabei kann es sich z.B. um das Ergebnis eines Spracherkenners handeln, der den Inhalt einer Benutzereingabe an die Dialogsteuerung liefert, oder um eine Datenbank, die auf Anfrage hin eine Liste von Datensätzen zurückliefert.
+Der Knotentyp Eingabe dient zur Verarbeitung von Eingaben [externer Geräte](Fortgeschrittene-Features#ger%C3%A4te). Dabei kann es sich z.B. um das Ergebnis eines Spracherkenners handeln, der den Inhalt einer Benutzereingabe an die Dialogsteuerung liefert, oder um eine Datenbank, die auf Anfrage hin eine Liste von Datensätzen zurückliefert.
 
 ![Parameter von Eingabeknoten](images/InputNodeOptions.png)
 
 ![Parameter von Eingabeknoten](images/InputNodeOptions2.png)
 
-Die eigentliche Verarbeitung findet durch eine Liste von Mustern statt, die Sie als Parameter der Eingabeknotens angeben können. Für jedes dieser Muster erhält der Eingabeknoten eine Ausgangskante. Zur Laufzeit wird nun die tatsächliche Eingabe mit den angegebenen Mustern verglichen, und zwar in der Reihenfolge, in der die Muster angegeben sind. Das erste Muster, das auf die Eingabe passt, wird ausgewählt und der Dialog über die dazugehörige Ausgangskante fortgesetzt. Der Dialog verzweigt sich an diesem Knoten also in Abhängigkeit von der Eingabe. Gleichzeitig können Sie durch Variablenbindungen den Wert der Eingabe oder von Eingabeteilen in Variablen speichern, um zu späterem Zeitpunkt darauf zugreifen zu können. Sollte zur Laufzeit keines der angegebenen Muster auf eine Eingabe passen, so wird diese Eingabe ignoriert, und die Ausführung wartet auf die nächste Eingabe. Um dies zu verhindern, können Sie als letztes Muster der Liste das anonyme Variablenmuster `_` angeben. Dieses passt immer auf alle Eingaben, so dass Sie eine Ausgangskante für alle Eingaben erhalten, die Sie nicht vorher explizit erkannt haben. Eine detaillierte Beschreibung zu den unterschiedlichen Mustervarianten finden Sie unter ?.
+Die eigentliche Verarbeitung findet durch eine Liste von Mustern statt, die Sie als Parameter der Eingabeknotens angeben können. Für jedes dieser Muster erhält der Eingabeknoten eine Ausgangskante. Zur Laufzeit wird nun die tatsächliche Eingabe mit den angegebenen Mustern verglichen, und zwar in der Reihenfolge, in der die Muster angegeben sind. Das erste Muster, das auf die Eingabe passt, wird ausgewählt und der Dialog über die dazugehörige Ausgangskante fortgesetzt. Der Dialog verzweigt sich an diesem Knoten also in Abhängigkeit von der Eingabe. Gleichzeitig können Sie durch Variablenbindungen den Wert der Eingabe oder von Eingabeteilen in Variablen speichern, um zu späterem Zeitpunkt darauf zugreifen zu können. Sollte zur Laufzeit keines der angegebenen Muster auf eine Eingabe passen, so wird diese Eingabe ignoriert, und die Ausführung wartet auf die nächste Eingabe. Um dies zu verhindern, können Sie als letztes Muster der Liste das anonyme Variablenmuster `_` angeben. Dieses passt immer auf alle Eingaben, so dass Sie eine Ausgangskante für alle Eingaben erhalten, die Sie nicht vorher explizit erkannt haben. Eine detaillierte Beschreibung zu den unterschiedlichen Mustervarianten finden Sie unter [[Muster]].
 
 Die Bearbeitung der Muster funktioniert analog zu den Ausgabeknoten: Mit "Neu" und "Löschen" können Sie Elemente der Liste erzeugen bzw. entfernen. Per Doppelklick können Sie die Muster bearbeiten und per Klicken und Ziehen die Reihenfolge verändern.
 
@@ -132,9 +132,9 @@ Barge-In bezeichnet die Möglichkeit für den Dialogbenutzer, eine Eingabe zu t�
 
 ### Spracherkennung
 
-Der Spracherkennungsknoten ist eine Spezialvariante des [Eingabeknotens](#chInputNode), bei der Eingaben des eingebauten Spracherkenners bearbeitet werden. Die Funktionsweise ist weitestgehend mit der des allgemeinen Eingabeknoten identisch. Als Besonderheit ist zu nennen, dass Sie die Grammatik hier direkt aus einer Auswahlliste wählen und mit der Schaltfläche Ausprobieren testen können. Wählen Sie als Grammatik "\<Automatisch aus den Mustern generieren\>", so erstellt das Dialogsystem zur Laufzeit automatisch eine Grammatik für den Erkenner, der das Vokabular aus den Eingabemustern enthält. In allen anderen Fällen muss eine Grammatik vorliegen, wie sie in ? beschrieben ist.
+Der Spracherkennungsknoten ist eine Spezialvariante des [Eingabeknotens](Knoten#eingabeknoten), bei der Eingaben des eingebauten Spracherkenners bearbeitet werden. Die Funktionsweise ist weitestgehend mit der des allgemeinen Eingabeknoten identisch. Als Besonderheit ist zu nennen, dass Sie die Grammatik hier direkt aus einer Auswahlliste wählen und mit der Schaltfläche Ausprobieren testen können. Wählen Sie als Grammatik "\<Automatisch aus den Mustern generieren\>", so erstellt das Dialogsystem zur Laufzeit automatisch eine Grammatik für den Erkenner, der das Vokabular aus den Eingabemustern enthält. In allen anderen Fällen muss eine [Grammatik](Einf%C3%BChrung#grammatiken) vorliegen.
 
-Wenn eine automatisch generierte Grammatik - oder eine ohne Sprachinformation - ausgewählt wird, müssen Sie noch eine Sprache aus der Auswahlliste wählen. Die Option "\<Standardsprache\>" entspricht der unter Dialog-Einstellungen (s. ?) bestimmten Wahl. Enthält die von Ihnen gewählte Grammatik jedoch bereits eine Sprachinformation, so werden die ausgesuchten Optionen ignoriert.
+Wenn eine automatisch generierte Grammatik - oder eine ohne Sprachinformation - ausgewählt wird, müssen Sie noch eine Sprache aus der Auswahlliste wählen. Die Option "\<Standardsprache\>" entspricht der unter [Dialog-Einstellungen](Einf%C3%BChrung#dialog). Enthält die von Ihnen gewählte Grammatik jedoch bereits eine Sprachinformation, so werden die ausgesuchten Optionen ignoriert.
 
 ![Parameter des Spracherkennungsknoten](images/SpeechInNodeProperties.jpg)
 
@@ -180,7 +180,7 @@ Die speziellen Parameter dieses Knotentyps sind zum einen die Variable, der ein 
 
 ![](images/TestVariableNode.jpg)
 
-Sie können eine ausgewählte Variable auf verschiedene Werte testen. Diese Werte werden durch eine Liste von Mustern beschrieben, wobei der Knoten für jedes [Muster](#chPatterns) genau eine Ausgangskante erhält. Zur Laufzeit wird der aktuelle Wert der ausgewählten Variablen von oben nach unten mit der Liste der angegebenen Muster verglichen. Das erste passende Muster wird ausgewählt und die Ausführung über die dazugehörige Ausgangskante fortgesetzt.
+Sie können eine ausgewählte Variable auf verschiedene Werte testen. Diese Werte werden durch eine Liste von Mustern beschrieben, wobei der Knoten für jedes [[Muster]] genau eine Ausgangskante erhält. Zur Laufzeit wird der aktuelle Wert der ausgewählten Variablen von oben nach unten mit der Liste der angegebenen Muster verglichen. Das erste passende Muster wird ausgewählt und die Ausführung über die dazugehörige Ausgangskante fortgesetzt.
 
 Optional können Sie eine zusätzliche Kante einfügen, über die der Dialog fortgesetzt wird, wenn keines der angegebenen Muster passt. Wenn Sie auf diese Option verzichten und zur Laufzeit keines der Muster auf den aktuellen Wert der Variablen passt, so tritt ein Laufzeitfehler auf und die Ausführung wird abgebrochen.
 
@@ -213,7 +213,7 @@ Sprungknoten bieten die Möglichkeit, rasch von einem Dialogzustand in einen and
 
 ![Parameter des Sprungknotens](images/JumpNodeOptions.png)
 
-Das Sprungziel ist ein spezieller Parameter des Sprungknotens und ist immer der Name eines [Sprungzielknotens](#chJumpTargetNode).
+Das Sprungziel ist ein spezieller Parameter des Sprungknotens und ist immer der Name eines [Sprungzielknotens](Knoten#sprungziel).
 
 Untergraph
 ----------
@@ -235,7 +235,7 @@ Prozedurknoten
 
 ![](images/ProcNode.png)
 
-Prozedurknoten beschreiben - ähnlich wie [Untergraphknoten](#chGraphNode) - Teildialoge. Im Gegensatz zu Untergraphknoten können Prozedurknoten nicht direkt durch Kanten verbunden werden. Prozedurknoten repräsentieren vielmehr Teildialoge, die von mehreren verschiedenen Stellen aus angesprungen werden können, wobei die Ausführung des Dialogs nach Beendigung des Teildialogs wieder an die ursprüngliche Aufrufstelle zurückkehrt. Aus diesem Grund haben Prozedurknoten selbst keine Ausgänge. Es ist auch nicht möglich, eine Ausgangskante eines anderen Knotens mit einem Prozedurknoten zu verbinden. Typische Beispiele für Dialogprozeduren sind wiederkehrende Dialogmuster wie Absicherungs- oder Klärungsdialoge.
+Prozedurknoten beschreiben - ähnlich wie [Untergraphknoten](Knoten#untergraph) - Teildialoge. Im Gegensatz zu Untergraphknoten können Prozedurknoten nicht direkt durch Kanten verbunden werden. Prozedurknoten repräsentieren vielmehr Teildialoge, die von mehreren verschiedenen Stellen aus angesprungen werden können, wobei die Ausführung des Dialogs nach Beendigung des Teildialogs wieder an die ursprüngliche Aufrufstelle zurückkehrt. Aus diesem Grund haben Prozedurknoten selbst keine Ausgänge. Es ist auch nicht möglich, eine Ausgangskante eines anderen Knotens mit einem Prozedurknoten zu verbinden. Typische Beispiele für Dialogprozeduren sind wiederkehrende Dialogmuster wie Absicherungs- oder Klärungsdialoge.
 
 Um die Flexibilität von Prozedurknoten zu erhöhen, besteht zusätzlich die Möglichkeit, für eine Prozedur eine Liste von Parametern zu definieren. Diese können dann bei jedem Aufruf der Prozedur mit aktuellen Argumentwerten belegt werden. Innerhalb der Prozedur verhalten sich Parameter genau wie andere Variablen. Die Liste der Parameter können Sie bearbeiten, indem Sie die Prozedur öffnen und dann im Menü "Subdialog" den Befehl "Parameter" wählen. Es erscheint nun ein Fenster mit einer Liste der Parameter wie bei den lokalen Variablen.
 
@@ -246,7 +246,7 @@ Aufrufknoten
 
 ![](images/CallNode.png)
 
-Aufrufknoten dienen zum Aufruf von [Prozeduren](#chProcNode). Mit ihrer Hilfe kann eine Prozedur von mehreren Stellen im Dialog aus - ggf. mit unterschiedlichen Argumenten - angesprungen werden. Die speziellen Parameter sind zum einen die aufzurufende Prozedur sowie die beim Aufruf an die Prozedur zu übergebenden Argumente und die zu verarbeitenden Rückgabewerte. Jedes Argument und jeder Rückgabewert kann ein [komplexer Ausdruck](#chExpressions) sein. Argumente werden zum Zeitpunkt des Aufrufs ausgewertet und Rückgabewerte nach dem Durchlaufen der Prozedur. Es bietet sich an, für Rückgabewerte nur eine Variable anzugeben, in diese dann der jeweilige Rückgabewert gespeichert wird.
+Aufrufknoten dienen zum Aufruf von [Prozeduren](Knoten#prozedurknoten). Mit ihrer Hilfe kann eine Prozedur von mehreren Stellen im Dialog aus - ggf. mit unterschiedlichen Argumenten - angesprungen werden. Die speziellen Parameter sind zum einen die aufzurufende Prozedur sowie die beim Aufruf an die Prozedur zu übergebenden Argumente und die zu verarbeitenden Rückgabewerte. Jedes Argument und jeder Rückgabewert kann ein [komplexer Ausdruck](Ausdrücke) sein. Argumente werden zum Zeitpunkt des Aufrufs ausgewertet und Rückgabewerte nach dem Durchlaufen der Prozedur. Es bietet sich an, für Rückgabewerte nur eine Variable anzugeben, in diese dann der jeweilige Rückgabewert gespeichert wird.
 
 ![Parameter von Aufrufknoten](images/CallNodeOptions.png)
 

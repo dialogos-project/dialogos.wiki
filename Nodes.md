@@ -18,7 +18,7 @@ Start nodes have no parameter options.
 End
 ---
 
-End nodes mark the end of a dialog within the main graph. Once the End node has been reached, the entire dialog has completed its execution. For this reason, End nodes have no exit arrows. Unlike Start nodes, however, a single graph may have several End nodes present, each representing different possible conditions for ending the dialog (cf. ?).
+End nodes mark the end of a dialog within the main graph. Once the End node has been reached, the entire dialog has completed its execution. For this reason, End nodes have no exit arrows. Unlike Start nodes, however, a single graph may have several End nodes present, each representing different possible conditions for ending the dialog.
 
 There are various kinds of End nodes, depending on the type of graph employing them.
 
@@ -34,19 +34,19 @@ The End node is only available in the main graph, but there can be more than one
 
 ![](images/ContinueNode.jpg)
 
-The Continue node is only available in the context of [Global Input Handlers](#chDescGlobalHandler). Once a new input handler is added, the Continue node will become available for use within the handler graph. When a new Continue node is added to the handler graph, it will create its own exit arrow, visible on all [Input](#chInputNode) nodes in the main and sub dialogs, and the dialog will continue along that edge. There can be one or more Continue nodes present in an input handler graph, allowing each input node to have several exits. Different exits arising from the Continue node can be determined by their name, which can be viewed by mousing over the exit arrows on the Input node.
+The Continue node is only available in the context of [Global Input Handlers](Advanced-Features#global-input-handlers). Once a new input handler is added, the Continue node will become available for use within the handler graph. When a new Continue node is added to the handler graph, it will create its own exit arrow, visible on all [Input](Nodes#input) nodes in the main and sub dialogs, and the dialog will continue along that edge. There can be one or more Continue nodes present in an input handler graph, allowing each input node to have several exits. Different exits arising from the Continue node can be determined by their name, which can be viewed by mousing over the exit arrows on the Input node.
 
 ### Loop
 
 ![](images/LoopNode.jpg)
 
-The Loop node is similar to [Continue](#chEndContinueNode) in that it can only be used within a [Global Input Handler](#chDescGlobalHandler) graph. The main difference here is that this node simply returns from the Input Handler graph to the Input node. No new exit is created.
+The Loop node is similar to [Continue](Nodes#continue) in that it can only be used within a [Global Input Handler](Advanced-Features#global-input-handlers) graph. The main difference here is that this node simply returns from the Input Handler graph to the Input node. No new exit is created.
 
 ### Return
 
 ![](images/ReturnNode.png)
 
-The Return node is available in [Subgraphs](#chGraphNode) and [Procedures](#chProcNode). It behaves similarly to Continue in that it creates a new exit arrow from the Subgraph node or from every call to the Procedure which uses it. In this way, new edges can be made, allowing the main graph to call a sub-dialog, and then return to its course in the main dialog. There can be several Return nodes in a Subgraph or Procedure, each representing a different condition for leaving that state. The course of the dialog will follow the edge from which it exited and then continue along that path in the main dialog.
+The Return node is available in [Subgraphs](Nodes#subgraph) and [Procedures](Nodes#procedure). It behaves similarly to Continue in that it creates a new exit arrow from the Subgraph node or from every call to the Procedure which uses it. In this way, new edges can be made, allowing the main graph to call a sub-dialog, and then return to its course in the main dialog. There can be several Return nodes in a Subgraph or Procedure, each representing a different condition for leaving that state. The course of the dialog will follow the edge from which it exited and then continue along that path in the main dialog.
 
 Condition
 ---------
@@ -77,7 +77,7 @@ Output
 
 ![](images/OutputNode.jpg)
 
-The Output node provides a means of communication with [external devices](#chDevices). From one output node, you can simultaneously send output to several devices or several outputs to a single device. Each device has its own editable list of expressions. Each expression will be evaluated sequentially and the restult send to the respective device. The output list is executed in parallel for each device.
+The Output node provides a means of communication with [external devices](Advanced-Features#devices). From one output node, you can simultaneously send output to several devices or several outputs to a single device. Each device has its own editable list of expressions. Each expression will be evaluated sequentially and the restult send to the respective device. The output list is executed in parallel for each device.
 
 ![Output Parameters](images/en/OutputNodeOptions.jpg)
 
@@ -95,9 +95,9 @@ Normally the dialog will continue playing as soon as the output value has been s
 
 ### Speech Output Node
 
-The Speech Output node serves tp produce speech via the built-in synthesis module in DialogOS. The output speech may be generated from plain text or from complex expressions (?) similar to the more general [Output](#chOutputNode) node. To make use of plain text, simply choose Output Type Text and enter the text in the output field. To use complex expressions, choose the option Expression and enter the corresponding expression in the output field. In the menu Voices, you can choose from a list of installed voices in DialogOS to produce the speech. After selecting all these options, you can click Listen to hear how the text will be produced as speech with the chosen voice.
+The Speech Output node serves tp produce speech via the built-in synthesis module in DialogOS. The output speech may be generated from plain text or from [complex expressions](Expressions) similar to the more general [Output](Nodes#output) node. To make use of plain text, simply choose Output Type Text and enter the text in the output field. To use complex expressions, choose the option Expression and enter the corresponding expression in the output field. In the menu Voices, you can choose from a list of installed voices in DialogOS to produce the speech. After selecting all these options, you can click Listen to hear how the text will be produced as speech with the chosen voice.
 
-Unless the option 'Wait until output completed' is selected, the dialog will immediately continue its course even as the speech is taking place.
+Unless the option "Wait until output completed" is selected, the dialog will immediately continue its course even as the speech is taking place.
 
 Input
 -----
@@ -106,13 +106,13 @@ Input
 
 ![](images/InputNode.jpg)
 
-The Input node can be used to process input from external [devices](#chDevices). The input can be the result of a speech recognition system which returns the content of user input to the dialog. Another example is the output of a database query which can provide dynamic content to your dialog.
+The Input node can be used to process input from external [devices](Advanced-Features#devices). The input can be the result of a speech recognition system which returns the content of user input to the dialog. Another example is the output of a database query which can provide dynamic content to your dialog.
 
 ![Input Parameters](images/InputNodeOptions.png)
 
 ![Input Parameters](images/en/InputNodeOptions2.jpg)
 
-The processing takes place through pattern matching. A list of patterns is included as the parameters of the Input node, and these patterns can be added, deleted, or edited to correspond with expected input. Each pattern will result in an additional exit arrow from the Input node, representing the path that the dialog will take if the pattern matches successfully. In this way, the dialog can branch out along different paths depending on the input from the external device. Additionally, input values can be assigned to variables in the graph directly in the pattern, so that the assignment and pattern matching occur simultaneously. Lastly, pattern matching occurs by comparing input to each pattern in the list in a top-down manner until there is a successful match. If no patterns match the input, the dialog will ignore the current input and wait for more until it finds a successful match. To avoid this, you can use the wildcard pattern '\_' to match any input. You can find out more about wildcards and other pattern matching expressions under ?.
+The processing takes place through pattern matching. A list of patterns is included as the parameters of the Input node, and these patterns can be added, deleted, or edited to correspond with expected input. Each pattern will result in an additional exit arrow from the Input node, representing the path that the dialog will take if the pattern matches successfully. In this way, the dialog can branch out along different paths depending on the input from the external device. Additionally, input values can be assigned to variables in the graph directly in the pattern, so that the assignment and pattern matching occur simultaneously. Lastly, pattern matching occurs by comparing input to each pattern in the list in a top-down manner until there is a successful match. If no patterns match the input, the dialog will ignore the current input and wait for more until it finds a successful match. To avoid this, you can use the wildcard pattern '\_' to match any input. You can find out more about wildcards and other pattern matching expressions in the chapter on [patterns](Patterns).
 
 Editing patterns is similar to that of the Output node: clicking the buttons New and Delete will add or remove patterns from the list, while double-clicking on a pattern will open the text field for editing. You can also change the order of patterns by drag-and-drop.
 
@@ -134,9 +134,9 @@ Another possible use of this option is in the case when the Input node both send
 
 ### Speech Recognition
 
-The Speech Recognition node is a special variant of the [Input](#chInputNode) node in which input from the built-in Speech Recognition plugin can be processed. The functionality of this node is, to a great extent, identical to the Input node. The unique properties of this node, however, include the possibility of selecting a grammar directly from a drop-down list. If you have a microphone connected, you can immediately test the grammar by clicking on the button Try and saying something which the grammar can recognize. If you do not want to specify a full-fledged grammar, you can also select '\<Generate from patterns\>' and enter possible inputs line by line. The dialog system will, at runtime, automatically generate the grammar formalisms of your pattern needed by the speech recognition engine. A grammar must in all cases be present, as described in ?.
+The Speech Recognition node is a special variant of the [Input](Nodes#input) node in which input from the built-in Speech Recognition plugin can be processed. The functionality of this node is, to a great extent, identical to the Input node. The unique properties of this node, however, include the possibility of selecting a grammar directly from a drop-down list. If you have a microphone connected, you can immediately test the grammar by clicking on the button Try and saying something which the grammar can recognize. If you do not want to specify a full-fledged grammar, you can also select '\<Generate from patterns\>' and enter possible inputs line by line. The dialog system will, at runtime, automatically generate the grammar formalisms of your pattern needed by the speech recognition engine. A [grammar](Introduction#grammars) must in all cases be present.
 
-If an automatically generated grammar, or one with no language information specified, is selected, you must also select a language from a drop-down list. The option '\<Default Language\>' under Dialog Settings is the default choice. If the selected grammar already contains information about the language, this option can be ignored.
+If an automatically generated grammar, or one with no language information specified, is selected, you must also select a language from a drop-down list. The option '\<Default Language\>' under [Dialog Settings](Introduction#dialogue) is the default choice. If the selected grammar already contains information about the language, this option can be ignored.
 
 ![Speech Recognition Parameters](images/en/SpeechInNodeProperties.jpg)
 
@@ -159,7 +159,7 @@ The Start NXT Program starts a program on NXT which controls a LEGO Mindstorms r
 
 ![](images/StopProgramNode.JPG)
 
-The Stop NXT Program checks whether a program is currently in progress, and if there is, stops it. By default, this node has only one exit along which the dialog will continue, however, the option 'Check first whether a program is running' will create a second edge to exit along if no other program is running.
+The Stop NXT Program checks whether a program is currently in progress, and if there is, stops it. By default, this node has only one exit along which the dialog will continue, however, the option "Check first whether a program is running" will create a second edge to exit along if no other program is running.
 
 ![](images/en/StopProgramNodeProperties.jpg)
 
@@ -180,7 +180,7 @@ The Set Variable node has specific parameters for choosing a variable from a dro
 
 ![](images/TestVariableNode.jpg)
 
-The Test Variable node allows you to test a variable for different values. This node provides a list view for defining one or more values with which to test a specified variable. These values can be thought of as [Patterns](#chPatterns) which will be matched with the data stored in the variable, and each value will result in one new exit from the Test Variable node. The dialog will continue along the edge whose value evaluates to true in this node. The patterns will be matched with the variable in a top-down manner at runtime. The first pattern to provide a match will be chosen and the dialog will exit along the corresponding edge of the pattern.
+The Test Variable node allows you to test a variable for different values. This node provides a list view for defining one or more values with which to test a specified variable. These values can be thought of as [patterns](Patterns) which will be matched with the data stored in the variable, and each value will result in one new exit from the Test Variable node. The dialog will continue along the edge whose value evaluates to true in this node. The patterns will be matched with the variable in a top-down manner at runtime. The first pattern to provide a match will be chosen and the dialog will exit along the corresponding edge of the pattern.
 
 Optionally, you can insert an additional edge along which the dialog can continue when no patterns match. You can do this by checking the box 'Add edge for all other values' at the bottom of the pattern list. If this option is not selected and no patterns are matched at runtime, an error will be produced and the dialog will be terminated.
 
@@ -191,7 +191,7 @@ Script
 
 ![](images/ScriptNode.png)
 
-Script Script NodeNodes Script NodesThe Script node adds flexibility to the dialog model by giving you the possibility of implementing your own code, especially with respect to manipulating variables within a graph. Scripts can make use of built-in functions for added convenience.
+The Script node adds flexibility to the dialog model by giving you the possibility of implementing your own code, especially with respect to manipulating variables within a graph. Scripts can make use of built-in functions for added convenience.
 
 ![Script Parameters](images/en/ScriptNodeOptions.jpg)
 
@@ -202,18 +202,18 @@ Label
 
 ![](images/JumpTargetNode.png)
 
-Nodes Label NodeLabel nodes can be placed within any graph or subgraph. They serve as the target to which the Goto node will jump. The Label node has only one edge along which the dialog will continue, if a Goto node has selected this label as its target. The Label node has no parameters.
+Label nodes can be placed within any graph or subgraph. They serve as the target to which the Goto node will jump. The Label node has only one edge along which the dialog will continue, if a Goto node has selected this label as its target. The Label node has no parameters.
 
 Goto
 ----
 
 ![](images/JumpNode.png)
 
-Nodes Goto NodeThe Goto node can be used to jump from one point in the dialog to another. It is designed to partner with a Label node as its destination target. The target label may be placed within the currently active graph or within higher-level graphs. The Goto node cannot jump to lower-level graphs (subgraphs within the current graph) or same-level graphs (subgraphs called on the same level as the current subgraph). All variables which were only active in the subgraph will be lost (along with their content) by jumping into a higher-level graph.
+The Goto node can be used to jump from one point in the dialog to another. It is designed to partner with a Label node as its destination target. The target label may be placed within the currently active graph or within higher-level graphs. The Goto node cannot jump to lower-level graphs (subgraphs within the current graph) or same-level graphs (subgraphs called on the same level as the current subgraph). All variables which were only active in the subgraph will be lost (along with their content) by jumping into a higher-level graph.
 
 ![Goto Parameters](images/en/JumpNodeOptions.jpg)
 
-The Goto option is a special parameter of the Goto node and from it you can select a [Label](#chJumpTargetNode) name from a drop-down list of all possible goto targets.
+The Goto option is a special parameter of the Goto node and from it you can select a [Label](Nodes#label) name from a drop-down list of all possible goto targets.
 
 Subgraph
 --------
@@ -235,7 +235,7 @@ Procedure
 
 ![](images/ProcNode.png)
 
-The Procedure node is similar to [Subgraphs](#chGraphNode) in that they represent subdialogs. The main difference is that Procedure nodes can take parameters and send return values. Procedures must be called via the Call node and in this way, can be linked to the dialog graph.
+The Procedure node is similar to [Subgraphs](Nodes#subgraph) in that they represent subdialogs. The main difference is that Procedure nodes can take parameters and send return values. Procedures must be called via the Call node and in this way, can be linked to the dialog graph.
 
 Procedure nodes are meant to be subdialogs which can be called from many different positions within the dialog graph. In this way, calls to a procedure will execute the subgraph, but then immediately jump back to the position in the main graph after completion. For this reason, the Procedure node has no edges itself and cannot be connected to other nodes. Typical uses of this node include modeling recurrent graph patterns such as confirmation or clarification dialogs.
 
@@ -248,7 +248,7 @@ Call
 
 ![](images/CallNode.png)
 
-The Call node is designed to function in relation to [procedures](#chProcNode). Namely, the Call node is paired with the label of a Procedure node and will execute the procedure with specified argument values. The parameter options of this node include the name of the procedure it will call, the values of the arguments it takes, and the variables which will store return values. Argument and return values may be entered as a [complex expression](#chExpressions); argument values will be evaluated when the procedure is called, and return values once the procedure has finished executing.
+The Call node is designed to function in relation to [procedures](Nodes#procedure). Namely, the Call node is paired with the label of a Procedure node and will execute the procedure with specified argument values. The parameter options of this node include the name of the procedure it will call, the values of the arguments it takes, and the variables which will store return values. Argument and return values may be entered as a [complex expression](Expressions); argument values will be evaluated when the procedure is called, and return values once the procedure has finished executing.
 
 ![Call Parameters](images/en/CallNodeOptions.jpg)
 
