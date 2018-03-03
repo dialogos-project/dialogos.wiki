@@ -28,4 +28,4 @@ If the dialog model is done, you can start testing the functionalily without NXT
 
 In case you encounter errors in your model, you can also use the built-in [debugger](#chDebug) to go through your dialoge stepwise or to pause at selected breakpoints. If you are now curious about the possibilities of Dialog OS, it is advisable to start with going through an overview of the available node types in the [next chapter](#chNodes). One interesting example is the use of [variable nodes](#chVariableNodes) which can be used for example to count the number of executions of a NXT program. By using complex [expressions](#chExpressions), you can also use your [variables](#chVariables) in speech synthesis in such.
 
-Next page: [[Nodes]]
+**Next page:** [[Nodes]]
