@@ -36,3 +36,6 @@ Besides the built-in functions in DialogOS (cf. ?), you can also write custom fu
 ![Custom Functions](images/en/OwnFunctions.jpg)
 
 When double-clicking on a module, a new text box will appear in which functions can be defined using the DialogOS scripting language (cf. ?). Custom functions can be used on the dialog level where they were defined and in every subgraph of that level. Examples for useful functions are type converters and recurrent complex calculations.
+
+
+[Test](Ausdrücke#ausdr%C3%BCcke-und-operatoren)
