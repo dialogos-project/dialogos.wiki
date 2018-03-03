@@ -23,7 +23,7 @@ Declares a new variable. Declarations consist of the data type and the name for 
             "wednesday" ] };`
 
 **Assignments:**  
-Each variable declared in the same script scope or defined in DialogOS can be assigned a new value. The available assignment operators are =, +=, -=, /= and \*= (cf. ?). The postfix and prefix notation of ++ and -- on variables can also be viewed as an assignment, since `a = a + 1;` is equal to `a += 1;` and `a++;` or `++a;`.
+Each variable declared in the same script scope or defined in DialogOS can be assigned a new value. The available [assignment operators](Expressions#operators) are =, +=, -=, /= and \*=. The postfix and prefix notation of ++ and -- on variables can also be viewed as an assignment, since `a = a + 1;` is equal to `a += 1;` and `a++;` or `++a;`.
 
 **Returns:**  
 Within functions, it is important that a value of the correct type is returned at the end. This holds true for all data types except void. A return statement always consists of the keyword *return* followed by an expression that evaluates to the function's return type. For functions that return void, the return statement consists only of the keyword *return*. Examples: 
@@ -239,7 +239,7 @@ Converts `s` to a `real`. Returns *undefined* if conversion fails.
 Prints a string representation of `v` to stdout.
 
 `printf(string a, ...)`  
-Prints all following parameters in the format `a`.
+Prints all following parameters in the [format](https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html#syntax) `a`.
 
 `struct put(struct str, string a, 'a x)`  
 The counterpart to `get(struct, string)`.

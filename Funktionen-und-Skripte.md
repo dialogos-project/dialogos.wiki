@@ -21,7 +21,7 @@ Eine Deklaration beschreibt die Erstellung neuer Variablen. Sie besteht aus dem 
 `struct kompletteStruktur = { datum={wochentag="montag", monat="mai"}, wochentage=[montag, dienstag, mittwoch] };`
 
 **Zuweisungen:**  
-Jeder Variable, die im selben Skriptabschnitt deklariert oder in DialogOS festgelegt wurde, kann ein neuer Wert zugewiesen werden. Dies funktioniert mit den Zuweisungsoperatoren =, +=, -=, /= und \*= (vgl. ?). Auch die Verwendung der Post- und Präfixe ++ und -- bei Variablen lässt sich als Zuweisungsbefehl verstehen, beispielsweise entspricht `a = a+1;` den Befehlen `a += 1;` und `a++;` bzw. `++a;`.
+Jeder Variable, die im selben Skriptabschnitt deklariert oder in DialogOS festgelegt wurde, kann ein neuer Wert zugewiesen werden. Dies funktioniert mit den [Zuweisungsoperatoren](Ausdr%C3%BCcke#ausdr%C3%BCcke-und-operatoren) =, +=, -=, /= und \*=. Auch die Verwendung der Post- und Präfixe ++ und -- bei Variablen lässt sich als Zuweisungsbefehl verstehen, beispielsweise entspricht `a = a+1;` den Befehlen `a += 1;` und `a++;` bzw. `++a;`.
 
 **Rückgabe:**  
 Innerhalb von Funktionen ist es wichtig, dass am Ende ein Wert zurückgegeben wird, der dem festgelegten Rückgabetyp entspricht. Dies gilt für alle Datentypen außer void. Eine Rückgabeanweisung besteht immer aus dem Befehl `return` und einem anschließenden Ausdruck, der zu einem Wert des Datentyps ausgewertet wird. Bei `void` beschränkt sich die Anweisung auf den `return`-Befehl. Eine Rückgabe sieht also beispielsweise wie folgt aus:
@@ -214,7 +214,7 @@ print(`'a` `v`)
 Gibt eine String-Repräsentation von `v` auf der Kommandozeilen-Ebene (stdout) zurück.
 
 `printf(string a, ...)`  
-?
+Gibt alle übergebenen Argument aus, im [Format](https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html#syntax) `a`.
 
 `struct put(struct str, string a, 'a x)`  
 Gibt eine Struktur zurück, die `str` entspricht und zusätzlich ein Element `a` mit dem Wert `x` enthält. Falls die Struktur `str` `a` bereits enthält, wird der Wert überschrieben.
@@ -233,9 +233,6 @@ Gibt eine Kopie von `list` in umgedrehter Form zurück.
 
 `int round(real r)`  
 Rundet `r` zum nächstliegenden Wert des Typs `int`.
-
-`showDialog(...)`  
-?
 
 `list sort(list list)`  
 Gibt eine sortierte Liste mit dem gleichen Inhalt wie die Liste `list` zurück. Alle Elemente von `list` müssen dabei vom gleichen Typ sein.
