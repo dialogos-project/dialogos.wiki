@@ -9,6 +9,6 @@ Auf den folgenden Seiten wird erklärt, wie man DialogOS verwendet.
 4. [[Einen Dialog ausführen|Einen-Dialog-ausführen]]
 5. [[Ausdrücke|Ausdrücke]]
 6. [[Muster|Muster]]
-7. [[Funktionen und Skripte|FunktionenSkripte]]
-8. [[Fortgeschrittene Features|FortgeschritteneFeatures]]
+7. [[Funktionen und Skripte|Funktionen-und-Skripte]]
+8. [[Fortgeschrittene Features|Fortgeschrittene-Features]]
 
