@@ -1,6 +1,3 @@
-Fortgeschrittene Features
-=================
-
 Nachfolgend können Sie nachlesen, wie Sie eigene Eingabehandler, Geräteverbindungen und Funktionen erstellen und verwalten.
 
 Geräte
