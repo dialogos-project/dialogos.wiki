@@ -3,19 +3,19 @@
 Overview
 --------
 
-Dialog OS is a dialog management tool which provides a unique environment for developing, testing, and deploying spoken-dialog applications.
+DialogOS is a dialog management tool which provides a unique environment for developing, testing, and deploying spoken-dialog applications.
 
 <img align="right" src="images/ExampleStart.png" />
 Dialog models are represented as finite state automatons. In this way, a simple dialog is depicted as a graph consisting of nodes (dialog states), as well as directed edges (transitions), binding each node. The automaton begins with a Start node, and depending on user reactions and input, the dialog will follow appropriate transition edges to reach the next node representing the next state in the dialog. Each state is typically associated with a system response or an input request, and the dialog schema is encoded by the order of dialog states.
 
-Dialog OS contains built-in components for speech recognition and synthesis, as well as modules for controlling a LEGO Mindstorm robot. The system also makes use of an interface for communicating with external modules of various sorts. These modules can include other speech recognition engines, displays, databases (such as an SQL database), or other communication devices.
+DialogOS contains built-in components for speech recognition and synthesis, as well as modules for controlling a LEGO Mindstorm robot. The system also makes use of an interface for communicating with external modules of various sorts. These modules can include other speech recognition engines, displays, databases (such as an SQL database), or other communication devices.
 
 
 
 Developing a Dialog Model
 -------------------------
 
-Dialog OS provides a graphical user interface in which you can create new dialog states simply by adding nodes to the canvas and connecting them via built-in edges.
+DialogOS provides a graphical user interface in which you can create new dialog states simply by adding nodes to the canvas and connecting them via built-in edges.
 
 A dialog model consists of the following components:
 
@@ -33,16 +33,16 @@ Each of these components are described in detail in the following sections.
 <img align="right" src="images/en/ContextMenu.jpg" />
 The most important aspect of the model is the representation of a dialog sequence as a cascaded finite-state automaton. It is depicted as a graph containing multiple nodes binded by various edges. There are different types of nodes available, each of which perform specific tasks.
 
-Each node in the graph is rendered as a colored rectangular box. A new node can be created by right-clicking or control-clicking on the canvas and selecting a node type from the drop-down list, or dragging a node to the canvas from the Drag-and-Drop toolbar. Each node also has one or more small arrows extending below it, specifying the exit from that particular state. A description of the exit appears by holding the mouse cursor over the arrow.
+Each node in the graph is rendered as a colored rectangular box. A new node can be created by right-clicking or control-clicking on the canvas and selecting a node type from the drop-down list, or dragging a node to the canvas from the [Drag-and-Drop toolbar](Introduction#drag-and-drop). Each node also has one or more small arrows extending below it, specifying the exit from that particular state. A description of the exit appears by holding the mouse cursor over the arrow.
 
-A description of each node can be found in ?.
+A description of each node can be found in the chapter on [nodes](Nodes).
 
 <img align="right" src="images/DrawEdge.JPG" />
 To connect two nodes, simply click and drag an arrow from one node onto the another. Potential target nodes will light up when an arrow is dragged over it. After releasing the mouse button, a directed edge in the form of a colored line will be created between the two. Each exit arrow can only link to a single node, however a node may have several different exit arrows linking to itself or to various other nodes.
 
-Nodes and edges can be deleted quickly by clicking on each one individually with the mouse and selecting Edit-\>Delete, or pressing delete from the keyboard.
+Nodes and edges can be deleted quickly by clicking on each one individually with the mouse and selecting Edit -> Delete, or pressing delete from the keyboard.
 
-When Dialog OS starts up or a new document is created, a window opens which automatically includes a Start node. Each graph only has one Start node marking the beginning of the dialog sequence. The size of the workspace can be adjusted by selecting Graph-\>Canvas Size and entering values for the width and height of the canvas.
+When DialogOS starts up or a new document is created, a window opens which automatically includes a Start node. Each graph only has one Start node marking the beginning of the dialog sequence. The size of the workspace can be adjusted by selecting Graph -> Canvas Size and entering values for the width and height of the canvas.
 
 ![Workspace Settings](images/en/CanvasOptions.jpg)
 
@@ -54,9 +54,9 @@ A toolbar is provided above the workspace iwhich provides quick access to certai
 
 The Select, Scroll, and Delete options of the toolbar will automatically switch the workspace into Editing Mode. With the Select option, you can select and modify existing nodes, as well as create new ones. The Scroll option allows you to quickly scroll through the workspace, while the Delete option makes it easy to delete many nodes at once.
 
-The Run, Debug, and Wizard of Oz options, on the other hand, enable you to effortlessly execute and test your dialog model. Detailed instructions of these functions can be found in the respective sections ?, ? und ?.
+The [Run](Running-a-Dialogue), [Debug](Running-a-Dialogue#debugging-a-dialog), and [Wizard of Oz](Running-a-Dialogue#testing-a-dialog) options, on the other hand, enable you to effortlessly execute and test your dialog model.
 
-One final option in the toolbar is Show Gridwhich snaps each node to a grid for better alignment. In addition, you can automatically align nodes to an axis using the Shift button and selecting an alignment scheme, such as horizontally or vertically.
+One final option in the toolbar is Show Grid, which snaps each node to a grid for better alignment. In addition, you can automatically align nodes to an axis using the Shift button and selecting an alignment scheme, such as horizontally or vertically.
 
 #### Procedures
 
@@ -73,17 +73,17 @@ To the right side of the workspace you will find the Drag-and-Drop toolbar for q
 
 Variables and built-in functions add flexibility to graphs or subgraphs by making it possible to save and access information from different data structures. Variables declared within a graph can be accessed by any node within that graph. In this way, data from external input can be stored and accessed, and dynamic output generated at runtime can be sent to the user.
 
-Each variable has a name, which must be distinct within a graph or subgraph, type, and an optional default value. A list of all variables within a graph can be found by selecting it from the menu Graph-\>Variables. From here, variables may be added, deleted, or edited.
+Each variable has a name, which must be distinct within a graph or subgraph, type, and an optional default value. A list of all variables within a graph can be found by selecting it from the menu Graph -> Variables. From here, variables may be added, deleted, or edited.
 
 ![Variable List](images/en/Variables.jpg)
 
-Dialog OS comes with a set of [built-in functions](#chBuiltInFuncs) for building more complex expressions in your dialog model. In addition, you can define your own functions by selecting Graph-\>Functions from the menu. For a more detailed description on building custom functions, see section ?.
+DialogOS comes with a set of [built-in functions](#chBuiltInFuncs) for building more complex expressions in your dialog model. In addition, you can [define your own functions](Advanced-Features#custom-functions) by selecting Graph -> Functions from the menu.
 
-For a description of all data types, expressions, and functions, please see section ?.
+For a description of all data types, expressions, and functions, please see the page on [Functions and Scripts](Functions-and-Scripts).
 
 ### Grammars
 
-Grammars are used whenever a Speech Recognition node is used in the dialog model (cf.?). The node must select a grammar for recognition and all possible utterances must be predefined in the grammar. The set of formal rules used to describe possible utterances is also a grammar. All grammars can be viewed and edited from within the grammar manager by selecting Graph-\>Grammar.
+Grammars are used whenever a [Speech Recognition node](Nodes#speech-recognition) is used in the dialog model. The node must select a grammar for recognition and all possible utterances must be predefined in the grammar. The set of formal rules used to describe possible utterances is also a grammar. All grammars can be viewed and edited from within the grammar manager by selecting Graph -> Grammar.
 
 ![](images/en/Grammars.jpg)
 
@@ -96,14 +96,14 @@ The grammar format used to define a format is *Augmented BNF* (ABNF). ABNF is a 
     $yes = ( yes | yep ) [ please | thanks ] | right | correct;
     $no = ( no | nope | wrong );
 
-Each grammar must have exactly one base rule (*root*, here: `answer`) defined, establishing which statements the user can make. Each rule can recursively call other rules. Alternative expressions can be separated into partial statements using the pipe symbol '|' and surrounding the beginning and end with parentheses. Optional alternative statements are designated using the square brackets, '[' and ']' around partial phrases. If you wish, you can also declare the language of the grammar (here: `language` `English`). However, if you do not specify the language, you will have to do so in each Speech Recognition node.
+Each grammar must have exactly one base rule (*root*, here: `answer`) defined, establishing which statements the user can make. Each rule can recursively call other rules. Alternative expressions can be separated into partial statements using the pipe symbol '|' and surrounding the beginning and end with parentheses. Optional alternative statements are designated using the square brackets, '[' and ']' around partial phrases. If you wish, you can also declare the language of the grammar (here: `language English`). However, if you do not specify the language, you will have to do so in each Speech Recognition node.
 
 Settings
 --------
 
 ### Dialogue
 
-Several different choices for settings are listed in the Dialog menu item. Alongside the features Devices (cf. ?) and Native Code, there are options for Lego Mindstorms NXT, Speech Recognition and Speech Synthesis modules.
+Several different choices for settings are listed in the Dialog menu item. Alongside the features [Devices](Advanced-Features#devices) and Native Code, there are options for Lego Mindstorms NXT, Speech Recognition and Speech Synthesis modules.
 
 For Speech Recognition and Speech Synthesis, there are options for choosing the language and a corresponding voice for your dialog model.
 
@@ -114,12 +114,12 @@ For Speech Recognition and Speech Synthesis, there are options for choosing the 
 ### Nodes
 
 <img align="right" src="images/en/NodeMenu.jpg" />
-The Nodes menu offers different functions for controlling the appearance of one or more nodes. For example, you can change the color of nodes by selecting Nodes-&gt;Color and choosing from a preset list or from a color scale. You can also align nodes by click-dragging and selecting a set of nodes, choosing Nodes-&gt;Align from the menu, and picking an alignment scheme, such as along a vertical or horizontal line.
+The Nodes menu offers different functions for controlling the appearance of one or more nodes. For example, you can change the color of nodes by selecting Nodes -> Color and choosing from a preset list or from a color scale. You can also align nodes by click-dragging and selecting a set of nodes, choosing Nodes -> Align from the menu, and picking an alignment scheme, such as along a vertical or horizontal line.
 
-Additionally, you can group several nodes together by selecting Nodes-&gt;Group.This has the effect of applying a change to one node over all nodes in the group, simplifying the editing process. To ungroup nodes, simply select Nodes-&gt;Ungroup. You can also convert several nodes into a subgraph by selecting Nodes-&gt;Collate.
+Additionally, you can group several nodes together by selecting Nodes -> Group.This has the effect of applying a change to one node over all nodes in the group, simplifying the editing process. To ungroup nodes, simply select Nodes -> Ungroup. You can also convert several nodes into a subgraph by selecting Nodes -> Collate.
 
-You can search for one or more nodes using the Nodes-&gt;Find option and entering the node name, node type, or variables used by the node as search criteria.
+You can search for one or more nodes using the Nodes -> Find option and entering the node name, node type, or variables used by the node as search criteria.
 
-Lastly, you can set breakpoints for use with the debugger (cf. ?) to pause at a specific node during runtime. Simply click on a node and select Nodes-&gt;Set Breakpoint from the menu to add a new breakpoint on a node, or Nodes-&gt;Clear Breakpoint to remove it.
+Lastly, you can set breakpoints for use with the [debugger](Running-a-Dialogue#debugging-a-dialog) to pause at a specific node during runtime. Simply click on a node and select Nodes -> Set Breakpoint from the menu to add a new breakpoint on a node, or Nodes -> Clear Breakpoint to remove it.
 
 **Next page:** [[Quickstart]]
