@@ -1,6 +1,6 @@
 [[(this page in German)|Funktionen-und-Skripte]]
 
-This chapter describes the DialogOS scripting language used in [script nodes](#chScriptNode) and [user-defined functions](#chDescOwnFunctions). This section begins by listing all statement types, continues with descriptions of conditions and loops, and ends with details of all built-in helper functions available to simplify data access.
+This chapter describes the DialogOS scripting language used in [script nodes](Nodes#script) and [user-defined functions](Advanced-Features#custom-functions). This section begins by listing all statement types, continues with descriptions of conditions and loops, and ends with details of all built-in helper functions available to simplify data access.
 
 A script can be viewed as a sequence of statements evaluated in order. A function consists of a function header containing the return type, function name and parameters in the order given, and a function body enclosed in curly brackets. An arbitrary number of parameters can be given as an expression of the form `type1 name1, type2 name2, ...` in parentheses. If the return type is not void, the function must return a value.
 
@@ -114,7 +114,7 @@ for(int fact = 1; num \>1; fact \*= num--);
 Built-in functions in DialogOS
 -------------------------------
 
-DialogOS contains the following built-in functions for use in user-defined functions (?) as well as [script nodes](#chScriptNode).
+DialogOS contains the following built-in functions for use in [user-defined functions](Advanced-Features#custom-functions) as well as [script nodes](Nodes#script).
 
 `int abs(int i)`  
 Returns the absolute value of the integer `i`

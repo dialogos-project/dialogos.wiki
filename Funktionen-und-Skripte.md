@@ -1,6 +1,6 @@
 [[(diese Seite auf Englisch)|Functions-and-Scripts]]
 
-In diesem Kapitel wird beschrieben, wie die Skriptsprache von DialogOS, die in [Skriptknoten](#chScriptNode) und [eigenen Funktionen](#chDescOwnFunctions) verwendet wird, aufgebaut ist. In dem ersten Abschnitt wird allgemein beschrieben welche Befehle es gibt, in einem weiteren Abschnitt Bedingungen und Schleifen und schließlich in einem letzten Abschnitt Hilfsfunktionen, die DialogOS zur Verfügung stellt, um Datenzugriffe zu vereinfachen.
+In diesem Kapitel wird beschrieben, wie die Skriptsprache von DialogOS, die in [Skriptknoten](Knoten#skriptknoten) und [eigenen Funktionen](Fortgeschrittene-Features#eigene-funktionen) verwendet wird, aufgebaut ist. In dem ersten Abschnitt wird allgemein beschrieben welche Befehle es gibt, in einem weiteren Abschnitt Bedingungen und Schleifen und schließlich in einem letzten Abschnitt Hilfsfunktionen, die DialogOS zur Verfügung stellt, um Datenzugriffe zu vereinfachen.
 
 Ein Skript lässt sich als Folge von Befehlen verstehen, die von oben nach unten abgearbeitet wird. Eine Funktion besteht aus einem Funktionskopf, der Rückgabetyp, Funktionsname und Parameter in der genannten Reihenfolge enthält, und einem Funktionskörper, der wie ein Skript aufgebaut ist und mit Mengenklammern vor dem ersten und nach dem letzten Befehl gekennzeichnet wird. Dabei werden die beliebig vielen Parameter als Ausdruck der Form `(Typ1 Name1, Typ2 Name2,...)` hinter den Funktionsnamen geschrieben. Ist der Rückgabetyp nicht `void` ("nichts"), so muss die Funktion Werte zurückliefern.
 
@@ -87,7 +87,7 @@ Wenn der Befehlsblock hinter dem Schleifenkopf leer ist, muss ein Semikolon hint
 Hilfsfunktionen in DialogOS
 ----------------------------
 
-DialogOS stellt folgende eingebaute Funktionen zur Verfügung, die innerhalb von eigenen Funktionen (s. ?) und [Skriptknoten](#chScriptNode) verwenden werden können. Manche Funktionen können Argumente von beliebigem Datentyp verwenden; dies ist unten durch `'a` gekennzeichnet.
+DialogOS stellt folgende eingebaute Funktionen zur Verfügung, die innerhalb von [eigenen Funktionen](Fortgeschrittene-Features#eigene-funktionen) und [Skriptknoten](Knoten#skriptknoten) verwenden werden können. Manche Funktionen können Argumente von beliebigem Datentyp verwenden; dies ist unten durch `'a` gekennzeichnet.
 
 `int abs(int i)`  
 Gibt den absoluten Wert einer Zahl `i` zurück.
@@ -123,16 +123,16 @@ Gibt zurück, ob `infix` in `s` enthalten ist.
 `bool contains(struct str, string key)`  
 Gibt zurück, ob eine Struktur `str` das Label `key` beinhaltet.
 
-`struct currentDate`  
+`struct currentDate()`  
 Gibt die momentane Uhrzeit als Struktur der Form `{ day:int, month:int, year:int }` zurück.
 
-`struct currentTime`  
+`struct currentTime()`  
 Gibt das momentane Datum als Struktur der Form `{ h:int, m:int }` zurück.
 
-`int currentTimeMillis`  
+`int currentTimeMillis()`  
 Gibt den genauen Zeitabstand zwischen der momentan Uhrzeit und der um Mitternacht am 1. Januar 1970 in Milisekunden zurück.
 
-`struct currentWeekday`  
+`struct currentWeekday()`  
 Gibt den momentanen Wochentag und die Kalenderwoche als Struktur der Form `{ day:int, week:int }` zurück. Wochentage beginnen bei 0: 0=Sonntag, 1=Montag, ...
 
 `bool empty(list l)`  
