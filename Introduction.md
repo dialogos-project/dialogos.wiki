@@ -66,7 +66,7 @@ To the left side of the workspace you will find an hierarchical index of all pro
 
 #### Drag-and-Drop
 
-<img align="right" src="images/en/DragAndDropMenu.JPG" />
+<img align="right" src="images/en/DragAndDropMenu.jpg" />
 To the right side of the workspace you will find the Drag-and-Drop toolbar for quickly and easily inserting new nodes onto your canvas. Simply click on one of the available node types, press and hold while dragging your mouse to the canvas. After releasing your mouse button, the new node will be positioned on the canvas at the point to which it was dragged. The types of nodes present in the Drag-and-Drop toolbar correspond to all nodes available by right-clicking on the canvas and selecting a node from the Context Menu.
 
 ### Variables

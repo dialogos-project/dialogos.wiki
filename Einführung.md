@@ -64,7 +64,7 @@ Zur linken Seite der Arbeitsfläche erhalten Sie eine Übersicht über die Hiera
 
 #### Drag&Drop-Leiste
 
-<img align="right" src="images/DragAndDropMenu.JPG" />
+<img align="right" src="images/DragAndDropMenu.jpg" />
 Auf der rechten Seite der Arbeitsfläche befindet sich eine Symbolleiste, die es ermöglicht, per Drag &amp; Drop neue Knoten in der Arbeitsfläche einzufügen. Hierzu drücken Sie die linke Maustaste über einem auswählbaren Knotentyp und halten diese gedrückt, während Sie den Mauszeiger in die Arbeitsfläche ziehen. Beim Loslassen wird der neue Knoten dann am Punkt des Mauszeigers erstellt. Die Auswahl der Knotentypen entspricht aller Knoten, die auch im Kontextmenü Knoten erstellen zur Verfügung stehen.
 
 

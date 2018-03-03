@@ -149,7 +149,7 @@ Die beiden NXT-Knoten "NXT Programm starten" und "NXT Programm stoppen" ermögli
 
 ### NXT Programm starten
 
-![](images/StartProgramNode.JPG)
+![](images/StartProgramNode.jpg)
 
 Der Knotentyp "NXT Programm starten" startet ein Programm auf dem LEGO-Mindstorms-Roboter. Als einziger Parameter in diesem Knoten wird der Name des aufzurufenden Programms verwendet. Mit der Schaltfläche "Auswählen" kann man sich alle Programme auf dem angeschlossenen NXT anzeigen lassen und eines auswählen. Wird der Knoten ausgeführt, so wird das Programm auf dem NXT gestartet und der Knoten danach wieder verlassen.
 
