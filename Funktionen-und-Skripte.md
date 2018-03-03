@@ -1,6 +1,3 @@
-Funktionen und Skripte
-======================
-
 In diesem Kapitel wird beschrieben, wie die Skriptsprache von DialogOS, die in [Skriptknoten](#chScriptNode) und [eigenen Funktionen](#chDescOwnFunctions) verwendet wird, aufgebaut ist. In dem ersten Abschnitt wird allgemein beschrieben welche Befehle es gibt, in einem weiteren Abschnitt Bedingungen und Schleifen und schließlich in einem letzten Abschnitt Hilfsfunktionen, die DialogOS zur Verfügung stellt, um Datenzugriffe zu vereinfachen.
 
 Ein Skript lässt sich als Folge von Befehlen verstehen, die von oben nach unten abgearbeitet wird. Eine Funktion besteht aus einem Funktionskopf, der Rückgabetyp, Funktionsname und Parameter in der genannten Reihenfolge enthält, und einem Funktionskörper, der wie ein Skript aufgebaut ist und mit Mengenklammern vor dem ersten und nach dem letzten Befehl gekennzeichnet wird. Dabei werden die beliebig vielen Parameter als Ausdruck der Form `(Typ1 Name1, Typ2 Name2,...)` hinter den Funktionsnamen geschrieben. Ist der Rückgabetyp nicht `void` ("nichts"), so muss die Funktion Werte zurückliefern.
@@ -285,4 +282,4 @@ Gibt eine Kopie von `s` zurück, in der alle Buchstaben zu Großbuchstaben konve
 Gibt eine Liste mit allen Werten aus `str` zurück.
 
 
-Nächste Seite: [[Fortgeschrittene Features|FortgeschritteneFeatures]]
+**Nächste Seite:** [[Fortgeschrittene Features|Fortgeschrittene-Features]]
