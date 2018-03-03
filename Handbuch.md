@@ -1,6 +1,3 @@
-Handbuch
-========
-
 Auf den folgenden Seiten wird erklärt, wie man DialogOS verwendet.
 
 1. [[Einführung|Einführung]]
