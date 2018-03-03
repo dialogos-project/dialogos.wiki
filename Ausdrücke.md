@@ -104,4 +104,4 @@ Jeder Funktionsaufruf lässt sich auch als Ausdruck verstehen, wobei der Datenty
 Außerdem gibt es die Möglichkeit, Werte aus einer Struktur in Form eines Ausdrucks Strukturname.Label zu erhalten, wenn der Datentyp des Strukturelements bekannt ist. Beispielsweise erhält man bei einer Struktur `struct={ eins=1, zwei=2 }` durch den Ausdruck `struct.eins` den Wert von 'eins', nämlich 1.
 
 
-Nächste Seite: [[Muster|Muster]]
+**Nächste Seite:** [[Muster|Muster]]
