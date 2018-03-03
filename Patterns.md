@@ -23,13 +23,11 @@ The following list gives an overview of pattern variants and their corresponding
 
 -   **Regular expressions (/regexp/ = (Variables)):**    Regular expressions can be used as patterns if and only if the value of the input is a string. Regular expressions make it possible to assign substrings to variables. For example, you can extract the name of an artist from the string "I want to hear a song from Robbie Williams", using the regular expression:
 
-    `/I want to listen to a song from
-            (.*)/=(artist)`
+    `/I want to hear a song from (.*)/=(artist)`
 
     The content of ".\*" will thus be assigned to the variable *artist*. This also works with multiple variables, such as:
 
-    `/I want to listen to (.*) from
-            (.*)/=(song,artist)`
+    `/I want to listen to (.*) from (.*)/=(song,artist)`
 
 	The content of the n-th set of parantheses will be assigned to the n-th variable of the right-hand list.
 

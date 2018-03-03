@@ -53,8 +53,6 @@ Condition
 
 ![](images/ConditionalNode.jpg)
 
-Nodes Condition
-
 The Condition node produces branching edges depending on a given condition. The condition must be defined as a parameter of the node and can be any boolean expression, which is evaluated at runtime.
 
 ![Condition Parameters](images/en/ConditionalNodeOptions.jpg)
@@ -97,7 +95,7 @@ Normally the dialog will continue playing as soon as the output value has been s
 
 ### Speech Output Node
 
-The Speech Output node serves tp produce speech via the built-in synthesis module in Dialog OS. The output speech may be generated from plain text or from complex expressions (?) similar to the more general [Output](#chOutputNode) node. To make use of plain text, simply choose Output Type Text and enter the text in the output field. To use complex expressions, choose the option Expression and enter the corresponding expression in the output field. In the menu Voices, you can choose from a list of installed voices in Dialog OS to produce the speech. After selecting all these options, you can click Listen to hear how the text will be produced as speech with the chosen voice.
+The Speech Output node serves tp produce speech via the built-in synthesis module in DialogOS. The output speech may be generated from plain text or from complex expressions (?) similar to the more general [Output](#chOutputNode) node. To make use of plain text, simply choose Output Type Text and enter the text in the output field. To use complex expressions, choose the option Expression and enter the corresponding expression in the output field. In the menu Voices, you can choose from a list of installed voices in DialogOS to produce the speech. After selecting all these options, you can click Listen to hear how the text will be produced as speech with the chosen voice.
 
 Unless the option 'Wait until output completed' is selected, the dialog will immediately continue its course even as the speech is taking place.
 
@@ -151,11 +149,11 @@ NXT nodes
 
 ### Start NXT Program
 
-![](images/StartProgramNode.JPG)
+![](images/StartProgramNode.jpg)
 
 The Start NXT Program starts a program on NXT which controls a LEGO Mindstorms robot. The only parameter to give is the name of the program. By clicking the button Choose, you can get an overview of the programs available, select one and upload it to the connected NXT. When the node is reached, it will cause the program to execute and the node will be exited immediately afterwards.
 
-![](images/en/StartProgramNodeProperties.JPG)
+![](images/en/StartProgramNodeProperties.jpg)
 
 ### Stop NXT Program
 
@@ -163,12 +161,12 @@ The Start NXT Program starts a program on NXT which controls a LEGO Mindstorms r
 
 The Stop NXT Program checks whether a program is currently in progress, and if there is, stops it. By default, this node has only one exit along which the dialog will continue, however, the option 'Check first whether a program is running' will create a second edge to exit along if no other program is running.
 
-![](images/en/StopProgramNodeProperties.JPG)
+![](images/en/StopProgramNodeProperties.jpg)
 
 Variables
 ---------
 
-Dialog OS provides two kinds of variable nodes: one which creates new variables, and one which tests the values of variables.
+DialogOS provides two kinds of variable nodes: one which creates new variables, and one which tests the values of variables.
 
 ### Creating Variables
 
@@ -226,7 +224,7 @@ Subgraphs represent subdialogs of the main dialog and exist in separate graphs. 
 
 Double-clicking on the Subgraph node opens a new window with a canvas on which you can build a new subdialog. Subgraphs can contain other subgraphs, allowing the possibility for nesting subdialogs to an arbitrary depth.
 
-You can change the name of a subgraph by selecting Subdialog-\>Rename or by clicking once on the Subgraph node until the editable text field appears and entering the new name there.
+You can change the name of a subgraph by selecting Subdialog -> Rename or by clicking once on the Subgraph node until the editable text field appears and entering the new name there.
 
 The number of End nodes in a subgraph determines the number of edges from the Subgraph: each End node in the subgraph will create exactly one exit.
 
@@ -241,9 +239,9 @@ The Procedure node is similar to [Subgraphs](#chGraphNode) in that they represen
 
 Procedure nodes are meant to be subdialogs which can be called from many different positions within the dialog graph. In this way, calls to a procedure will execute the subgraph, but then immediately jump back to the position in the main graph after completion. For this reason, the Procedure node has no edges itself and cannot be connected to other nodes. Typical uses of this node include modeling recurrent graph patterns such as confirmation or clarification dialogs.
 
-Procedure nodes can take parameters which can be used as variables within the procedure graph. Procedures can also be called from a dialog graph with different parameters at each call, giving you more flexibility with the graphs you use most. Parameters can be edited by selecting Subdialog-\>Parameters and double-clicking on the parameter name, or clicking New to add a new parameter.
+Procedure nodes can take parameters which can be used as variables within the procedure graph. Procedures can also be called from a dialog graph with different parameters at each call, giving you more flexibility with the graphs you use most. Parameters can be edited by selecting Subdialog -> Parameters and double-clicking on the parameter name, or clicking New to add a new parameter.
 
-Similarly, return variable types can be specified by selecting Subdialog-\>Return Values. Variables in this list will be returned to the calling dialog, allowing their values to be used in further processing.
+Similarly, return variable types can be specified by selecting Subdialog -> Return Values. Variables in this list will be returned to the calling dialog, allowing their values to be used in further processing.
 
 Call
 ----

@@ -49,7 +49,7 @@ The if-else construct in DialogOS takes the form of the header and a statement b
 if (expression) {}
 ```
 
-The expression must evaluate to the boolean *true* or *false*, and the following block of statements will be executed if the condition is *true*. Optionally, an alternative *else* clause can be added causing the corresponding statement block to execute if the expression evaluates to *false*. If the body of the block consists of more than one statement, they must be enclosed with curly braces; otherwise, curly braces are optional for single-line statements.
+The `expression` must evaluate to the boolean *true* or *false*, and the following block of statements will be executed if the condition is *true*. Optionally, an alternative *else* clause can be added causing the corresponding statement block to execute if the `expression` evaluates to *false*. If the body of the block consists of more than one statement, they must be enclosed with curly braces; otherwise, curly braces are optional for single-line statements.
 
 Example: 
 
@@ -114,7 +114,7 @@ for(int fact = 1; num \>1; fact \*= num--);
 Built-in functions in DialogOS
 -------------------------------
 
-Functions Built-in functionsDialogOS contains the following built-in functions for use in user-defined functions (?) as well as [script nodes](#chScriptNode).
+DialogOS contains the following built-in functions for use in user-defined functions (?) as well as [script nodes](#chScriptNode).
 
 `int abs(int i)`  
 Returns the absolute value of the integer `i`

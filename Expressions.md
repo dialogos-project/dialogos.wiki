@@ -92,7 +92,7 @@ Additional operators
 DialogOS also provides shortcuts and bitwise operators as in the following:
 
 **++**, **--**  
-The prefix and postfix ++ and -- can be used on variables or constants with a real or int value. The ++ operator increments the current value by one, and the -- operator decrements the value by one. These operators are at the same time assigment operators. When used as a prefix, the value will be increased before evaluation in an expression; as a postfix, the expression will be evaluated first and the variable will be incremented afterwards. Thus, if a=0, then `a=3+(a++)` will evaluate to a=3, but a=3+(++a) will evaluate to a=4.
+The prefix and postfix ++ and -- can be used on variables or constants with a real or int value. The ++ operator increments the current value by one, and the -- operator decrements the value by one. These operators are at the same time assigment operators. When used as a prefix, the value will be increased before evaluation in an expression; as a postfix, the expression will be evaluated first and the variable will be incremented afterwards. Thus, if a=0, then `a=3+(a++)` will evaluate to a=3, but `a=3+(++a)` will evaluate to a=4.
 
 **&**  
 The binary operator & stands for the bitwise "And" operator for numbers.
@@ -103,8 +103,8 @@ The binary operator | stands for the bitwise "Or" operator for numbers.
 **\^**  
 The binary operator \^ stands for the bitwise "Exclusive Or" operator for numbers.
 
-Every function call (function\_name(parameters)) can be seen as an expression whereas the type of it is the return value of the function. The parameters are defined within the function. A detailed description of function syntax and predefined functions can be found in ?.
+Every function call `function_name(parameters)` can be seen as an expression whereas the type of it is the return value of the function. The parameters are defined within the function. A detailed description of function syntax and predefined functions can be found in ?.
 
-Furthermore, it is possible to obtain values from a structure by using the expression structure\_name.label when the type of the element is known. For example, using the expression struct.one with the structure struct={ one=1, two=2 } will result in the value of "one", namely, 1.
+Furthermore, it is possible to obtain values from a structure by using the expression `structure_name.label` when the type of the element is known. For example, using the expression `struct.one` with the structure `struct={ one=1, two=2 }` will result in the value of "one", namely, 1.
 
 **Next page:** [[Patterns]]
