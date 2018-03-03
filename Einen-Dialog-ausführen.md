@@ -1,3 +1,5 @@
+[[(diese Seite auf Englisch)|Running-a-Dialogue]]
+
 Um das Dialogmodell auszuführen, wählen Sie den Menübefehl Ausführen aus dem Menü Dialog. Daraufhin versucht die Dialogsteuerung, alle angegeben Geräte zu verbinden. Nach erfolgreicher Verbindung springt die Ausführung zum Startknoten des Dialogs und beginnt mit der Ausführung. Sobald die Dialogsteuerung einen Endknoten des Dialogs erreicht, wird die Ausführung beendet. Sie können die Ausführung jedoch auch vorzeitig durch Auswahl des Befehls Abbrechen im Menü Dialog stoppen.
 
 ![Verbindungsaufbau zu den Geräten](images/ConnectingDevices.png)

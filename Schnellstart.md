@@ -1,3 +1,5 @@
+[[(diese Seite auf Englisch)|Quickstart]]
+
 In diesem Kapitel lernen Sie, wie Sie ohne viel Vorwissen Ihren LEGO-Mindstorms-Roboter in die DialogOS-Umgebung integrieren. In dem hier beschriebenen Beispiel wird einem beliebigen Roboter (nehmen Sie als Beispiel den TriBot aus der LEGO-Mindstorms-Anleitung) eine Sprachsteuerung hinzugefügt, welche es ermöglicht, das installierte Programm zu starten und zu stoppen. Sie können dieser Anleitung mit einem beliebigen LEGO-Mindstorms-Roboter, auf dem ein Programm installiert ist, folgen.
 
 Zunächst wählen Sie nach dem Start von Dialog OS die Option Create New Project. Nun kann die Konstruktion eines Dialogmodells beginnen. Sie können beispielsweise mit einem [Spracherkennungsknoten](#chSpeechInNode) anfangen, der auf ein Startkommando des Benutzers wartet. Wenn Sie diesen Knoten eingefügt haben, müssen Sie ihn zunächst mit dem [Startknoten](#chStartNode) verknüpfen. Neu angelegte Knoten können über das Ziehen von Verbindungskanten, von Ausgängen anderer Knoten zu dem neuen Knoten, in den Ablauf des Modells eingebunden werden.

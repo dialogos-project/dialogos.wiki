@@ -1,3 +1,5 @@
+[[(this page in German)|Schnellstart]]
+
 This chapter gives you an overview of how to combine your LEGO Mindstorms robot with the Dialog OS environment. The example shown here describes how to add speech control to an arbitrary robot (e.g., TriBot from the LEGO Mindstorms manual). The only requirement is that the action you want the robot to execute is encoded in a LEGO program and uploaded to your robot.
 
 To build a dialog model, start Dialog OS and select the option Create New Project. You can start constructing the model for example with a [speech recognition node](#chSpeechInNode) that waits for a user command. After inserting the node, you have to link it with the [start node](#chStartNode) of your dialog model. To bind two nodes, simply click and drag an arrow from the output edge of one node onto the another.

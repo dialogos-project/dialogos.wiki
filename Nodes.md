@@ -1,3 +1,5 @@
+[[(this page in German)|Knoten]]
+
 This chapter describes the different node types available for use in a dialog flow. Each node type possesses specific functionality along with a fixed number of exit arrows which allow the dialog to continue to the next state.
 
 You can define a variety of general parameters for each node, including the name and color of the node, as well as node-specific comments. There are, moreover, a number of specific parameters that affect the behavior of nodes. All parameters can be edited by double-clicking on the node.

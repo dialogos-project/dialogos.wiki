@@ -1,3 +1,5 @@
+[[(this page in German)|Einen-Dialog-ausführen]]
+
 In order to run the dialog, simply select Dialog -> Run. Once the dialog begins execution, the dialog control system will attempt to connect to all devices. Execution will then start from the Start node of the main dialog graph. As soon as the End node is reached, execution will stop. You can also end the execution by clicking Stop from the toolbar, or selecting Menu -> Stop from the menubar.
 
 ![Establishing a connection to devices](images/en/ConnectingDevices.jpg)

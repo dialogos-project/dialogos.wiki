@@ -1,3 +1,5 @@
+[[(diese Seite auf Englisch)|Functions-and-Scripts]]
+
 In diesem Kapitel wird beschrieben, wie die Skriptsprache von DialogOS, die in [Skriptknoten](#chScriptNode) und [eigenen Funktionen](#chDescOwnFunctions) verwendet wird, aufgebaut ist. In dem ersten Abschnitt wird allgemein beschrieben welche Befehle es gibt, in einem weiteren Abschnitt Bedingungen und Schleifen und schließlich in einem letzten Abschnitt Hilfsfunktionen, die DialogOS zur Verfügung stellt, um Datenzugriffe zu vereinfachen.
 
 Ein Skript lässt sich als Folge von Befehlen verstehen, die von oben nach unten abgearbeitet wird. Eine Funktion besteht aus einem Funktionskopf, der Rückgabetyp, Funktionsname und Parameter in der genannten Reihenfolge enthält, und einem Funktionskörper, der wie ein Skript aufgebaut ist und mit Mengenklammern vor dem ersten und nach dem letzten Befehl gekennzeichnet wird. Dabei werden die beliebig vielen Parameter als Ausdruck der Form `(Typ1 Name1, Typ2 Name2,...)` hinter den Funktionsnamen geschrieben. Ist der Rückgabetyp nicht `void` ("nichts"), so muss die Funktion Werte zurückliefern.
@@ -12,11 +14,11 @@ In der Skriptsprache von DialogOS gibt es einige häufig gebrauchten Standardbef
 **Deklarationen:**  
 Eine Deklaration beschreibt die Erstellung neuer Variablen. Sie besteht aus dem Datentyp und dem Namen der neuen Variable. Bei einer Deklaration könenn Sie optionaler Weise, durch ein Gleichheitszeichen abgetrennt, auch den Wert angeben, den die neue Variable annehmen soll. Hier drei Beispiele für Deklarationen:
 
-```
-struct neueStruktur; 
-real pi = 3.141;
-struct kompletteStruktur = { datum={wochentag="montag", monat="mai"}, wochentage=[montag, dienstag, mittwoch] };
-```
+`struct neueStruktur;`
+
+`real pi = 3.141;`
+
+`struct kompletteStruktur = { datum={wochentag="montag", monat="mai"}, wochentage=[montag, dienstag, mittwoch] };`
 
 **Zuweisungen:**  
 Jeder Variable, die im selben Skriptabschnitt deklariert oder in DialogOS festgelegt wurde, kann ein neuer Wert zugewiesen werden. Dies funktioniert mit den Zuweisungsoperatoren =, +=, -=, /= und \*= (vgl. ?). Auch die Verwendung der Post- und Präfixe ++ und -- bei Variablen lässt sich als Zuweisungsbefehl verstehen, beispielsweise entspricht `a = a+1;` den Befehlen `a += 1;` und `a++;` bzw. `++a;`.
@@ -24,21 +26,11 @@ Jeder Variable, die im selben Skriptabschnitt deklariert oder in DialogOS festge
 **Rückgabe:**  
 Innerhalb von Funktionen ist es wichtig, dass am Ende ein Wert zurückgegeben wird, der dem festgelegten Rückgabetyp entspricht. Dies gilt für alle Datentypen außer void. Eine Rückgabeanweisung besteht immer aus dem Befehl `return` und einem anschließenden Ausdruck, der zu einem Wert des Datentyps ausgewertet wird. Bei `void` beschränkt sich die Anweisung auf den `return`-Befehl. Eine Rückgabe sieht also beispielsweise wie folgt aus:
 
-```
-return 3.141;
-```
+`return 3.141;`
 
-oder
+`return a+b;`
 
-```
-return a+b;
-```
-
-oder
-
-```
-return;
-```
+`return;`
 
 Bedingungen und Schleifen
 -------------------------

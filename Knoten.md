@@ -1,3 +1,5 @@
+[[(diese Seite auf Englisch)|Nodes]]
+
 Im folgenden Kapitel werden die verschiedenen Knotentypen beschrieben, die zur Beschreibung des Dialogablaufs zur Verfügung stehen. Jeder Knotentyp erfüllt eine bestimmte Funktion und hat dementsprechend eine bestimmte Anzahl von Ausgängen, über die der Dialog zur Laufzeit fortgesetzt werden kann.
 
 Zu jedem Knoten können Sie eine Reihe von allgemeinen Parametern (Name und Farbe für die Darstellung sowie einen beliebigen Kommentar) angeben. Darüber hinaus hat jeder Knotentyp eine Menge von speziellen Parametern, die das Verhalten des Knotens bestimmen. All diese Parameter können Sie bearbeiten, indem Sie einen Doppelklick auf das Symbol des Knotens machen.
