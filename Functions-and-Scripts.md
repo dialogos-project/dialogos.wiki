@@ -120,7 +120,7 @@ DialogOS contains the following built-in functions for use in [user-defined func
 Returns the absolute value of the integer `i`
 
 `struct  addDate(struct date, struct addition)`  
-Calculates the sum of `data` and `addition`. `data` must be a full data structure {day:`int`, month:`int`, year:`int`}; `addition` may contain only some of the date fields. Years are added first, then month and then days.
+Calculates the sum of `data` and `addition`. `data` must be a full data structure `{day:int, month:int, year:int}`; `addition` may contain only some of the date fields. Years are added first, then month and then days.
 
 Examples: 
 
@@ -150,16 +150,16 @@ Tests whether `s` contains `infix`.
 Returns true if `str` contains a label with the name `key`.
 
 `struct currentDate()`  
-Returns the current time as a structure { day:int, month:int, year:int }
+Returns the current time as a structure `{ day:int, month:int, year:int }`.
 
 `struct currentTime()`  
-Returns the current time as a structure { h:int, m:int }
+Returns the current time as a structure `{ h:int, m:int }`.
 
 `int currentTimeMillis()`  
 Returns the difference, measured in milliseconds, between the current time and midnight, January 1, 1970 UTC.
 
 `struct currentWeekday()`  
-Returns the current weekday and week of the year as a structure { day:int, week:int }. Weekdays start at 0: 0=Sunday, 1=Monday, ...
+Returns the current weekday and week of the year as a structure `{ day:int, week:int }`. Weekdays start at 0: 0 = Sunday, 1 = Monday, ...
 
 `bool empty(list l)`  
 Returns true if the list `l` is empty, false otherwise.
@@ -227,7 +227,7 @@ Examples:
 `merge({ x={x=3}, y={a=4} }, { x={y=4}, y=5 }) = { x={x=3, y=4}, y=5 }`
 
 `struct mergeDefined(struct str1, struct str2)`  
-Like *merge*, but only overtwrites the values in `str1` if the value in str2 is not undefined.
+Like *merge*, but only overwrites the values in `str1` if the value in `str2` is not undefined.
 
 `int parseInt(string s)`  
 Converts `s` to an `int`. Returns *undefined* if conversion fails.
@@ -258,9 +258,6 @@ Returns a reversed copy of `list`.
 
 `int round(real r)`  
 Rounds `r` to the nearest `int`.
-
-`showDialog(...)`  
-?
 
 `list sort(list list)`  
 Sorts a list according to the natural order of its element. All elements must have the same type.
@@ -297,9 +294,6 @@ Returns a copy of `s` with all characters converted to uppercase.
 
 `list values(struct str)`  
 Returns a list of all values in `str`.
-
-DialogOS functions?  
-?
 
 
 **Next page:** [[Advanced Features|Advanced-Features]]
