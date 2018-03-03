@@ -30,7 +30,7 @@ Ist das Dialogmodell fertig erstellt, können Sie die Funktionsfähigkeit zunäc
 
 Falls Sie in Ihren Dialogmodellen auf Fehler stoßen, bietet es sich auch an, den eingebauten [Debugger](Einen-Dialog-ausf%C3%BChren#einen-dialog-debuggen) zu benutzen, um den Dialog schrittweise durchzugehen oder Haltepunkte zu definieren, an denen der Dialog pausiert wird. Wenn Sie nun neugierig sind, was noch alles mit Dialog OS möglich ist, können Sie sich zunächst im Kapitel "[[Knoten]]" einen Überblick über die vorhandenen Knotentypen verschaffen.
 
-Interessant ist beispielsweise die Verwendung von [Variablenknoten](Knoten#variablen), mit deren Hilfe Sie zum Beispiel durchzählen können, wie oft ein Programm ausgeführt wurde. Mit Hilfe von komplexen [[Ausdrücken]] können Sie anschließend Ihre [Variablen](Einf%C3%BChrung#variablen) auch in Sprachausgaben verwenden.
+Interessant ist beispielsweise die Verwendung von [Variablenknoten](Knoten#variablen), mit deren Hilfe Sie zum Beispiel durchzählen können, wie oft ein Programm ausgeführt wurde. Mit Hilfe von komplexen [[Ausdrücken|Ausdrücke]] können Sie anschließend Ihre [Variablen](Einf%C3%BChrung#variablen) auch in Sprachausgaben verwenden.
 
 
 **Nächste Seite:** [[Knoten|Knoten]]
