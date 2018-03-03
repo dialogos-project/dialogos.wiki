@@ -101,7 +101,7 @@ Der binäre Operator | ist das bitweise Oder für Zahlen.
 **\^**  
 Der binäre Operator \^ ist das bitweise exklusive Oder für Zahlen.
 
-Jeder Funktionsaufruf lässt sich auch als Ausdruck verstehen, wobei der Datentyp des Ausdrucks dem Rückgabetyp der Funktion entspricht und die Parameter innerhalb der Funktionsdefinition festgelegt werden. Die Syntax on Funktionen sowie die vordefinierten Funktionen werden im Kapitel [[Funktionen-und-Skripte]] ausführlich beschrieben.
+Jeder Funktionsaufruf lässt sich auch als Ausdruck verstehen, wobei der Datentyp des Ausdrucks dem Rückgabetyp der Funktion entspricht und die Parameter innerhalb der Funktionsdefinition festgelegt werden. Die Syntax on Funktionen sowie die vordefinierten Funktionen werden im Kapitel [Funktionen und Skripte](Funktionen-und-Skripte) ausführlich beschrieben.
 
 Außerdem gibt es die Möglichkeit, Werte aus einer Struktur in Form eines Ausdrucks Strukturname.Label zu erhalten, wenn der Datentyp des Strukturelements bekannt ist. Beispielsweise erhält man bei einer Struktur `struct={ eins=1, zwei=2 }` durch den Ausdruck `struct.eins` den Wert von 'eins', nämlich 1.
 

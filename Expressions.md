@@ -1,6 +1,6 @@
 [[(this page in German)|Ausdrücke]]
 
-DialogOS provides syntax for creating complex expressions and operations for use in scripts or other places such as [output](#chOutputNode) and [conditional nodes](#chConditionalNode).
+DialogOS provides syntax for creating complex expressions and operations for use in scripts or other places such as [output](Nodes#output) and [condition](Nodes#condition) nodes.
 
 The following sections describe all available types and operators for creating expressions.
 
@@ -103,7 +103,7 @@ The binary operator | stands for the bitwise "Or" operator for numbers.
 **\^**  
 The binary operator \^ stands for the bitwise "Exclusive Or" operator for numbers.
 
-Every function call `function_name(parameters)` can be seen as an expression whereas the type of it is the return value of the function. The parameters are defined within the function. A detailed description of function syntax and predefined functions can be found in ?.
+Every function call `function_name(parameters)` can be seen as an expression whereas the type of it is the return value of the function. The parameters are defined within the function. A detailed description of function syntax and predefined functions can be found in the chapter on [Functions and Scripts](Functions-and-Scripts).
 
 Furthermore, it is possible to obtain values from a structure by using the expression `structure_name.label` when the type of the element is known. For example, using the expression `struct.one` with the structure `struct={ one=1, two=2 }` will result in the value of "one", namely, 1.
 
