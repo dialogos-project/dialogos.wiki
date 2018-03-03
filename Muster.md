@@ -1,6 +1,3 @@
-Muster
-======
-
 Muster haben in DialogOS zweierlei Funktion: Sie dienen auf der einen Seite als Kontrollstruktur, da durch sie entschieden werden kann, wie ein Dialog verläuft, auf der anderen Seite können sie einzelne Informationen einer Eingabe in Variablen speichern, um so im späteren Dialogverlauf weiterhin Zugriff auf die Information zu haben.
 
 Es gibt verschiedene Varianten von Mustern, die man in Eingabeknoten verwendet. Generell wird ein Dialog an dem jeweils entsprechenden Ausgang fortgesetzt, sobald der Wert einer Eingabe auf ein Muster passt. Die Muster werden dabei von oben nach unten überprüft. Die folgende Liste soll einen Überblick über Mustervarianten und deren Vor- und Nachteile geben:
@@ -20,4 +17,4 @@ Es gibt verschiedene Varianten von Mustern, die man in Eingabeknoten verwendet. 
 -   **Reguläre Ausdrücke (/regexp/ = (Variablen)):** Ist die Eingabe eine Zeichenkette, so ist es möglich, einen regulären Ausdruck auf die Eingabe anzuwenden und die gefundenen Daten anschließend in Variablen zu speichern. Beispielsweise speichert der reguläre Ausdruck `/Ich möchte ein Lied von (.\*)/=(artist)` den Namen eines Künstlers in die Variable `artist`. Dies funktioniert auch mit mehreren Variablen, beispielsweise speichert `/Ich möchte (.\*) von (.\*)/=(song,artist)` den Inhalt des ersten Platzhalters in die Variable `song` und den des zweiten Platzhalters in die zweite Variable, also `artist`.
 
 
-Nächste Seite: [[Funktionen und Skripte|FunktionenSkripte]]
+**Nächste Seite:** [[Funktionen und Skripte|Funktionen-und-Skripte]]
