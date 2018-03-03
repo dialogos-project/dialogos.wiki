@@ -1,9 +1,3 @@
-
-Running a Dialog
-================
-
-Dialog Model Run Wizard-of-Oz
-
 In order to run the dialog, simply select Dialog-\>Run. Once the dialog begins execution, the dialog control system will attempt to connect to all devices. Execution will then start from the Start node of the main dialog graph. As soon as the End node is reached, execution will stop. You can also end the execution by clicking Stop from the toolbar, or selecting Menu-\>Stop from the menubar.
 
 ![Establishing a connection to devices](images/ConnectingDevices.png)
@@ -41,3 +35,5 @@ As soon as the dialog comes to an Input node, all possible input patterns will b
 The wizard window also provides an overview of all currently active variables and their values. These values can likewise be manipulated by double-clicking on them and entering new values.
 
 Once the experiment has ended, the protocol will continue to record the log file until the wizard confirms the end via the pop-up box. This allows the experimenter to record opinions or remarks during post-test discussions with the test subjects. The wizard can stop the dialog at any time by clicking the Stop button. In addition, clicking the Warning button will add a note to the log file and can be used to mark difficult position in the dialog flow for later analysis.
+
+**Next page:** [[Expressions]]
