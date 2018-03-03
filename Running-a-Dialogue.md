@@ -9,7 +9,7 @@ During execution, the node which is currently being processed will be colored li
 Debugging a Dialog
 ------------------
 
-DebugTo debug a dialog graph, you can run the DialogOS debugger by selecting Dialog -> Debug from the menu bar. The debugger makes it possible to pass through the dialog stepwise, viewing current values in all variables along the way. The buttons Continue and Pause allow you to stop the debugger to examine a graph and then continue again where it left off. The additional buttons StepOver, StepInto and StepOut can be used to enter [subgraphs](#chGraphNode) and [procedures](#chProcNode) or to skip over them entirely.
+DebugTo debug a dialog graph, you can run the DialogOS debugger by selecting Dialog -> Debug from the menu bar. The debugger makes it possible to pass through the dialog stepwise, viewing current values in all variables along the way. The buttons Continue and Pause allow you to stop the debugger to examine a graph and then continue again where it left off. The additional buttons StepOver, StepInto and StepOut can be used to enter [subgraphs](Nodes#subgraph) and [procedures](Nodes#procedure) or to skip over them entirely.
 
 The tabs Variables, Callstack, Devices and Log are likewise available below the dialog graph. These tab views allow you to keep track of the status of running processes. For example, the Variables tab shows the variables and their current values on the active graph. The Callstack gives an overview of all procedures and subgraphs currently being processed. The Devices tab contains the latest input and output of all external devices. Finally, the Log tab reports any extra information received by any of the external devices currently connected.
 
