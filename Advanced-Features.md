@@ -22,17 +22,17 @@ Global Input Handlers
 
 In DialogOS, it is possible to define patterns that occur in every input node of a (sub)graph as a so-called Global Input Handler. A global input handler consists of an input pattern and a subgraph that is executed when user input matches the pattern. This has the advantage that often-used patterns and respective nodes have only to be defined/created once, rather than at every input node.
 
-To create and edit global input handlers, select the command Graph -> Global Input Handlers from the menu. A window will appear containing a list of all input handlers, their names, and associated patterns. The type of an input handler defines at which point in a node the global handler will be (cf. ?). There are four types which can be selected from a list: "Before local patterns", "After local patterns", "Before all others", and "After all others". The three buttons Add, Delete and Edit can be used to edit this list.
+To create and edit global input handlers, select the command Graph -> Global Input Handlers from the menu. A window will appear containing a list of all input handlers, their names, and associated patterns. The type of an input handler defines at which point in an [input node](Nodes#input) the global handler will be. There are four types which can be selected from a list: "Before local patterns", "After local patterns", "Before all others", and "After all others". The three buttons Add, Delete and Edit can be used to edit this list.
 
-When you click on the button Edit, you will get view of the subgraph which will be executed when an input matches the associated pattern. This subdialog is analogous to a subgraph, the difference being the set of available end nodes (cf. ?).
+When you click on the button Edit, you will get view of the subgraph which will be executed when an input matches the associated pattern. This subdialog is analogous to a subgraph, the difference being the set of available [end nodes](Nodes#end).
 
 ![Global Input Handlers](images/GlobalInputHandlers.png)
 
 Custom Functions
 ----------------
 
-Besides the built-in functions in DialogOS (cf. ?), you can also write custom functions, which can in turn make use of other functions. To create your own functions, select Graph -> Functions from the menu. You can add new modules in which to store your functions with the New button. Modules exist only to group like functions, thus they can be named arbitrarily.
+Besides the [built-in functions](Functions-and-Scripts#built-in-functions-in-dialogos) in DialogOS, you can also write custom functions, which can in turn make use of other functions. To create your own functions, select Graph -> Functions from the menu. You can add new modules in which to store your functions with the New button. Modules exist only to group like functions, thus they can be named arbitrarily.
 
 ![Custom Functions](images/en/OwnFunctions.jpg)
 
-When double-clicking on a module, a new text box will appear in which functions can be defined using the DialogOS scripting language (cf. ?). Custom functions can be used on the dialog level where they were defined and in every subgraph of that level. Examples for useful functions are type converters and recurrent complex calculations.
+When double-clicking on a module, a new text box will appear in which functions can be defined using the DialogOS [scripting language](Functions-and-Scripts). Custom functions can be used on the dialog level where they were defined and in every subgraph of that level. Examples for useful functions are type converters and recurrent complex calculations.
