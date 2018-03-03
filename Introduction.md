@@ -28,7 +28,7 @@ Each of these components are described in detail in the following sections.
 ### Workspace
 
 
-<img align="right" src="images/en/ContextMenu.JPG" />
+<img align="right" src="images/en/ContextMenu.jpg" />
 The most important aspect of the model is the representation of a dialog sequence as a cascaded finite-state automaton. It is depicted as a graph containing multiple nodes binded by various edges. There are different types of nodes available, each of which perform specific tasks.
 
 Each node in the graph is rendered as a colored rectangular box. A new node can be created by right-clicking or control-clicking on the canvas and selecting a node type from the drop-down list, or dragging a node to the canvas from the Drag-and-Drop toolbar. Each node also has one or more small arrows extending below it, specifying the exit from that particular state. A description of the exit appears by holding the mouse cursor over the arrow.
