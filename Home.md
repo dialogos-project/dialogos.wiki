@@ -11,6 +11,5 @@
 * [[Plugins]]
 * [[Implementing a speech recognizer plugin|Implementing-a-speech-recognizer-plugin]]
 * [[Recompiling PocketSphinx|Recompiling-PocketSphinx]]
-* [[Files with foreign copyright|Files-with-foreign-copyright]]
-* [[Replacing CLT images|Replacing-CLT-images]]
+* [[Cleanup work|Cleanup-work]
 * [[Other notes|Other-notes]]
