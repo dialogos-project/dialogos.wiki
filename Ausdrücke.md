@@ -1,7 +1,3 @@
-
-Ausdrücke
-=========
-
 DialogOS bietet an vielen Stellen die Möglichkeit, Ausdrücke zu verwenden, um komplexe Gegebenheiten und Operationen darzustellen, beispielsweise in [Ausgabeknoten](#chOutputNode) und [Bedingungen](#chConditionalNode). In den folgenden Abschnitten wird gezeigt, welche Ausdrücke es gibt und welche Verwendungszwecke sie haben können.
 
 Datentypen
