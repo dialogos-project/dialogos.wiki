@@ -1,6 +1,3 @@
-Manual
-========
-
 The following pages explain how to use DialogOS.
 
 1. [[Introduction]]
