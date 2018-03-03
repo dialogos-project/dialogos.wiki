@@ -2,7 +2,7 @@ This chapter describes the different node types available for use in a dialog fl
 
 You can define a variety of general parameters for each node, including the name and color of the node, as well as node-specific comments. There are, moreover, a number of specific parameters that affect the behavior of nodes. All parameters can be edited by double-clicking on the node.
 
-![Node Parameters](images/en/NodeOptions.JPG)
+![Node Parameters](images/en/NodeOptions.jpg)
 
 Start
 -----
