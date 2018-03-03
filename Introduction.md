@@ -60,7 +60,7 @@ One final option in the toolbar is Show Grid, which snaps each node to a grid fo
 
 #### Procedures
 
-<img align="right" src="images/en/ProcessTree.JPG" />
+<img align="right" src="images/en/ProcessTree.jpg" />
 To the left side of the workspace you will find an hierarchical index of all procedures and subgraphs of the current dialog model. The top of the tree is the filename of the dialog model. Clicking on it will bring you to the main dialog graph. Clicking on the procedure and subgraph names will likewise open a new window with each respective graph.
 
 
