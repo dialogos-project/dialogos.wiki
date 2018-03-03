@@ -1,6 +1,6 @@
 [[(diese Seite auf Englisch)|Expressions]]
 
-DialogOS bietet an vielen Stellen die Möglichkeit, Ausdrücke zu verwenden, um komplexe Gegebenheiten und Operationen darzustellen, beispielsweise in [Ausgabeknoten](#chOutputNode) und [Bedingungen](#chConditionalNode). In den folgenden Abschnitten wird gezeigt, welche Ausdrücke es gibt und welche Verwendungszwecke sie haben können.
+DialogOS bietet an vielen Stellen die Möglichkeit, Ausdrücke zu verwenden, um komplexe Gegebenheiten und Operationen darzustellen, beispielsweise in [Ausgabeknoten](Knoten#ausgabeknoten) und [Bedingungen](Knoten#bedingung). In den folgenden Abschnitten wird gezeigt, welche Ausdrücke es gibt und welche Verwendungszwecke sie haben können.
 
 Datentypen
 ----------
@@ -101,7 +101,7 @@ Der binäre Operator | ist das bitweise Oder für Zahlen.
 **\^**  
 Der binäre Operator \^ ist das bitweise exklusive Oder für Zahlen.
 
-Jeder Funktionsaufruf lässt sich auch als Ausdruck verstehen, wobei der Datentyp des Ausdrucks dem Rückgabetyp der Funktion entspricht und die Parameter innerhalb der Funktionsdefinition festgelegt werden. Eine Ausführliche Beschreibung von Funktionssyntax und vordefinierten Funktionen lässt sich in ? finden.
+Jeder Funktionsaufruf lässt sich auch als Ausdruck verstehen, wobei der Datentyp des Ausdrucks dem Rückgabetyp der Funktion entspricht und die Parameter innerhalb der Funktionsdefinition festgelegt werden. Die Syntax on Funktionen sowie die vordefinierten Funktionen werden im Kapitel [[Funktionen-und-Skripte]] ausführlich beschrieben.
 
 Außerdem gibt es die Möglichkeit, Werte aus einer Struktur in Form eines Ausdrucks Strukturname.Label zu erhalten, wenn der Datentyp des Strukturelements bekannt ist. Beispielsweise erhält man bei einer Struktur `struct={ eins=1, zwei=2 }` durch den Ausdruck `struct.eins` den Wert von 'eins', nämlich 1.
 
