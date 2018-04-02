@@ -6,6 +6,7 @@
 * [[DialogOS Manual|Manual]] (English)
 
 ## Documentation for Developers
+* [[Website]]
 * [[Lego compatibility matrix|Lego-compatibility-matrix]]
 * [[Using grammars|Using-grammars]]
 * [[Plugins]]
