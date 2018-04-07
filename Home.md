@@ -5,8 +5,6 @@
 * [[DialogOS-Handbuch|Handbuch]] (deutsch)
 * [[DialogOS Manual|Manual]] (English)
 
-* [[Some Example Dialog Specifications|Examples]]
-
 ## Documentation for Developers
 * [[Website]]
 * [[Lego compatibility matrix|Lego-compatibility-matrix]]
