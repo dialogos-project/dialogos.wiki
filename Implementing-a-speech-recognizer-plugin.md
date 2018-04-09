@@ -17,7 +17,7 @@ The recognizer client implements the method `createRecognizer`, which returns an
 
 ## Plugin
 
-A key class in your plugin is the plugin node class. This is a subclass of `com.clt.diamant.graph.Node` which defines the behavior of the nodes in the DialogOS graph which call your plugin. We write `MyNode` for your node class below; replace it as appropriate.
+A key class in your plugin is the plugin node class. This is a subclass of `com.clt.diamant.graph.Node` which defines the behavior of the nodes in the DialogOS graph which call your plugin. We write `MyNode` for your node class below; replace it as appropriate. You simplify your life considerably if you subclass `com.clt.diamant.graph.nodes.AbstractInputNode`.
 
 Ensure that there is a file `src/main/resources/META-INF/services/com.clt.dialogos.plugin.Plugin`, and that it contains the fully qualified name of the recognizer plugin class in a single line.
 
