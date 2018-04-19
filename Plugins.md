@@ -1,12 +1,12 @@
 
 ## DialogOS plugins
 
-DialogOS has a plugin architecture based on [Java services](https://docs.oracle.com/javase/8/docs/api/java/util/ServiceLoader.html), which it uses e.g. to talk to ASR and TTS libraries and the Lego interface. Plugins need to provide the `com.clt.dialogos.plugin.Plugin` service.
+DialogOS has a plugin architecture based on [Java services](https://docs.oracle.com/javase/8/docs/api/java/util/ServiceLoader.html), which it uses e.g. to talk to the Lego interface or databases and also uses for the built-in ASR and TTS. Plugins need to provide the `com.clt.dialogos.plugin.Plugin` service.
 
 For the service loader to find a plugin…
 - it needs to be in the classpath
 - it needs a `META-INF/services/com.clt.dialogos.plugin.Plugin` file that contains the fully qualified name of the plugin class implementing the `com.clt.dialogos.plugin.Plugin` interface, e.g. `com.example.MyPlugin`.
 
-See [`plugins/exampleplugin`](https://github.com/coli-saar/dialogos/src/master/plugins/exampleplugin) for a minimal plugin implementation.
+See [`plugins/exampleplugin`](https://github.com/coli-saar/dialogos/src/master/plugins/exampleplugin) for a minimal plugin implementation. 
 
 For dependency management in your plugin repository, we propose that you make use of the jitpack.io service: add ```maven { url "https://jitpack.io" }``` to your repositories and add ```compile 'com.github.timobaumann:dialogos:jitpack-SNAPSHOT'``` as dependency. For an example, please see https://github.com/timobaumann/dialogos-sqlite-plugin/ and its [build.gradle](https://github.com/timobaumann/dialogos-sqlite-plugin/blob/master/build.gradle). Using this method, you can simply call `gradle run` to test your plugin.
