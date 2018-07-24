@@ -7,7 +7,7 @@ A speech recognizer plugin in DialogOS consists of three components:
 
 It is convenient to package all three components into a single Gradle project. These projects can either be standalone, or subprojects of the dialogos gradle projects. The Sphinx and MaryTTS plugins put the client classes into a "client" subpackage and the plugin classes into a "plugin" subpackage. Other plugins should follow this convention. 
 
-A standalone Grad project needs to include a dependency to DialogOS, preferrably via jitpack.io. See [plugins].
+A standalone Grad project needs to include a dependency to DialogOS, preferrably via jitpack.io. See [plugins](plugins).
 A Gradle subproject needs to be included in the top-level `settings.gradle`. The `build.gradle` for the subproject needs to declare dependencies on `:Diamant`, `:com.clt.speech`, and `:RecognizerClient`, plus any other dependencies that are required to run your speech recognizer.
 
 ## Interface and client
