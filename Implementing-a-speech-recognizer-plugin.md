@@ -38,3 +38,22 @@ If you want an icon displayed next to the name, ensure that:
 * The package mentioned in `Resources#resources` matches the package of your plugin.
 * There is a file `src/main/resources/<your package>/<MyNode>.png`, where `<MyNode>` stands for your node class.
 
+## Case Study: Sphinx plugin
+
+The plugin is subdivided into the packages `edu.cmu.lti.dialogos.sphinx.client` and `edu.cmu.lti.dialogos.sphinx.plugin` which implement the RecognitionClient via CMU Sphinx-4 and the plugin capabilities, respectively. 
+
+### Client
+
+In DialogOS, a speech recognition client implements `AbstractRecognizer`. For our purposes, AbstractRecognizer has too many implementation requirements (deal with domains and contexts, deal with transcription, properties, etc.). As we do not need domains, `SingleDomainRecognizer` hides domains by disabling them. `SphinxBaseRecognizer` abstracts away transcription, properties and the audio format (which is always fixed for CMU Sphinx). Finally, `Sphinx` (which stands at the end of the class hierarchy `AbstractRecognizer`->`SingleDomainRecognizer`->`SphinxBaseRecognizer`->`Sphinx`) actually defines `startImpl()` and deals with recognition proper via classes from CMU Sphinx.
+
+One of the challenges of the code is the interweaving of CMU Sphinx' and DialogOS' classes. On both ends, class names include Recognizer, Recognition, Result, and similar; this can be very confusing and while analyzing the code, try to keep track whether a class is from the CMU Sphinx or the DialogOS world. 
+
+Quite some of the code deals with transforming between objects of these two worlds and adapting functionalities. `startImpl()` sets up the CMU Sphinx-based recognizer (a `ConfigurableSpeechRecognizer` that adds some functionality to CMU Sphinx' standard recognizer API), and calls its `startRecognition()` method, waits for a result, adds some additional checks, and finally returns a transformation of the CMU Sphinx result into a DialogOS result. Likewise, `stopImpl()` merely passes on the stop request to the CMU Sphinx' ConfigurableSpeechRecognizer.
+
+The implementation uses `SphinxContext` to store all information that is relevant to recognition (e.g. the language to be used, pronunciations in addition to the built-in lexicon, the grammar to recognize from, etc.). This information is injected into the setup for ConfigurableSpeechRecognizer before initializing recognition. To confuse you a bit more, CMU Sphinx also encapsulates (some of) this information in a `Context` object -- which is not the same as the plugin's SphinxContext.
+
+### Plugin
+
+The `Plugin` class itself only deals with some housekeeping, most notably, registering the `SphinxNode` class as a type of node to be used in dialog models; it also sets up `Settings` which keeps some global settings of the recognizer, such as an exception dictionary; this is where you would put settings such as voice activiy settings, loudness, or similar. `SphinxNode` derives from `AbstractInputNode` which provides the basic recognition setup (managing a grammar, checking results against the grammar, etc). SphinxNode itself then implements `createRecognitionExecutor()` and the `SphinxRecognitionExecutor` that is created, manages recognition execution.
+
+A `RecognitionExecutor` manages the recognition. On `start()`, it receives the grammar, the possible patterns that it expects as outcomes of recognition, a timeout, a statelistener (that reflects recognition state in the GUI) and a threshold for recognition confidence. `stop()` is expected to abort any ongoing recognition. The `SphinxRecognitionExecutor` sets the recognizer's context according to the grammar, registers state listeners, and initiates recognition. Upon return of a recognition result, it checks the result and returns it. It also manages timeout.
