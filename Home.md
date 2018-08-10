@@ -1,7 +1,10 @@
 # Welcome to the DialogOS wiki!
 
-## Documentation for Users
+## Download and Installation
+You can download an installer for the most recent release of DialogOS 
 
+## Documentation for Users
+* [[DialogOS Installation]]
 * [[DialogOS-Handbuch|Handbuch]] (deutsch)
 * [[DialogOS Manual|Manual]] (English)
 
