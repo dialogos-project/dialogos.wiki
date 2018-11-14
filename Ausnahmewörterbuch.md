@@ -46,4 +46,4 @@ Für die Lautschrift benutzt DialogOS eine Variante von "SAMPA". Folgende Laute 
 |y:| H**ü**te |
 |Y+| H**ü**tte |
 |z| **s**acht ||
-|Z+| D*sch*ungel |
+|Z+| D**sch**ungel |
