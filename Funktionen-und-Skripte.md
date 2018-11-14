@@ -124,15 +124,15 @@ Gibt zurück, ob `infix` in `s` enthalten ist.
 Gibt zurück, ob eine Struktur `str` das Label `key` beinhaltet.
 
 `struct currentDate()`  
-Gibt die momentane Uhrzeit als Struktur der Form `{ day:int, month:int, year:int }` zurück.
+Gibt das momentane Datum als Struktur der Form `{ h:int, m:int }` zurück.
 
 `struct currentTime()`  
-Gibt das momentane Datum als Struktur der Form `{ h:int, m:int }` zurück.
+Gibt die momentane Uhrzeit als Struktur der Form `{ day:int, month:int, year:int }` zurück.
 
 `int currentTimeMillis()`  
 Gibt den genauen Zeitabstand zwischen der momentan Uhrzeit und der um Mitternacht am 1. Januar 1970 in Milisekunden zurück.
 
-`struct currentWeekday()`  
+`struct currentWeekDay()`  
 Gibt den momentanen Wochentag und die Kalenderwoche als Struktur der Form `{ day:int, week:int }` zurück. Wochentage beginnen bei 0: 0=Sonntag, 1=Montag, ...
 
 `bool empty(list l)`  
