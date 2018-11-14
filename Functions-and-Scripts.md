@@ -150,7 +150,7 @@ Tests whether `s` contains `infix`.
 Returns true if `str` contains a label with the name `key`.
 
 `struct currentDate()`  
-Returns the current time as a structure `{ day:int, month:int, year:int }`.
+Returns the current day as a structure `{ day:int, month:int, year:int }`.
 
 `struct currentTime()`  
 Returns the current time as a structure `{ h:int, m:int }`.
@@ -158,7 +158,7 @@ Returns the current time as a structure `{ h:int, m:int }`.
 `int currentTimeMillis()`  
 Returns the difference, measured in milliseconds, between the current time and midnight, January 1, 1970 UTC.
 
-`struct currentWeekday()`  
+`struct currentWeekDay()`  
 Returns the current weekday and week of the year as a structure `{ day:int, week:int }`. Weekdays start at 0: 0 = Sunday, 1 = Monday, ...
 
 `bool empty(list l)`  
