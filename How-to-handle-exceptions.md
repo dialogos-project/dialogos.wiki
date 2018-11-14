@@ -1,5 +1,3 @@
-# How to handle exceptions
-
 Most users will run DialogOS by double-clicking on the application. It is therefore not useful to them if you print error messages to the console. Here are some principles for handling exceptions in DialogOS code and plugins.
 
  * Report your exceptions if your code cannot handle them. Having DialogOS silently fail will be confusing for the user.
