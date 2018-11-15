@@ -11,7 +11,7 @@ You can download an installer for the most recent release of DialogOS
 ## Documentation for Developers
 * [[Website]]
 * [[How to handle exceptions|How-to-handle-exceptions]]
-* [[How to make a DialogOS release||How-to-make-a-DialogOS-release]]
+* [How to make a DialogOS release](https://github.com/dialogos-project/dialogos/wiki/How-to-make-a-DialogOS-release)
 * [[Lego compatibility matrix|Lego-compatibility-matrix]]
 * [[Using grammars|Using-grammars]]
 * [[Plugins]]
