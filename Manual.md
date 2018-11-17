@@ -4,6 +4,7 @@ The following pages explain how to use DialogOS.
 2. [[Quickstart]]
 3. [[Nodes]]
 4. [[Running a Dialogue|Running-a-Dialogue]]
+4. [[Grammars]]
 5. [[Expressions]]
 6. [[Patterns]]
 7. [[Functions and Scripts|Functions-and-Scripts]]
