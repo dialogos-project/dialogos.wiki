@@ -8,6 +8,7 @@ The following pages explain how to use DialogOS.
 5. [[Expressions]]
 6. [[Patterns]]
 7. [[Functions and Scripts|Functions-and-Scripts]]
+7. [[Groovy functions|Groovy-Functions]]
 8. [[Advanced Features|Advanced-Features]]
 
 ([[Hier|Handbuch]] finden Sie die deutsche Version des Handbuchs.)
