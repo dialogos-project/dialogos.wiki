@@ -1,3 +1,5 @@
+[(this page in German)](https://github.com/dialogos-project/dialogos/wiki/Grammatiken)
+
 DialogOS speech recognizer nodes use grammars for restricting the possible utterances that the recognizer should consider. This greatly improves recognition accuracy, as long as the user sticks to the utterances that the grammar permits.
 
 There are multiple ways in which you can specify the grammar:
