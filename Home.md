@@ -13,7 +13,6 @@ You can download an installer for the most recent release of DialogOS
 * [[How to handle exceptions|How-to-handle-exceptions]]
 * [How to make a DialogOS release](https://github.com/dialogos-project/dialogos/wiki/How-to-make-a-DialogOS-release)
 * [[Lego compatibility matrix|Lego-compatibility-matrix]]
-* [[Using grammars|Using-grammars]]
 * [[Plugins]]
 * [[Implementing a speech recognizer plugin|Implementing-a-speech-recognizer-plugin]]
 * [[Recompiling PocketSphinx|Recompiling-PocketSphinx]]
