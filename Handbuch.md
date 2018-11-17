@@ -8,6 +8,7 @@ Auf den folgenden Seiten wird erklärt, wie man DialogOS verwendet.
 5. [[Ausdrücke|Ausdrücke]]
 6. [[Muster|Muster]]
 7. [[Funktionen und Skripte|Funktionen-und-Skripte]]
+7. [[Groovy-Funktionen|Funktionen-mit-Groovy]]
 8. [[Fortgeschrittene Features|Fortgeschrittene-Features]]
 
 Weitere (ungeordnete) Themen:
