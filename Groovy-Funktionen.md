@@ -1,0 +1,1 @@
+[(diese Seite auf Englisch)](https://github.com/dialogos-project/dialogos/wiki/Groovy-Functions)
