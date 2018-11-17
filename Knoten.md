@@ -95,7 +95,9 @@ Normalerweise wird die Ausführung des Dialogs fortgesetzt, sobald alle Ausgabee
 
 ### Sprachausgabeknoten
 
-Der Sprachausgabeknoten dient der Erzeugung von Sprache mit dem in DialogOS eingebauten Synthese-Modul. Es ist dabei möglich, Klartext zu verwenden oder einen komplexen [Ausdruck](Ausdr%C3%BCcke) wie im allgemeineren [Ausgabeknoten](Knoten#ausgabeknoten). Für den ersten Fall wählen Sie als Ausgabe-Typ Text und schreiben Ihren Text in das Ausgabe-Feld. Für einen komplexen Ausdruck wählen Sie die Option Ausdruck und geben diesen anschließend im Ausgabe-Feld ein. In dem Auswahlmenü Stimme erhalten Sie eine Liste der mit DialogOS installierten Stimmen. Nach Auswahl der Optionen ist es möglich, sich durch einen Mausklick auf Anhören vorab anzuhören, wie der eingegebene Text mit der ausgewählten Stimme klingt.
+Der Sprachausgabeknoten dient der Erzeugung von Sprache mit dem in DialogOS eingebauten Synthese-Modul. Es ist dabei möglich, Klartext zu verwenden oder einen komplexen [Ausdruck](Ausdr%C3%BCcke) wie im allgemeineren [Ausgabeknoten](Knoten#ausgabeknoten). Für den ersten Fall wählen Sie als Ausgabe-Typ Text und schreiben Ihren Text in das Ausgabe-Feld. Für einen komplexen Ausdruck wählen Sie die Option Ausdruck und geben diesen anschließend im Ausgabe-Feld ein. Sie können den zu sprechenden String auch mit einem [Groovy-Ausdruck](Funktionen-mit-Groovy) berechnen, wenn Sie den Ausgabetyp "Groovy" auswählen.
+
+In dem Auswahlmenü "Stimme" erhalten Sie eine Liste der mit DialogOS installierten Stimmen. Nach Auswahl der Optionen ist es möglich, sich durch einen Mausklick auf Anhören vorab anzuhören, wie der eingegebene Text mit der ausgewählten Stimme klingt.
 
 Je nachdem, ob die Option "Warten bis die Ausgabe abgeschlossen ist" ausgewählt ist, wird der Sprachausgabeknoten während oder nach der Ausgabe über einen einzelnen Ausgang verlassen.
 

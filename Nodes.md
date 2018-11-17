@@ -95,7 +95,9 @@ Normally the dialog will continue playing as soon as the output value has been s
 
 ### Speech Output Node
 
-The Speech Output node serves tp produce speech via the built-in synthesis module in DialogOS. The output speech may be generated from plain text or from [complex expressions](Expressions) similar to the more general [Output](Nodes#output) node. To make use of plain text, simply choose Output Type Text and enter the text in the output field. To use complex expressions, choose the option Expression and enter the corresponding expression in the output field. In the menu Voices, you can choose from a list of installed voices in DialogOS to produce the speech. After selecting all these options, you can click Listen to hear how the text will be produced as speech with the chosen voice.
+The Speech Output node serves to produce speech via the built-in synthesis module in DialogOS. The output speech may be generated from plain text or from [complex expressions](Expressions) similar to the more general [Output](Nodes#output) node. To make use of plain text, simply choose Output Type Text and enter the text in the output field. To use complex expressions, choose the option Expression and enter the corresponding expression in the output field. You can also enter a [Groovy](Groovy-Functions) expression if you choose the option "Groovy Script".
+
+In the menu Voices, you can choose from a list of installed voices in DialogOS to produce the speech. After selecting all these options, you can click Listen to hear how the text will be produced as speech with the chosen voice.
 
 Unless the option "Wait until output completed" is selected, the dialog will immediately continue its course even as the speech is taking place.
 
