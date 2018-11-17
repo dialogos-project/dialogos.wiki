@@ -4,7 +4,13 @@ DialogOS [speech recognizer nodes](https://github.com/dialogos-project/dialogos/
 
 There are multiple ways in which you can specify the grammar:
 
-## Using the DirectGrammar
+1. By listing keywords ("DirectGrammar")
+2. By writing your own fixed grammar
+3. By creating a grammar in code ("DynamicGrammar")
+
+
+
+## Using keywords
 
 If you select "DirectGrammar" entry under "Grammar" in the recognizer node, DialogOS automatically constructs a grammar which recognizes exactly the keywords you specify in the list below. The node will have as many output ports as it has possible recognition outcomes.
 
@@ -14,33 +20,105 @@ You may also add a time-out port (see "Options" tab) that is triggered if recogn
 
 Grammars will map _anything_ you say to the recognition outcomes. E.g., if you say "maybe" in the example above, it may well be recognized as yes _or_ no. Set a lower threshold ("Options") to reject hypotheses if they are not good matches to the defined recognition outcomes. Select "enable garbage" to enable recognition even if the user speaks words that are not part of the template (i.e., template: "I want pizza", user: "I want a large pizza").
 
-## Using a pre-defined grammar
+
+
+## Using a grammar
 
 If you need more flexibility in specifying what the user can say, you can alternatively specify a grammar for the recognizer. You manage the grammars your dialogue knows about under the Graph -> Grammars menu.
 
-Grammars in DialogOS are written in the Speech Recognition Grammar Format (SRGF). The DialogOS-specific dialect is described [here](https://dialogossose17.github.io/tutorials/grammatiken.html). Note that the standard PocketSphinx model for German does not support digits literally; you have to write the grammar as follows:
+
+### Simple grammars
+
+Grammars in DialogOS are context-free grammars that are written in a dialect of the [Speech Recognition Grammar Format](https://en.wikipedia.org/wiki/Speech_Recognition_Grammar_Specification) (SRGF). The following example grammar (taken from [Uwe Debacher's DialogOS page](http://www.debacher.de/wiki/DialogOS#Spracherkennung_mit_eigener_Grammatik)) accepts variants of "yes" and "no":
 
 ```
-language "Deutsch";
-root $zahl;
-public $zahl = $ziffer { $ = parseInt($ziffer); };
-$ziffer = "null" { $ = "0" } 
-        | "eins" { $ = "1" } 
-        | "zwei" { $ = "2" }
-        | "drei" { $ = "3" }
-        | "vier" { $ = "4" }
-        | "fünf" { $ = "5" }
-        | "sechs" { $ = "6" }
-        | "sieben" { $ = "7" }
-        | "acht" { $ = "8" }
-        | "neun" { $ = "9" } ;
+language "English";
+root $YesNo;
+
+$YesNo = $Yes | $No;
+
+$Yes = yes | yep | yup;
+$No = no | nope;
 ```
 
-## Using a DynamicGrammar
+This grammar uses the nonterminal symbols `$YesNo`, `$Yes`, and `$No` to accept the words "yes", "yep", "yup", "no", or "nope". The symbol `$YesNo` is specified as the start symbol by the `root` declaration in the second line. The language is specified as English in the `language` declaration in the first line. Specifying the language in the grammar is optional, and overrides the language specification in the speech recognizer node if it is present.
 
-Use dynamic grammar to compute a grammar from a DialogOS script expression. For example, you could define the options to be recognized based on other variables. 
+Symbols such as `|` allow you to specify regular expressions on the right-hand side of each rule. You can also use the following symbols:
+
+```
+|      logical disjunction (match either the expression on the left or on the right)
+( )    sequencing, groups expressions together
+[ ]    match this optionally: expression inside the brackets may be in the input string or not
++      repeat the expression on the left as many times as you want, at least once
+*      repeat the expression on the left as many times as you want, at least zero times
+```
+
+Thus, the rule `$Yes = yes +` would match `yes`, `yes yes`, `yes yes yes`, and so on.
 
 
-## Pattern matching
+### Tags
 
-In theory, one should be able to return semantic representations from the grammar ("tags") and match them against the patterns specified in the recognizer node. We currently don't quite understand how to do this.
+To use this grammar in a speech recognizer node, you will probably want to specify two input patterns, corresponding to two output ports of the node: one for `yes | yep | yup` and one for `no | nope`. If you want to avoid the use of such regular expressions in the recognizer node, you can also make the grammar return a _tag_ instead of the literal string that it recognized. Here is an example of a grammar that uses tags:
+
+```
+language "English";
+root $YesNo;
+
+$YesNo = $Yes {$ = "positive"} | $No {$ = "negative"};
+
+$Yes = yes | yep | yup;
+$No = no | nope;
+```
+
+This grammar recognizes the same language as the one above ("yes", "nope", etc.). However, instead of returning these words directly, it returns the string "positive" if the user said "yes", "yep", or "yup", and returns the string "negative" if the user said "no" or "nope". Observe that tags are returned by assigning values to the variable `$`. In the speech recognizer node, you can then simply have one pattern that matches "positive" and one that matches "negative". You can then make further changes to your grammar without having to modify the patterns.
+
+### Tags, data types, and expressions
+
+Each tag in a DialogOS grammar has a data type. You can make DialogOS calculate the value of a tag by combining the values of other tags using arbitrary expressions. The following grammar illustrates this:
+
+```
+language "English";
+root $calculator;
+
+$calculator = ($numberA plus $numberB) { $ = $numberA + $numberB; };
+$numberA = $number { $ = parseInt($number); };
+$numberB = $number { $ = parseInt($number); };
+$number = "one" { $ = "1"} | "two" { $ = "2" };
+```
+
+Observe the following details:
+
+* The words "one" and "two" are assigned the tags "1" and "2" (i.e. strings).
+* These are converted into int values in the rules for `$numberA` and `$numberB`.
+* The rule for `$calculator` combines the tag values returned by `$numberA` and `$numberB` by addition and returns a tag value of type int.
+
+You can then assign this int to a DialogOS variable in the input pattern of your recognizer node. Note that this variable must also have type int (not string) so it can hold the int value returned by the grammar.
+
+
+## Creating a grammar programmatically
+
+It is sometimes convenient to construct a grammar when the dialog is already running. For instance, you might read a list of names from a database and then construct a grammar that understands all of these names. In DialogOS, you can use a _dynamic grammar_ for this purpose.
+
+To use a dynamic grammar, proceed as follows.
+
+1. Define a string variable (say, `grammar`) in Graph -> Variables. This variable will contain your grammar.
+2. Add a [script node](https://github.com/dialogos-project/dialogos/wiki/Nodes#script) and fill the `grammar` variable with your grammar.
+3. In your recognizer node, choose "Dynamic Grammar" as the grammar type. Click on the "Expression" button to the right and enter the name of your variable (`grammar`).
+
+The script node may contain arbitrary code; it can calculate your grammar however you want. Here is a very simple example:
+
+```
+grammar = "root $Input;\n";
+grammar += "$Input = hello;\n";
+```
+
+This script sets the variable `grammar` to the following value.
+
+```
+root $Input;
+$Input = hello;
+```
+
+Grammars that you construct in a script node follow the same syntax as ones that you write by hand. Thus, this grammar accepts the utterance "hello" and returns it as a string value.
+
+
