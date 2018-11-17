@@ -2,6 +2,8 @@
 
 In diesem Kapitel wird beschrieben, wie die Skriptsprache von DialogOS, die in [Skriptknoten](Knoten#skriptknoten) und [eigenen Funktionen](Fortgeschrittene-Features#eigene-funktionen) verwendet wird, aufgebaut ist. In dem ersten Abschnitt wird allgemein beschrieben welche Befehle es gibt, in einem weiteren Abschnitt Bedingungen und Schleifen und schließlich in einem letzten Abschnitt Hilfsfunktionen, die DialogOS zur Verfügung stellt, um Datenzugriffe zu vereinfachen.
 
+Statt in der DialogOS-eigenen Skriptsprache kann man Skripte auch in [[Groovy|Funktionen-mit-Groovy]] schreiben.
+
 Ein Skript lässt sich als Folge von Befehlen verstehen, die von oben nach unten abgearbeitet wird. Eine Funktion besteht aus einem Funktionskopf, der Rückgabetyp, Funktionsname und Parameter in der genannten Reihenfolge enthält, und einem Funktionskörper, der wie ein Skript aufgebaut ist und mit Mengenklammern vor dem ersten und nach dem letzten Befehl gekennzeichnet wird. Dabei werden die beliebig vielen Parameter als Ausdruck der Form `(Typ1 Name1, Typ2 Name2,...)` hinter den Funktionsnamen geschrieben. Ist der Rückgabetyp nicht `void` ("nichts"), so muss die Funktion Werte zurückliefern.
 
 Die Syntax für eine Funktion sieht also wie folgt aus: `Rückgabetyp Funktionsname(Parameter) { Funktionskörper }`, konkret z.B. `int Summe(int a, int b) { return a+b; }`, wobei die Parameter `a`, `b` und der Rückgabewert `a+b` Ausdrücke des Datentyps `int` sind.
