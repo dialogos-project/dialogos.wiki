@@ -86,16 +86,7 @@ An jedem Knoten des Dialogmodells, in dem eine [Spracheingabe](Knoten#spracherke
 
 ![](images/Grammars.png)
 
-Das hier für die Grammatik verwendete Format ist *Augmented BNF* (ABNF). ABNF ist ein Klartext-Format mit Ähnlichkeiten zum traditionellen BNF und JGSF. Eine ABNF-Grammatik besteht aus einem Kopf, in dem Meta-Informationen zur Grammatik gespeichert werden, und einem Körper, in dem die Regeln stehen, mit der eine Benutzereingabe abgeglichen wird. Eine Beispielgrammatik könnte wie folgt aussehen:
-
-    #ABNF 1.0 ISO-8859-1
-    language Deutsch;
-    root <janein>;
-    public $janein = $ja | $nein;
-    $ja = ( ja | jawohl ) [ bitte | gerne ] | richtig | korrekt;
-    $nein = ( nein | ne | falsch );
-
-In jeder Grammatik müssen Sie genau eine Grundregel (*root*, hier: `janein`) festlegen, über die bestimmt wird, welche Aussagen ein Benutzer machen kann. Jede Regel kann rekursiv andere Regeln aufrufen. Mit dem Zeichen "|" werden alternative Aussageteile voneinander getrennt, deren Anfang und Ende mit den runden Klammern "(" und ")" markiert werden können. Die eckigen Klammern "[" und "]" markieren Anfang und Ende von optionalen Aussageteilen. Optionalerweise ist es möglich, dass Sie eine Sprache in der Grammatik angeben (hier: `language Deutsch`). Geschieht dies nicht, muss die Sprache im jeweiligen Spracherkennungsknoten ausgewählt werden.
+Grammatiken werden auf der Handbuchseite [Grammatiken](Grammatiken) genauer beschrieben.
 
 Einstellungen
 -------------

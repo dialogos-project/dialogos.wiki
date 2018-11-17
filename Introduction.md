@@ -87,16 +87,7 @@ Grammars are used whenever a [Speech Recognition node](Nodes#speech-recognition)
 
 ![](images/en/Grammars.jpg)
 
-The grammar format used to define a format is *Augmented BNF* (ABNF). ABNF is a plain text format similar to the traditional BNF and JGSF. An ABNF grammar is comprised of a head, where meta data is saved, and a body containing rules to which user input is compared. An example grammar is given below:
-
-    #ABNF 1.0 ISO-8859-1
-    language English;
-    root <answer>;
-    public $answer = $yes | $no;
-    $yes = ( yes | yep ) [ please | thanks ] | right | correct;
-    $no = ( no | nope | wrong );
-
-Each grammar must have exactly one base rule (*root*, here: `answer`) defined, establishing which statements the user can make. Each rule can recursively call other rules. Alternative expressions can be separated into partial statements using the pipe symbol '|' and surrounding the beginning and end with parentheses. Optional alternative statements are designated using the square brackets, '[' and ']' around partial phrases. If you wish, you can also declare the language of the grammar (here: `language English`). However, if you do not specify the language, you will have to do so in each Speech Recognition node.
+See the page on [Grammars](Grammars) for more details on how to write a grammar.
 
 Settings
 --------
