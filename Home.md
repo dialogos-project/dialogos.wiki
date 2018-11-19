@@ -9,6 +9,7 @@ You can download an installer for the most recent release of DialogOS
 * [[DialogOS Manual|Manual]] (English)
 
 ## Documentation for Developers
+* [Javadoc of DialogOS Core](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/index.html) (for the current development version)
 * [[Website]]
 * [[How to handle exceptions|How-to-handle-exceptions]]
 * [How to make a DialogOS release](https://github.com/dialogos-project/dialogos/wiki/How-to-make-a-DialogOS-release)
