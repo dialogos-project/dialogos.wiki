@@ -14,7 +14,7 @@ You can download an installer for the most recent release of DialogOS
 * [[How to handle exceptions|How-to-handle-exceptions]]
 * [How to make a DialogOS release](https://github.com/dialogos-project/dialogos/wiki/How-to-make-a-DialogOS-release)
 * [[Lego compatibility matrix|Lego-compatibility-matrix]]
-* [[Plugins]]
+* How to implement [[plugins|Plugins]] and [[clients|Clients]]
 * [[Implementing a speech recognizer plugin|Implementing-a-speech-recognizer-plugin]]
 * [[Recompiling PocketSphinx|Recompiling-PocketSphinx]]
 * [[Cleanup work|Cleanup-work]]
