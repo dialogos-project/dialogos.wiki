@@ -4,21 +4,21 @@ DialogOS [speech recognizer nodes](https://github.com/dialogos-project/dialogos/
 
 There are multiple ways in which you can specify the grammar:
 
-1. By listing keywords ("DirectGrammar")
+1. By listing keywords (DirectGrammar, "<Generate from keywords>")
 2. By writing your own fixed grammar
-3. By creating a grammar in code ("DynamicGrammar")
+3. By creating a grammar in code (DynamicGrammar, "<Generate from expression>")
 
 
 
 ## Using keywords
 
-If you select "DirectGrammar" entry under "Grammar" in the recognizer node, DialogOS automatically constructs a grammar which recognizes exactly the keywords you specify in the list below. The node will have as many output ports as it has possible recognition outcomes.
+If you select "<Generate from keywords>" entry under "Grammar" in the recognizer node, DialogOS automatically constructs a grammar which recognizes exactly the keywords you specify in the list below. The node will have as many output ports as it has possible recognition outcomes.
 
 For example, you may specify two lines, "yes" and "no" and the recognizer will map whatever you say to these two possibilities. The node will have two ports, one for each recognition outcome.
 
 You may also add a time-out port (see "Options" tab) that is triggered if recognition is not successful within the predetermined time. 
 
-Grammars will map _anything_ you say to the recognition outcomes. E.g., if you say "maybe" in the example above, it may well be recognized as yes _or_ no. Set a lower threshold ("Options") to reject hypotheses if they are not good matches to the defined recognition outcomes. Select "enable garbage" to enable recognition even if the user speaks words that are not part of the template (i.e., template: "I want pizza", user: "I want a large pizza").
+Grammars will map _anything_ you say to the recognition outcomes. E.g., if you say "maybe" in the example above, it may well be recognized as yes _or_ no. Set a lower threshold ("Options") to reject hypotheses if they are not good matches to the defined recognition outcomes. Select "Allow extra words" in the "Options" tab to enable recognition even if the user speaks words that are not part of the template (i.e., template: "I want pizza", user: "I want a large pizza").
 
 
 
@@ -103,7 +103,7 @@ To use a dynamic grammar, proceed as follows.
 
 1. Define a string variable (say, `grammar`) in Graph -> Variables. This variable will contain your grammar.
 2. Add a [script node](https://github.com/dialogos-project/dialogos/wiki/Nodes#script) and fill the `grammar` variable with your grammar.
-3. In your recognizer node, choose "Dynamic Grammar" as the grammar type. Click on the "Expression" button to the right and enter the name of your variable (`grammar`).
+3. In your recognizer node, choose "<Generate from expression>" as the grammar type. Click on the "Edit" button to the right and enter the name of your variable (`grammar`).
 
 The script node may contain arbitrary code; it can calculate your grammar however you want. Here is a very simple example:
 
