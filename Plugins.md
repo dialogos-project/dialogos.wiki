@@ -54,6 +54,21 @@ com.example.MyPlugin
 
 The easiest way to bundle such a file with your plugin is to put it in `src/main/resources/META-INF/services/com.clt.dialogos.plugin.Plugin` and use your build tool (e.g. Gradle or Maven) to create a Jar file with all your classes and resources. This should put the file in the right place inside the Jar file.
 
+## Evaluating expressions
+
+By default, the getProperty method will return the string the user entered in the GUI of your node literally. You may also be interested in interpreting this string as a DialogOS expression and evaluating the expression with respect to the current values of the variables.
+
+To do this, you need to first convert the string you got from getProperty into an [Expression](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/script/exp/Expression.html) using the parseExpression method of the [Node](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/diamant/graph/Node.html) class. You can then evaluate the Expression into a [Value](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/script/exp/Value.html) using its evaluate method. Here is some example code from the SQLite plugin:
+
+```
+String expressionString = this.getProperty(QUERY).toString();
+Expression expr = this.parseExpression(expressionString);
+Value v = expr.evaluate();
+String query = ((StringValue) v).getString();
+```
+
+
+
 
 ## Running a plugin during development
 
