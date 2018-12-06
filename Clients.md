@@ -8,7 +8,9 @@ You will need to make the classes of the DialogOS client interface available to 
 
 As of DialogOS 2.0.4 and later, a current version of the client interface is automatically published to Jitpack. You can obtain the client interface library in one of the two following ways.
 
-(a) If you use a build tool for Java (e.g. Gradle), you can simply add a dependency to the client interface in your buildfile. In Gradle, this looks as follows (replace `<VERSION>` by the version of the client interface you want, e.g. `2.0.4` or `-SNAPSHOT`):
+### Using a build tool
+
+If you use a build tool for Java (e.g. Gradle), you can simply add a dependency to the client interface in your buildfile. In Gradle, this looks as follows (replace `<VERSION>` by the version of the client interface you want, e.g. `2.0.4` or `-SNAPSHOT`):
 
 ```
 repositories {
@@ -20,9 +22,11 @@ dependencies {
 }
 ```
 
-(b) If you do not use a build tool, you can manually download 
-declare a Jitpack dependency on `implementation(group:'com.github.dialogos-project.dialogos', name:'ClientInterface', version:'<VERSION>')` (see e.g. the `build.gradle` file of the [Echo Client](https://github.com/dialogos-project/dialogos-echo-client).
-* Otherwise, you can download the `ClientInterface-<VERSION>.jar` 
+
+### Direct download
+
+If you do not use a build tool, you can manually download the Jar file for the client interface from [https://jitpack.io/com/github/dialogos-project/dialogos/ClientInterface/2.0.4/ClientInterface-2.0.4.jar](https://jitpack.io/com/github/dialogos-project/dialogos/ClientInterface/2.0.4/ClientInterface-2.0.4.jar). Replace the version number `2.0.4` by the current version of DialogOS, which you can find on the [Releases](https://github.com/dialogos-project/dialogos/releases) page.
+
 
 ## Example clients
 
