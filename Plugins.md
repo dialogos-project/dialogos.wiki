@@ -36,7 +36,7 @@ The constructor will probably also create properties by calling `setProperty(PRO
 
 The name of a node that is shown in the node palette of DialogOS is determined in a complex way. The default name of the node is the class name (e.g. `OutputNode`); if the class name ends in "...Node", this suffix is removed (i.e., the name becomes `Output`). DialogOS then localizes this name through its localization resource mechanism to obtain the node name that is shown in the GUI.
 
-In practice, it can be easier to overwrite the method [getNodeTypeName](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/diamant/graph/Node.html#getNodeTypeName-java.lang.Class-) in a class that is derived from Node. This will directly set the name for the node type.
+In practice, it can be easier to overwrite the static method [getNodeTypeName](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/diamant/graph/Node.html#getNodeTypeName-java.lang.Class-) in a subclass of Node with a `public` implementation. This will directly set the name for the node type.
 
 In addition to a human-readable name, a node type may also have an _icon_ by putting PNG files (16x16 pixels) into the classpath. For the node class `MyNode` in the package `de.dialogos.plugin`, DialogOS will look for the icon in a file called `MyNode.png` in the directory `de/dialogos/plugin` in the classpath. In practice, one usually places the PNG file into the directory `src/main/resources/de/dialogos/plugin`; the build tool (Gradle, Maven, etc.) will then package it into the Jar file under the correct path.
 
