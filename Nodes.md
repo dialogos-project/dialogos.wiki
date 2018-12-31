@@ -146,6 +146,21 @@ A pop-up window will appear while testing or playing the speech recognition node
 
 ![Speech Recognition States](images/RecognitionStates.jpg)
 
+
+### Global settings for the speech recognizer
+
+Under the menu item Dialog -> Speech recognizer, you can edit the global settings for the speech recognizer. These settings will apply to all speech recognizer nodes.
+
+![Speech recognizer settings](images/asr-setting-en.png)
+
+You can edit the following settings:
+
+* **Default Language:** This dropdown sets the language which will used in each speech recognition node that uses "\<Default Language\>" as its language.
+* **Silent mode:** Normally, each speech recognizer node uses your computer's microphone to record the user's spoken utterances and map them to words. If you choose the option "Silent mode", DialogOS will instead open an input window when a speech recognizer node is executed. The user can then type their utterance in this input window. This can be useful when developing a dialog or when using DialogOS is a quiet environment.
+* **Edit pronunciation dictionary:** The build-in speech recognizer contains a large dictionary of words for each language it supports, along with information on how these words are pronounced. If you would like to use words in your dialog that are not in this dictionary, you can add them to a pronunciation dictionary, which you can edit by clicking the "Edit" button here. You can find more information on pronunciation dictionaries [here](Pronunciation-Dictionary).
+
+
+
 NXT nodes
 ---------
 

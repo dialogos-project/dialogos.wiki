@@ -1,9 +1,11 @@
-Der Spracherkenner kann erst einmal nur Wörter erkennen, deren Aussprache bekannt sind. Hierfür benutzt er ein Aussprachewörterbuch welches niemals vollständig sein kann (es werden ständig neue Wörter erfunden).
+[[(diese Seite auf Englisch)|Pronunciation-Dictionary]]
 
-In DialogOS kann man für neue Wörter die Aussprache definieren. Im Menü Dialog→Spracherkenner... lässt sich das Wörterbuch für zusätzliche Aussprachen bearbeiten indem einer Buchstabenfolge eine Lautsequenz zugeordnet wird. Die Laute müssen durch Leerzeichen voneinander getrennt sein. Ein gültiger Eintrag wäre zum Beispiel: 
+Der Spracherkenner kann erst einmal nur Wörter erkennen, deren Aussprache bekannt sind. Hierfür benutzt er ein Aussprachewörterbuch, welches niemals vollständig sein kann (es werden ständig neue Wörter erfunden).
+
+In DialogOS kann man für neue Wörter die Aussprache definieren. Im Menü Dialog→Spracherkenner... lässt sich das Wörterbuch für zusätzliche Aussprachen bearbeiten, indem einer Buchstabenfolge eine Lautsequenz zugeordnet wird. Die Laute müssen durch Leerzeichen voneinander getrennt sein. Ein gültiger Eintrag wäre zum Beispiel: 
 `Buchstaben: "Facebook" → Laute: "f E+ I+ S B U+ k"`
 
-Für die Lautschrift benutzt DialogOS eine Variante von "SAMPA". Folgende Laute sind erlaubt: 
+Für die Lautschrift für das deutsche Aussprachewörterbuch benutzt DialogOS eine Variante von [SAMPA](https://de.wikipedia.org/wiki/SAMPA-Transkribierungscodes). Folgende Laute sind erlaubt: 
 
 | Laut | Beispiel |
 | ---- | -------- |

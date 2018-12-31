@@ -11,4 +11,9 @@ The following pages explain how to use DialogOS.
 7. [[Groovy functions|Groovy-Functions]]
 8. [[Advanced Features|Advanced-Features]]
 
+Further topics:
+
+* [[Pronunciation-Dictionary]]
+
+
 ([[Hier|Handbuch]] finden Sie die deutsche Version des Handbuchs.)
