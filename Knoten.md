@@ -149,6 +149,8 @@ Sowohl beim Durchlaufen als auch beim Ausprobieren des Knotens erscheint ein Pop
 
 Im Menüpunkt Dialog -> Spracherkenner können Sie globale Einstellungen für den Spracherkenner vornehmen, die dann für alle Spracherkenner-Knoten gleichzeitig gelten.
 
+![Zustände der Spracherkennung](images/asr-settings-de.png)
+
 Die folgenden Einstellungen sind möglich:
 
 * **Standardsprache:** Wählen Sie hier die Sprache aus, die in einem Spracherkenner-Knoten verwendet wird, wenn Sie dort unter "Sprache" die Option "\<Standardsprache\>" auswählen.
