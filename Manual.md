@@ -13,7 +13,7 @@ The following pages explain how to use DialogOS.
 
 Further topics:
 
-* [[Pronunciation-Dictionary]]
+* [[Pronunciation dictionaries|Pronunciation-Dictionary]]
 
 
 ([[Hier|Handbuch]] finden Sie die deutsche Version des Handbuchs.)
