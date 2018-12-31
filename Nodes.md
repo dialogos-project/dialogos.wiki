@@ -151,7 +151,7 @@ A pop-up window will appear while testing or playing the speech recognition node
 
 Under the menu item Dialog -> Speech recognizer, you can edit the global settings for the speech recognizer. These settings will apply to all speech recognizer nodes.
 
-![Speech recognizer settings](images/asr-setting-en.png)
+![Speech recognizer settings](images/asr-settings-en.png)
 
 You can edit the following settings:
 
