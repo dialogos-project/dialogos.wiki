@@ -140,9 +140,22 @@ Wenn eine automatisch generierte Grammatik - oder eine ohne Sprachinformation - 
 
 ![Parameter des Spracherkennungsknoten](images/SpeechInNodeProperties.jpg)
 
-So wohl beim Durchlaufen als auch beim Ausprobieren des Knotens erscheint ein Pop-up-Fenster, welches den aktuellen Zustand des Erkenners darstellt. Ist die Erkennung abgeschlossen, so wird der erkannte Text im Anzeigefeld dargestellt und der Knoten anschließend über den zur Eingabe passenden Ausgang verlassen.
+Sowohl beim Durchlaufen als auch beim Ausprobieren des Knotens erscheint ein Pop-up-Fenster, welches den aktuellen Zustand des Erkenners darstellt. Ist die Erkennung abgeschlossen, so wird der erkannte Text im Anzeigefeld dargestellt und der Knoten anschließend über den zur Eingabe passenden Ausgang verlassen.
 
 ![Zustände der Spracherkennung](images/RecognitionStates.jpg)
+
+
+### Globale Einstellungen für den Spracherkenner
+
+Im Menüpunkt Dialog -> Spracherkenner können Sie globale Einstellungen für den Spracherkenner vornehmen, die dann für alle Spracherkenner-Knoten gleichzeitig gelten.
+
+Die folgenden Einstellungen sind möglich:
+
+* **Standardsprache:** Wählen Sie hier die Sprache aus, die in einem Spracherkenner-Knoten verwendet wird, wenn Sie dort unter "Sprache" die Option "\<Standardsprache\>" auswählen.
+* **Stiller Modus:** Unter normalen Umständen verwendet jeder Spracherkenner-Knoten das Mikrofon Ihres Computers und verwandelt die gesprochenen Äußerungen des Benutzers in Wörter. Wenn Sie die Option "Stiller Modus" auswählen, öffnet DialogOS stattdessen bei jeder Ausführung eines Spracherkenner-Knotens ein Eingabefenster, in dem der Benutzer seine Äußerung eintippen kann. Dies kann in der Entwicklungsphase eines Dialogs oder bei der Verwendung von DialogOS in einer ruhigen Umgebung nützlich sein.
+* **Aussprachewörterbuch bearbeiten:** Der eingebaute Spracherkenner enthält ein großes Wörterbuch von Wörtern in der jeweiligen Sprache, zusammen mit Informationen, wie man diese Wörter ausspricht. Wenn Sie in Ihrem Dialog Wörter verwenden möchten, die nicht in diesem Wörterbuch enthalten sind, können Sie sie in ein Aussprachewörterbuch eintragen, das Sie durch Klick auf den "Bearbeiten"-Button editieren können. Mehr Informationen über Aussprachewörterbücher finden Sie [hier](https://github.com/dialogos-project/dialogos/wiki/Ausnahmew%C3%B6rterbuch).
+
+
 
 NXT-Knoten
 ----------
