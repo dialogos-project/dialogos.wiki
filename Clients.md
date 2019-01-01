@@ -4,9 +4,7 @@ This page explains how to implement a client for DialogOS.
 
 ## Client interface library
 
-You will need to make the classes of the DialogOS client interface available to your client at compile time. For now, download the [dialogos-client Jar file](https://github.com/dialogos-project/dialogos/releases/download/2.0.3/dialogos-client-2.0.3.jar) from Github.
-
-As of DialogOS 2.0.4 and later, a current version of the client interface is automatically published to Jitpack. You can obtain the client interface library in one of the two following ways.
+You will need to make the classes of the DialogOS client interface available to your client at compile time. A current version of the client interface is automatically published to Jitpack for each new release of DialogOS. You can obtain the client interface library in one of the two following ways.
 
 ### Using a build tool
 
