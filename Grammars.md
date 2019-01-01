@@ -4,30 +4,35 @@ DialogOS [speech recognizer nodes](https://github.com/dialogos-project/dialogos/
 
 There are multiple ways in which you can specify the grammar:
 
-1. By listing keywords (DirectGrammar, "&lt;Generate from keywords>")
+1. By listing keywords (DirectGrammar, "&lt;Generate from alternatives>")
 2. By writing your own fixed grammar
 3. By creating a grammar in code (DynamicGrammar, "&lt;Generate from expression>")
 
 
 
-## Using keywords
+## Generate from alternatives
 
-If you select the entry "&lt;Generate from keywords>" under "Grammar" in the recognizer node, DialogOS automatically constructs a grammar which recognizes exactly the keywords you specify in the list below. The node will have as many output ports as it has possible recognition outcomes.
+If you select the entry "&lt;Generate from alternatives>" under "Grammar" in the recognizer node, DialogOS automatically constructs a grammar which recognizes exactly the alternatives you specify in the list below. The node will have as many output ports as it has possible recognition outcomes.
 
-For example, you may specify two lines, "yes" and "no" and the recognizer will map whatever you say to these two possibilities. The node will have two ports, one for each recognition outcome.
+In the simplest case, an alternative is an individual keyword ("yes", "no", etc.) or a phrase ("I want pizza"). For example, you may specify two alternatives, "yes" and "no" and the recognizer will map whatever you say to these two possibilities. The node will have two ports, one for each alternative.
 
 You may also add a time-out port (see "Options" tab) that is triggered if recognition is not successful within the predetermined time. 
 
-Grammars will map _anything_ you say to the recognition outcomes. E.g., if you say "maybe" in the example above, it may well be recognized as yes _or_ no. Set a higher confidence threshold ("Options") to reject hypotheses if they are not good matches to the defined recognition outcomes. Select "Allow extra words" in the "Options" tab to enable recognition even if the user speaks words that are not part of the template (i.e., template: "I want pizza", user: "I want a large pizza").
+Grammars will map _anything_ you say to the alternatives. E.g., if you say "maybe" in the example above, it may well be recognized as yes _or_ no. Set a higher confidence threshold ("Options") to reject hypotheses if they are not good matches to the defined alternatives. Select "Allow extra words" in the "Options" tab to enable recognition even if the user speaks words that are not part of the template (i.e., template: "I want pizza", user: "I want a large pizza").
 
-**Important:** When you generate the grammar from keywords, you can only use a very limited set of [[patterns|Patterns]] to match your recognition result. You can use individual keywords (without quotes), and you can use brackets and disjunctions to allow some variation. The following patterns are okay:
+
+### Advanced alternatives
+
+Alternatives can go beyond simple keyword matching: When specifying an alternative, you can use any of the symbols that you could also use on the right-hand side of a grammar rule (see below). For instance, the following alternatives are all allowed:
 
 ```
 yes
+one plus two
 I want a (large|small) pizza.
+yes +
 ```
 
-However, you _cannot_ use any more complex patterns. In particular, you cannot use the "regular expressions" pattern `/.../ = (variable)` to extract a part of your recognition result and store it in a variable. If you need this, consider writing a full grammar (see below).
+However, you _cannot_ use any more complex [[patterns|Patterns]] than this. In particular, you cannot use the "regular expressions" pattern `/.../ = (variable)` to extract a part of your recognition result and store it in a variable. If you need this, consider writing a full grammar (see below).
 
 
 

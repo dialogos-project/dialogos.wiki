@@ -13,21 +13,22 @@ Sie können eine Grammatik für den Spracherkenner auf verschiedene Weisen defin
 
 Wenn Sie in einem Spracherkenner-Knoten unter "Grammatik" den Eintrag "&lt;Aus den Alternativen generieren>" auswählen, erzeugt DialogOS automatisch eine Grammatik, die genau die Schlüsselwörter angibt, die Sie in der Liste mit dem Titel "Alternativen" angegeben haben. Der Knoten bekommt so viele ausgehende Ports, wie die Liste Einträge hat.
 
-Sie können zum Beispiel zwei Einträge "ja" und "nein" in der "Alternativen"-Liste anlegen. Der Spracherkenner wird dann die beiden Wörter "ja" und "nein" zu erkennen versuchen. Der Knoten hat zwei ausgehende Ports - einen für jede der beiden Alternativen.
+Im einfachsten Fall ist jede Alternative ein einzelnes Schlüsselwort ("ja", "nein" usw.) oder eine Phrase ("Ich will Pizza"). Sie können zum Beispiel zwei Einträge "ja" und "nein" in der "Alternativen"-Liste anlegen. Der Spracherkenner wird dann die beiden Wörter "ja" und "nein" zu erkennen versuchen. Der Knoten hat zwei ausgehende Ports - einen für jede der beiden Alternativen.
 
 Sie können außerdem einen Timeout-Port anlegen, indem Sie im Reiter "Optionen" eine Zeitbegrenzung angeben. Dieser Port wird als rotes Dreieck auf der Unterseite Ihres Knotens angezeigt. Der Knoten wird durch diesen Knoten verlassen, wenn der Spracherkenner innerhalb der angegebenen Zeit keine Benutzer-Äußerung erkennen kann.
 
 Der Spracherkenner wird versuchen, _jede_ Äußerung des Benutzers auf eine der Alternativen abzubilden. Wenn der Benutzer also z.B. im Beispiel oben "vielleicht" sagen, kann dies unter Umständen als "ja" oder "nein" erkannt werden. Sie können einstellen, wie sicher sich der Spracherkenner über sein Ergebnis sein muss, um es zu akzeptieren, indem Sie im Reiter "Optionen" die Konfidenz-Schwelle ändern. Ein höherer Wert sagt dem Erkenner, dass er lieber gar nichts erkennt, wenn er sich unsicher ist.
 
-Die Option "Überschüssige Wörter zulassen" im Reiter "Optionen" erlaubt dem Spracherkenner, ein Schlüsselwort trotzdem zu matchen, auch wenn der Benutzer zusätzliche Wörter gesagt hat. Wenn zum Beispiel unter "Alternativen" die Option "Ich will Pizza" angegeben ist, darf der Benutzer in diesem Fall auch "Ich will eine große Pizza" sagen.
+Die Option "Überschüssige Wörter zulassen" im Reiter "Optionen" erlaubt dem Spracherkenner, eine Alternative auch dann zu matchen,  wenn der Benutzer zusätzliche Wörter gesagt hat. Wenn zum Beispiel unter "Alternativen" die Option "Ich will Pizza" angegeben ist, darf der Benutzer in diesem Fall auch "Ich will eine große Pizza" sagen.
 
 
 ### Fortgeschrittene Alternativen
 
-Im einfachsten Fall ist jede Alternative ein einzelnes Schlüsselwort ("ja", "nein" usw.) oder eine Phrase ("Ich will Pizza"). Sie können allerdings fortgeschrittene Alternativen angeben, indem Sie beliebige Symbole verwenden, die Sie auch auf der rechten Seite einer Grammatik-Regel verwenden können (siehe unten). Zulässig sind zum Beispiel die folgenden Alternativen:
+Über einfache Schlüsselwörter hinaus können Sie fortgeschrittene Alternativen angeben, indem Sie beliebige Symbole verwenden, die Sie auch auf der rechten Seite einer Grammatik-Regel verwenden können ([siehe unten](https://github.com/dialogos-project/dialogos/wiki/Grammatiken#einfache-grammatiken)). Zulässig sind zum Beispiel die folgenden Alternativen:
 
 ```
 ja
+eins plus zwei
 Ich will eine (große|kleine) Pizza.
 ja +
 ```
