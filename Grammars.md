@@ -92,7 +92,7 @@ Observe that tags are returned by assigning values to the variable `$`. In the s
 
 ### Passing tags up to parents
 
-Sometimes it is useful for a rule to simply pass the tag of a child to the parent. In this case, both the child rule and the parent rule need to define a tag. For example, this grammar will return the DialogOS string `"1"` for the input `one`:
+Sometimes it is useful for a rule to simply pass the tag of a child to the parent. This can be done by assigning to the variable `$` (= value of the nonterminal on the left-hand side of a rule) the variable `$child` (= value of the nonterminal `$child` on the right-hand side). For example, this grammar will return the DialogOS string `"1"` for the input `one`:
 
 ```
 root $input;
@@ -100,7 +100,7 @@ $input = $number { $ = $number };
 $number = one {$ = "1"};
 ```
 
-However, this grammar will not return `"1"`, but will simply return `"one"` (= the input string itself) as the value of the input string `one`:
+It is important that the rule `$input = $number` specifies a value for `$`. Otherwise the grammar will simply return the matched input for the nonterminal `$input` - even if the rule for `$number` returned a custom value through a tag. For instance, the following grammar will not return `"1"`, but will simply return `"one"` (= the input string itself) as the value of the input string `one`:
 
 ```
 root $input;
@@ -114,7 +114,7 @@ This is because the second grammar does not specify a tag for the rule `$input =
 
 ### Tags, data types, and expressions
 
-Each tag in a DialogOS grammar has a data type. You can make DialogOS calculate the value of a tag by combining the values of other tags using arbitrary expressions. The following grammar illustrates this:
+Each tag in a DialogOS grammar has a [data type](https://github.com/dialogos-project/dialogos/wiki/Expressions). You can make DialogOS calculate the value of a tag by combining the values of other tags using arbitrary expressions. The following grammar illustrates this:
 
 ```
 language "English";
