@@ -86,7 +86,31 @@ $Yes = yes | yep | yup;
 $No = no | nope;
 ```
 
-This grammar recognizes the same language as the one above ("yes", "nope", etc.). However, instead of returning these words directly, it returns the string "positive" if the user said "yes", "yep", or "yup", and returns the string "negative" if the user said "no" or "nope". Observe that tags are returned by assigning values to the variable `$`. In the speech recognizer node, you can then simply have one pattern that matches "positive" and one that matches "negative". You can then make further changes to your grammar without having to modify the patterns.
+This grammar recognizes the same language as the one above ("yes", "nope", etc.). However, instead of returning these words directly, it returns the string "positive" if the user said "yes", "yep", or "yup", and returns the string "negative" if the user said "no" or "nope".
+
+Observe that tags are returned by assigning values to the variable `$`. In the speech recognizer node, you can then simply have one pattern that matches "positive" and one that matches "negative". You can then make further changes to your grammar without having to modify the patterns.
+
+### Passing tags up to parents
+
+Sometimes it is useful for a rule to simply pass the tag of a child to the parent. In this case, both the child rule and the parent rule need to define a tag. For example, this grammar will return the DialogOS string `"1"` for the input `one`:
+
+```
+root $input;
+$input = $number { $ = $number };
+$number = one {$ = "1"};
+```
+
+However, this grammar will not return `"1"`, but will simply return `"one"` (= the input string itself) as the value of the input string `one`:
+
+```
+root $input;
+$input = $number;
+$number = one {$ = "1"};
+```
+
+This is because the second grammar does not specify a tag for the rule `$input = $number`; thus, the value of this rule will simply be the matched string.
+
+
 
 ### Tags, data types, and expressions
 
