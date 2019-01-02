@@ -24,7 +24,7 @@ Für die Lautschrift für das deutsche Aussprachewörterbuch benutzt DialogOS ei
 |E+| kurzes e wie in "elf" |
 |f| |
 |g| |
-|h| aufpassen: oft wird's geschrieben, seltener gesprochen: "ohne" -> `o: n @` |
+|h| aufpassen: oft wird's geschrieben, seltener gesprochen: "ohne" → `o: n @` |
 |i:| **i**hn |
 |I+| **i**ch |
 |j| **j**a |
