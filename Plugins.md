@@ -25,6 +25,7 @@ Furthermore, the Node class must implement the method [createEditorComponent](ht
 
 DialogOS simplifies this last step by providing methods which will automatically create Swing components for editing properties in the [NodePropertiesDialog](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/diamant/gui/NodePropertiesDialog.html) class. If a property is rendered as a component provided by this class, DialogOS will also automatically update the value of the property when the user closes the Properties window by clicking the "Ok" button.
 
+Properties can be automatically saved to and loaded from the dialog file. If you want this, overwrite the methods [Node#readAttribute](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/diamant/graph/Node.html#readAttribute-com.clt.xml.XMLReader-java.lang.String-java.lang.String-com.clt.diamant.IdMap-) and [Node#writeAttributes](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/diamant/graph/Node.html#writeAttributes-com.clt.xml.XMLWriter-com.clt.diamant.IdMap-) so they read and write the attributes from `XMLReader` and `XMLWriter` arguments, respectively.
 
 ### Constructor
 
@@ -53,6 +54,15 @@ com.example.MyPlugin
 ```
 
 The easiest way to bundle such a file with your plugin is to put it in `src/main/resources/META-INF/services/com.clt.dialogos.plugin.Plugin` and use your build tool (e.g. Gradle or Maven) to create a Jar file with all your classes and resources. This should put the file in the right place inside the Jar file.
+
+## Global settings
+
+You can create a GUI for editing global settings for the plugin as a whole. This GUI will be displayed under the menu entry for your plugin in the Dialog menu of DialogOS.
+
+Your Plugin class has a method `createDefaultSettings`, which returns an instance of a subclass of [PluginSettings](https://jitpack.io/com/github/dialogos-project/dialogos/dialogos/-SNAPSHOT/javadoc/com/clt/dialogos/plugin/PluginSettings.html). You can create your own subclass of PluginSettings and return the GUI for the global settings (as a Swing component) in its `createEditor` method.
+
+Just like for the individual nodes, you can define the individual global settings as properties to have them automatically updated when you edit them in the GUI, and you can have your properties automatically saved to a file with the graph by overwriting the methods `readAttribute` and `writeAttributes` of `PluginSettings`.
+
 
 ## Evaluating expressions
 
