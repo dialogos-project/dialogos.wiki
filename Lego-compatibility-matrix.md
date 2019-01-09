@@ -1,5 +1,25 @@
 The following combinations of operating system, Lego controller brick, and connection type have been tested.
 
+
+## Lego Mindstorms EV3
+
+| OS           | Connection | Status                     |
+|--------------|------------|----------------------------|
+| MacOS Sierra | USB        | doesn't work [1]           |
+| MacOS Sierra | Bluetooth  | works                      |
+| Windows 10   | USB        | works                      |
+| Windows 10   | Bluetooth  | works [2]                  |
+| Ubuntu 16.04 | USB        |                                 |
+| Ubuntu 16.04 | Bluetooth  |                            |
+
+[1] Mac USB
+
+[2] To connect the EV3 via Bluetooth on Windows 10, you need to create a serial port for the Bluetooth connection. Go to Settings -> Bluetooth -> Other Bluetooth settings -> COM Ports -> Add... -> Outgoing (PC initiates the connection). Choose your EV3 under "Device that uses the COM port". Make sure that "Serial Port" is selected under "service".
+
+Deutsch: Bluetooth- und andere Geräte -> Weitere Bluetooth-Optionen -> COM-Anschlüsse -> Hinzufügen -> Ausgehend (PC initiiert die Verbindung). Gerät, das den COM-Anschlus verwendet = EV3. Dienst = Serial Port.
+
+
+
 ## Lego Mindstorms NXT
 
 | OS           | Connection | Status                     |
@@ -19,7 +39,3 @@ The following combinations of operating system, Lego controller brick, and conne
 SUBSYSTEM=="usb",ATTR{idVendor}=="0694",ATTR{idProduct}=="0002",MODE="0666",GROUP="wheel"
 ```
 
-
-## Lego Mindstorms EV3
-
-(not implemented yet)
