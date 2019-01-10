@@ -5,18 +5,21 @@ The following combinations of operating system, Lego controller brick, and conne
 
 | OS           | Connection | Status                     |
 |--------------|------------|----------------------------|
-| MacOS Sierra | USB        | doesn't work [1]           |
+| MacOS Sierra | USB        | [doesn't work](https://github.com/dialogos-project/dialogos-plugin-ev3/issues/4)           |
 | MacOS Sierra | Bluetooth  | works                      |
 | Windows 10   | USB        | works                      |
-| Windows 10   | Bluetooth  | works [2]                  |
-| Ubuntu 16.04 | USB        |                                 |
-| Ubuntu 16.04 | Bluetooth  |                            |
+| Windows 10   | Bluetooth  | works [1]                  |
+| Ubuntu 16.04 | USB        | works [2]                    |
+| Ubuntu 16.04 | Bluetooth  | [doesn't work](https://github.com/dialogos-project/dialogos-plugin-ev3/issues/7)                           |
 
-[1] Mac USB
+[1] To connect to an EV3 over Bluetooth on Windows, you need to first pair the EV3 brick with Windows. Navigate to the Windows Bluetooth settings and pair the EV3. Watch the EV3 brick for pop-up windows which ask you to confirm the pairing and enter a PIN. After the EV3 has been paired with Windows, you can then detect it in DialogOS.
 
-[2] To connect the EV3 via Bluetooth on Windows 10, you need to create a serial port for the Bluetooth connection. Go to Settings -> Bluetooth -> Other Bluetooth settings -> COM Ports -> Add... -> Outgoing (PC initiates the connection). Choose your EV3 under "Device that uses the COM port". Make sure that "Serial Port" is selected under "service".
+[2] To connect to an EV3 over USB on Linux, you need to give [write access to your USB device](http://usb4java.org/faq.html) to non-root users. If you can't see your EV3 brick after clicking on "Find EV3 bricks", run DialogOS as root and see if that helps. If yes, you can configure Linux to give make your EV3 readable and writable for everyone by creating a file ` /etc/udev/rules.d/99-userusbdevices.rules` with the following contents:
 
-Deutsch: Bluetooth- und andere Geräte -> Weitere Bluetooth-Optionen -> COM-Anschlüsse -> Hinzufügen -> Ausgehend (PC initiiert die Verbindung). Gerät, das den COM-Anschlus verwendet = EV3. Dienst = Serial Port.
+```
+SUBSYSTEM=="usb",ATTR{idVendor}=="0694",ATTR{idProduct}=="0005",MODE="0666"
+```
+
 
 
 
