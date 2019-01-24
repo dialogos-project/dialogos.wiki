@@ -54,7 +54,7 @@ A new plugin usually comes with new files, both the plugin and its dependencies.
 - build dialogos-distribution to have all files in the correct place
 - open install4j, go to files -> define distribution tree
 - create a new folder for the plugin, add files needed by the plugin to that folder
-- for the plugin jar itself: replace the version number in the file name with ${dialogos.version}
+- for the plugin jar itself: replace the version number in the file name with ${compiler:dialogos.version}
 - go to files -> installation components, create a new component for the plugin
   select the corresponding directory of the plugin to be installed.
 
