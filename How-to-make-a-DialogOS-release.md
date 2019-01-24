@@ -49,5 +49,19 @@ To add new plugins to the DialogOS installer, you have to take a few extra steps
 - Add code to make-release.py that checks out and builds the plugin.
 - Add the plugin to the list under "PUSH AND TAG ALL REPOSITORIES".
 
+A new plugin usually comes with new files, both the plugin and its dependencies. These have to be added to the install4j installer definition:
+
+- build dialogos-distribution to have all files in the correct place
+- open install4j, go to files -> define distribution tree
+- create a new folder for the plugin, add files needed by the plugin to that folder
+- for the plugin jar itself: replace the version number in the file name with ${dialogos.version}
+- go to files -> installation components, create a new component for the plugin
+  select the corresponding directory of the plugin to be installed.
 
 
+## Updating dialogos or plugin dependencies
+
+If the dependencies of either dialogos or a plugin change, you may
+have to adapt the installer definition, see above.  Go through the
+relevant parts of the distribution tree and installation components
+and adjust as needed.
