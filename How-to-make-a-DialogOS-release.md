@@ -57,7 +57,8 @@ A new plugin usually comes with new files, both the plugin and its dependencies.
 - for the plugin jar itself: replace the version number in the file name with ${compiler:dialogos.version}
 - go to files -> installation components, create a new component for the plugin
   select the corresponding directory of the plugin to be installed.
-
+- in the dialogos.install4j file, add the new directories to the classpath by adding a
+  new entry under the `<classPath>` node. TODO: where is this in the GUI?
 
 ## Updating dialogos or plugin dependencies
 
