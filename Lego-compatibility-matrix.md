@@ -6,7 +6,7 @@ The following combinations of operating system, Lego controller brick, and conne
 | OS           | Connection | Status                     |
 |--------------|------------|----------------------------|
 | MacOS Sierra | USB        | [doesn't work](https://github.com/dialogos-project/dialogos-plugin-ev3/issues/4)           |
-| MacOS Sierra | Bluetooth  | works                      |
+| MacOS Sierra | Bluetooth  | works [4]                     |
 | Windows 10   | USB        | works                      |
 | Windows 10   | Bluetooth  | works [1,2]                  |
 | Ubuntu 16.04 | USB        | works [3]                    |
@@ -22,7 +22,7 @@ The following combinations of operating system, Lego controller brick, and conne
 SUBSYSTEM=="usb",ATTR{idVendor}=="0694",ATTR{idProduct}=="0005",MODE="0666"
 ```
 
-
+[4] On MacOS, DialogOS will crash if you try to discover bricks and Bluetooth is turned off. To fix this, go to your system preferences and turn Bluetooth on.
 
 
 ## Lego Mindstorms NXT
