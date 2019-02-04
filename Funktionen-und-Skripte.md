@@ -22,6 +22,8 @@ Eine Deklaration beschreibt die Erstellung neuer Variablen. Sie besteht aus dem 
 
 `struct kompletteStruktur = { datum={wochentag="montag", monat="mai"}, wochentage=[montag, dienstag, mittwoch] };`
 
+**Alle Deklarationen** müssen vor den weiteren Anweisungen des Skripts stehen. (Ausnahme: Indexvariable in For-Schleifen, siehe unten.)
+
 **Zuweisungen:**  
 Jeder Variable, die im selben Skriptabschnitt deklariert oder in DialogOS festgelegt wurde, kann ein neuer Wert zugewiesen werden. Dies funktioniert mit den [Zuweisungsoperatoren](Ausdr%C3%BCcke#ausdr%C3%BCcke-und-operatoren) =, +=, -=, /= und \*=. Auch die Verwendung der Post- und Präfixe ++ und -- bei Variablen lässt sich als Zuweisungsbefehl verstehen, beispielsweise entspricht `a = a+1;` den Befehlen `a += 1;` und `a++;` bzw. `++a;`.
 
