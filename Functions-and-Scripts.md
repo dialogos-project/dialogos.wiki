@@ -24,7 +24,7 @@ Declares a new variable. Declarations consist of the data type and the name for 
             "monday", month = "may" }, weekdays = [ "monday", "tuesday",
             "wednesday" ] };`
 
-You **must declare all** variables you intend to use in a script node before you write any of the other statements in the script.
+You **must declare all** variables you intend to use in a script node before you write any of the other statements in the script. (With the notable exception of index variables in for loops, see below.)
 
 **Assignments:**  
 Each variable declared in the same script scope or defined in DialogOS can be assigned a new value. The available [assignment operators](Expressions#operators) are =, +=, -=, /= and \*=. The postfix and prefix notation of ++ and -- on variables can also be viewed as an assignment, since `a = a + 1;` is equal to `a += 1;` and `a++;` or `++a;`.
