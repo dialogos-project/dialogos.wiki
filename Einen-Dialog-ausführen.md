@@ -13,7 +13,7 @@ DebuggingUm einen Dialog zu debuggen, können Sie über das Menü Dialog den Bef
 
 Unterhalb der Graphenansicht befinden sich die Registerkarten Variablen, Callstack, Geräte und Log. Unter Variablen finden Sie alle Variablen im aktuellen Skopus und ihre Wertebelegung im jeweiligen Dialogzustand, Callstack gibt Ihnen einen Überblick darüber, durch welche Prozeduren und Subgraphen der Dialog gerade läuft, die Schaltfläche Geräte zeigt die zuletzt erfolgten Ein- und Ausgaben an alle verwendeten Geräte an und Log liefert zusätliche Informationen von diesen.
 
-![](images/Debugger.JPG)
+![](images/Debugger.jpg
 
 Einen Dialog testen
 -------------------

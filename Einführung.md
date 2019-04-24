@@ -37,7 +37,7 @@ Der wichtigste Teil des Dialogmodells ist die Beschreibung des Dialogablaufs in 
 
 Knoten können auch per [Drag and Drop](Einführung#dragdrop-leiste) auf die Arbeitsfläche gezogen werden. Eine Beschreibung der verschiedenen Knotentypen finden Sie im Kapitel [[Knoten]].
 
-<img align="right" src="images/DrawEdge.JPG" />
+<img align="right" src="images/DrawEdge.jpg" />
 <p>Sie können zwei Knoten durch eine Kante verbinden, indem Sie die linke Maustaste über dem Ausgang eines Knotens drücken und dann die Maus auf den gewünschten Zielknoten ziehen. Wenn sich die Maus über einem potentiellen Zielknoten befindet, leuchtet dieser auf. Lassen Sie nun die Maustaste los, um die Kante anzulegen. Jedem Ausgang kann nur eine Kante zu einem bestimmten Knoten zugeordnet werden, es können jedoch mehrere Kanten von verschiedenen Ausgängen in ein und demselben Zielknoten münden.</p>
 
 Knoten und Kanten löschen Sie, indem Sie einmal auf das entsprechende Objekt klicken und dann den Menübefehl Löschen im Menü Bearbeiten wählen.

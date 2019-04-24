@@ -37,7 +37,7 @@ Each node in the graph is rendered as a colored rectangular box. A new node can 
 
 A description of each node can be found in the chapter on [nodes](Nodes).
 
-<img align="right" src="images/DrawEdge.JPG" />
+<img align="right" src="images/DrawEdge.jpg" />
 To connect two nodes, simply click and drag an arrow from one node onto the another. Potential target nodes will light up when an arrow is dragged over it. After releasing the mouse button, a directed edge in the form of a colored line will be created between the two. Each exit arrow can only link to a single node, however a node may have several different exit arrows linking to itself or to various other nodes.
 
 Nodes and edges can be deleted quickly by clicking on each one individually with the mouse and selecting Edit -> Delete, or pressing delete from the keyboard.

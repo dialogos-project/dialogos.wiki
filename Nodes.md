@@ -174,7 +174,7 @@ The Start NXT Program starts a program on NXT which controls a LEGO Mindstorms r
 
 ### Stop NXT Program
 
-![](images/StopProgramNode.JPG)
+![](images/StopProgramNode.jpg)
 
 The Stop NXT Program checks whether a program is currently in progress, and if there is, stops it. By default, this node has only one exit along which the dialog will continue, however, the option "Check first whether a program is running" will create a second edge to exit along if no other program is running.
 

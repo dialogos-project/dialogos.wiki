@@ -170,18 +170,16 @@ Die beiden NXT-Knoten "NXT Programm starten" und "NXT Programm stoppen" ermögli
 
 Der Knotentyp "NXT Programm starten" startet ein Programm auf dem LEGO-Mindstorms-Roboter. Als einziger Parameter in diesem Knoten wird der Name des aufzurufenden Programms verwendet. Mit der Schaltfläche "Auswählen" kann man sich alle Programme auf dem angeschlossenen NXT anzeigen lassen und eines auswählen. Wird der Knoten ausgeführt, so wird das Programm auf dem NXT gestartet und der Knoten danach wieder verlassen.
 
-![](images/StartProgramNodeProperties.JPG)
+![](images/StartProgramNodeProperties.jpg)
 
 ### NXT Programm stoppen
 
-![](images/StopProgramNode.JPG)
+![](images/StopProgramNode.jpg)
 
 Wenn Sie prüfen möchten, ob zur Laufzeit ein Programm auf Ihrem NXT und dieses gegebenfalls stoppen möchten, können Sie den Knotentyp "NXT Programm stoppen" verwenden. Der Knoten hat im Normalfall einen Ausgang, über den er verlassen wird, nachdem ein Stop-Signal an den Roboter geschickt wurde. Wählen Sie die Option "Zuerst prüfen, ob ein Programm läuft", so erhält man einen weiteren Ausgang, über den der Knoten verlassen wird, wenn zur Laufzeit kein Programm auf dem NXT verarbeitet wird.
 
-![](images/StopProgramNodeProperties.JPG)
+![](images/StopProgramNodeProperties.jpg)
 
-Variablen
----------
 
 DialogOS bietet zwei Arten von Variablenknoten: einen zum Setzen einer Variablen und einen zum Testen eines Variablenwerts.
 
