@@ -239,7 +239,8 @@ Gibt eine Kopie von `list` in umgedrehter Form zurück.
 Rundet `r` zum nächstliegenden Wert des Typs `int`.
 
 `void showDialog(string s)`
-Zeigt ein kleines Fenster in dem der String `s` angezeigt wird.
+Zeigt ein kleines Fenster in dem der String `s` angezeigt wird. Der Dialog wird fortgesetzt sobald der Benutzer `OK` gedrückt h
+at.
 
 `list sort(list list)`  
 Gibt eine sortierte Liste mit dem gleichen Inhalt wie die Liste `list` zurück. Alle Elemente von `list` müssen dabei vom gleichen Typ sein.
