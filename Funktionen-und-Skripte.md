@@ -238,7 +238,7 @@ Gibt eine Kopie von `list` in umgedrehter Form zurück.
 `int round(real r)`  
 Rundet `r` zum nächstliegenden Wert des Typs `int`.
 
-`void showDialog(string s)`
+`void showDialog(string s)`  
 Zeigt ein kleines Fenster in dem der String `s` angezeigt wird. Der Dialog wird fortgesetzt sobald der Benutzer `OK` gedrückt h
 at.
 
