@@ -12,7 +12,7 @@ The following combinations of operating system, Lego controller brick, and conne
 | Ubuntu 16.04 | USB        | works [3]                    |
 | Ubuntu 16.04 | Bluetooth  | [doesn't work](https://github.com/dialogos-project/dialogos-plugin-ev3/issues/7)                           |
 
-[1] To connect to an EV3 over Bluetooth on Windows, you need to first pair the EV3 brick with Windows. Navigate to the Windows Bluetooth settings and pair the EV3. Watch the EV3 brick for pop-up windows which ask you to confirm the pairing and enter a PIN. After the EV3 has been paired with Windows, you can then detect it in DialogOS.
+[1] To connect to an EV3 over Bluetooth on Windows, you need to first pair the EV3 brick with Windows. Navigate to the Windows Bluetooth settings and pair the EV3. Watch the EV3 brick for pop-up windows which ask you to confirm the pairing and enter a PIN. After the EV3 has been paired with Windows, you can then detect it in DialogOS. It can also help to connect to the EV3 brick using original Lego EV3 software and then quitting the Lego software before discovering the EV3 brick from DialogOS.
 
 [2] If during the execution of your dialog, you get the error message `javax.bluetooth.BluetoothConnectionException: Failed to connect`, check whether your EV3 is in range of your computer. One reason for this problem might also be that the batteries in your EV3 are running low. Replace them with fresh batteries and check if this helps.
 
