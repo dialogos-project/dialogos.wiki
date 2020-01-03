@@ -266,6 +266,9 @@ Rounds `r` to the nearest `int`.
 `void showDialog(string s)`  
 Show a small window with the String `s` as content. The dialog continues once the user has clicked `OK`.
 
+`void sleep(int millis)`
+Interrupts the script for `millis` milliseconds just like a separate "wait" node.
+
 `list sort(list list)`  
 Sorts a list according to the natural order of its element. All elements must have the same type.
 
