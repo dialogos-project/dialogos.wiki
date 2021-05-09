@@ -80,3 +80,9 @@ If the dependencies of either dialogos or a plugin change, you may
 have to adapt the installer definition, see above.  Go through the
 relevant parts of the distribution tree and installation components
 and adjust as needed.
+
+
+## Technical notes
+
+Install4j is now configured to bundle a Jetbrains JRE 11 with each installer that is up-to-date as of May 2021. This makes the runtime behavior of DialogOS installations more predictable, and circumvents issues of missing or unfindable Java installations.
+
