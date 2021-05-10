@@ -76,7 +76,7 @@ A new plugin usually comes with new files, both the plugin and its dependencies.
 
 ## Requirements for plugins
 
-In order for a plugin to be built and packaged by the make-release script, it needs to satisfy a few conventions.
+In order for a plugin to be built and packaged by the make-release script, it needs to satisfy a few conventions. (The "DO NOT EDIT" comments are optional, and you can change what they say exactly, but it is a good idea to have such a comment.)
 
 - In the Plugin class of the plugin, the `getVersion` method needs to be on a single line. This is so the make-release script can automatically replace the version string by the version of the release.
 
