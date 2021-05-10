@@ -74,6 +74,32 @@ A new plugin usually comes with new files, both the plugin and its dependencies.
 - in the dialogos.install4j file, add the new directories to the classpath by adding a
   new entry under the `<classPath>` node. TODO: where is this in the GUI?
 
+## Requirements for plugins
+
+In order for a plugin to be built and packaged by the make-release script, it needs to satisfy a few conventions.
+
+- In the Plugin class of the plugin, the `getVersion` method needs to be on a single line. This is so the make-release script can automatically replace the version string by the version of the release.
+
+   ```
+   @Override
+   public String getVersion() { return "2.0";  }  // DO NOT EDIT - This line is updated automatically by the make-release script.
+   ```
+
+- The build.gradle file must define the version of the plugin project as follows:
+
+   ```
+   def version = '2.0.1'  // DO NOT EDIT - THIS IS CHANGED BY THE RELEASE SCRIPT
+   ```
+
+- The project must have a `settings.gradle` file that defines the project name:
+
+   ```
+   rootProject.name = 'dialogos-plugin-googletts'
+   ```
+
+
+
+
 ## Updating dialogos or plugin dependencies
 
 If the dependencies of either dialogos or a plugin change, you may
