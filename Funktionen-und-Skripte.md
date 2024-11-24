@@ -20,7 +20,7 @@ Eine Deklaration beschreibt die Erstellung neuer Variablen. Sie besteht aus dem 
 
 `real pi = 3.141;`
 
-`struct kompletteStruktur = { datum={wochentag="montag", monat="mai"}, wochentage=[montag, dienstag, mittwoch] };`
+`struct kompletteStruktur = { datum={wochentag="montag", monat="mai"}, wochentage=["montag", "dienstag", "mittwoch"] };`
 
 **Alle Deklarationen** müssen vor den weiteren Anweisungen des Skripts stehen. (Ausnahme: Indexvariable in For-Schleifen, siehe unten.)
 
