@@ -22,10 +22,10 @@ The type `int` is used for integer numbers, such as 1, 312, or -21.
 The type `string` stands for character sequences. String must be surrounded with quotation marks at the beginning the end, as in "DialogOS", "Hallo", or the empty string "".
 
 **list**  
-The type `list` is represents lists of elements. The type of each element is arbitrary. It is also possible to create lists of lists. Lists are created using square brackets around the list values. Elements are seperated from each other with a comma, as in [1,2,3]. The empty list is represented as [ ].
+The type `list` is represents lists of elements. The type of each element is arbitrary. It is also possible to create lists of lists. Lists are created using square brackets around the list values. Elements are seperated from each other with a comma, as in [1,2,3]. The empty list is represented as [ ]. Elements of a list can be accessed (reading and writing) with bracket notation: `list[index]`. (However, note that `--`/`++`/`+=`... are not implemented for list elements). Additionally lists can be constructed using the [Cons-Operator](https://en.wikipedia.org/wiki/Cons) (::), `0::1::2::[]` (however, only lists can be constructed in this way, not arbitrary pairs).
 
 **struct**  
-The type `struct` represents a set of elements in which each element has a label (key). Structures are created with parentheses around the elements, and all elements are seperated with a comma, for example `{ one=1, two=2 }` or `{ numbers = [1,2,3], letters = [a,b,c]}`. Every element is, for all intents and purposes, an assigment of the form label=value. An empty structure is represented as `{ }`.
+The type `struct` represents a set of elements in which each element has a label (key). Structures are created with parentheses around the elements, and all elements are seperated with a comma, for example `{ one=1, two=2 }` or `{ numbers = [1,2,3], letters = [a,b,c]}`. Every element is, for all intents and purposes, an assigment of the form label=value. An empty structure is represented as `{ }`. An example of nested structures and lists: `{ eins=1, zwei=2 }`, `{ numbers={ one=1}, letter="a" }`. Elements of a structure can be accessed (reading/writing) using dot-notation (`struct.numbers.one=1`), but elements cannot be added in this way. Elements can also be added and accessed using bracket notation: `struct["name"] = "frank"`.
 
 All variables can have the value "undefined" independently from its type.
 
