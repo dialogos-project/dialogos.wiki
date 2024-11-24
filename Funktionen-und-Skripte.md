@@ -166,7 +166,7 @@ Gibt das erste Element (den Kopf) einer Liste `l` zurück.
 `int indexOf(list list, 'a v)`  
 Gibt die Position von `v` in `list` zurück oder -1, falls `v` nicht in `list` enthalten ist.
 
-`int ndexOf(string s, string infix)`  
+`int indexOf(string s, string infix)`  
 Gibt die Position von `infix` in `s` zurück oder -1, falls `infix` nicht in `s` enthalten ist.
 
 `bool isInt(string s)`  
@@ -237,6 +237,9 @@ Gibt eine Kopie von `list` in umgedrehter Form zurück.
 
 `int round(real r)`  
 Rundet `r` zum nächstliegenden Wert des Typs `int`.
+
+`list set(list l, int index, a element)`
+Setzt das Element der Liste `l` an Stelle `index` auf `a` und gibt die resultierende Liste zurück (wobei auch das Original überschrieben wird).
 
 `void showDialog(string s)`  
 Zeigt ein kleines Fenster in dem der String `s` angezeigt wird. Der Dialog wird fortgesetzt sobald der Benutzer `OK` gedrückt hat.
