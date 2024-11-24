@@ -263,6 +263,9 @@ Returns a reversed copy of `list`.
 `int round(real r)`  
 Rounds `r` to the nearest `int`.
 
+`list set(list l, int index, a element)`
+Sets the value of the list `l` at index `index` to `a` and yields the resulting list (the original list is overwritten).
+
 `void showDialog(string s)`  
 Show a small window with the String `s` as content. The dialog continues once the user has clicked `OK`.
 
