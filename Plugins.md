@@ -104,6 +104,9 @@ To deploy a plugin into an existing DialogOS installation (from an official Dial
 
 When you next start DialogOS, you should see that your plugin is being loaded on the startup screen, and the nodes from your plugin should be available.
 
+If you haven't installed DialogOS but have cloned it straight from the github repository, then the easiest solution to include a plugin is to put the plugin up on `github` (into a public repository) and to include a (runtimeOnly) dependency to it in your dialogos's build.gradle (right below the `implementation subprojects` line which already includes the ASR&TTS plugins as well as a few other things). For example, to include the **SQLite plugin**, add the line ```runtimeOnly 'com.github.dialogos-project:dialogos-plugin-sqlite:2.1.3'``` as a dependency.
+When you know `./gradlew run` the modified dialogos project, the plugin should be included. 
+
 ## Examples
 
 See the plugin [`dialogos-plugin-minimalio`](https://github.com/dialogos-project/dialogos-plugin-minimalio) for a minimal plugin implementation.
